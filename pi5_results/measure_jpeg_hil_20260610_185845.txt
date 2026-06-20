@@ -1,0 +1,17 @@
+================================================================================
+  Experiment: measure_jpeg_hil
+  Timestamp:  2026-06-10T18:58:45.970374
+  Platform:   Windows AMD64 (anonymized)
+  Python:     3.13.3
+================================================================================
+
+client -> 127.0.0.1:65432  reps=3  (time = connect+send+ACK per payload)
+[JPEG full-quality (163 KB)] mean=0.5 ms (95% CI [0.0, 1.1]), std=0.5
+[JPEG ~500KB target (309 KB)] mean=0.5 ms (95% CI [0.3, 0.6]), std=0.1
+[SFP INT8 (700 KB, cross-check)] mean=0.9 ms (95% CI [0.8, 1.1]), std=0.1
+
+================================================================================
+  Results saved to:
+    TXT: C:\Users\anon\Downloads\tests\pi5_results\measure_jpeg_hil_20260610_185845.txt
+    JSON: C:\Users\anon\Downloads\tests\pi5_results\measure_jpeg_hil_20260610_185845.json
+================================================================================

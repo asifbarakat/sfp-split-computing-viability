@@ -1,0 +1,48 @@
+{
+  "script": "eval_map_awgn",
+  "timestamp": "20260608_122635",
+  "datetime": "2026-06-08T12:26:35.321911",
+  "platform": {
+    "system": "Windows",
+    "node": "anonymized",
+    "machine": "AMD64",
+    "python": "3.13.3"
+  },
+  "results": {
+    "dataset": "COCO val2017",
+    "conf_threshold": 0.001,
+    "iou_protocol": "Ultralytics standard",
+    "baseline": {
+      "map50": 0.5187,
+      "map5095": 0.3681
+    },
+    "pipeline": {
+      "map50": 0.5185,
+      "map5095": 0.3683,
+      "map50_delta": 0.0002,
+      "map5095_delta": 0.0002
+    },
+    "awgn_sweep": [
+      {
+        "snr_db": 100.0,
+        "map50": 0.5187
+      },
+      {
+        "snr_db": 20.0,
+        "map50": 0.5174
+      },
+      {
+        "snr_db": 15.0,
+        "map50": 0.5147
+      },
+      {
+        "snr_db": 10.0,
+        "map50": 0.5083
+      },
+      {
+        "snr_db": 5.0,
+        "map50": 0.4699
+      }
+    ]
+  }
+}

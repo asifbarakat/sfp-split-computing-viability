@@ -1,0 +1,31 @@
+================================================================================
+  Experiment: train_taskaware_ae
+  Timestamp:  2026-06-11T04:40:05.675138
+  Platform:   Windows AMD64 (anonymized)
+  Python:     3.13.3
+================================================================================
+
+device=cuda n_train=400 n_eval=200 epochs=30 (DETECTION-DISTILLATION objective, depth=1)
+extracting training SFP features ...
+extracting eval baseline + features ...
+  r0.5 ep1/30 loss=30.4754
+  r0.5 ep10/30 loss=7.9243
+  r0.5 ep20/30 loss=3.2671
+  r0.5 ep30/30 loss=2.2854
+[task-aware d1 r0.5] payload=350.0KB RAM=1512.9KB fidelity=79.21%
+  r0.25 ep1/30 loss=28.8765
+  r0.25 ep10/30 loss=7.5769
+  r0.25 ep20/30 loss=4.0122
+  r0.25 ep30/30 loss=3.3366
+[task-aware d1 r0.25] payload=175.0KB RAM=756.4KB fidelity=73.47%
+  r0.125 ep1/30 loss=29.0706
+  r0.125 ep10/30 loss=8.8496
+  r0.125 ep20/30 loss=5.9054
+  r0.125 ep30/30 loss=5.4312
+[task-aware d1 r0.125] payload=87.5KB RAM=378.2KB fidelity=66.24%
+
+================================================================================
+  Results saved to:
+    TXT: C:\Users\anon\Downloads\tests\pi5_results\train_taskaware_ae_20260611_044005.txt
+    JSON: C:\Users\anon\Downloads\tests\pi5_results\train_taskaware_ae_20260611_044005.json
+================================================================================

@@ -1,0 +1,73 @@
+{
+  "script": "compression_bakeoff",
+  "timestamp": "20260612_085740",
+  "datetime": "2026-06-12T08:57:40.622705",
+  "platform": {
+    "system": "Windows",
+    "node": "anonymized",
+    "machine": "AMD64",
+    "python": "3.13.3"
+  },
+  "results": {
+    "n_images": 0,
+    "dense_int8_kb": NaN,
+    "coders": [
+      {
+        "coder": "zstd-3",
+        "mean_kb": NaN,
+        "mean_ms": NaN,
+        "reduction_pct_vs_dense": NaN,
+        "canonical_700kb_equiv": NaN,
+        "lossless_roundtrip": true
+      },
+      {
+        "coder": "zstd-19",
+        "mean_kb": NaN,
+        "mean_ms": NaN,
+        "reduction_pct_vs_dense": NaN,
+        "canonical_700kb_equiv": NaN,
+        "lossless_roundtrip": true
+      },
+      {
+        "coder": "zstd-22",
+        "mean_kb": NaN,
+        "mean_ms": NaN,
+        "reduction_pct_vs_dense": NaN,
+        "canonical_700kb_equiv": NaN,
+        "lossless_roundtrip": true
+      },
+      {
+        "coder": "zlib-9",
+        "mean_kb": NaN,
+        "mean_ms": NaN,
+        "reduction_pct_vs_dense": NaN,
+        "canonical_700kb_equiv": NaN,
+        "lossless_roundtrip": true
+      },
+      {
+        "coder": "lzma",
+        "mean_kb": NaN,
+        "mean_ms": NaN,
+        "reduction_pct_vs_dense": NaN,
+        "canonical_700kb_equiv": NaN,
+        "lossless_roundtrip": true
+      },
+      {
+        "coder": "bz2-9",
+        "mean_kb": NaN,
+        "mean_ms": NaN,
+        "reduction_pct_vs_dense": NaN,
+        "canonical_700kb_equiv": NaN,
+        "lossless_roundtrip": true
+      },
+      {
+        "coder": "png-tiled",
+        "mean_kb": NaN,
+        "mean_ms": NaN,
+        "reduction_pct_vs_dense": NaN,
+        "canonical_700kb_equiv": NaN,
+        "lossless_roundtrip": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,910 @@
+{
+  "script": "simulate_ablation",
+  "timestamp": "20260608_224058",
+  "datetime": "2026-06-08T22:40:58.999043",
+  "platform": {
+    "system": "Windows",
+    "node": "anonymized",
+    "machine": "AMD64",
+    "python": "3.13.3"
+  },
+  "results": {
+    "num_images": 100,
+    "aggregate_scenarios": {
+      "All Layers (4,6,9)": {
+        "mean_dets": 4.13,
+        "std_dets": 3.47,
+        "mean_conf": 0.6056,
+        "mean_preserve_pct": 98.57,
+        "std_preserve_pct": 7.31,
+        "detect_rate_pct": 97.0,
+        "status": "BASELINE"
+      },
+      "Without Layer 4": {
+        "mean_dets": 2.24,
+        "std_dets": 1.85,
+        "mean_conf": 0.5588,
+        "mean_preserve_pct": 69.34,
+        "std_preserve_pct": 42.11,
+        "detect_rate_pct": 91.0,
+        "status": "PARTIAL"
+      },
+      "Without Layer 6": {
+        "mean_dets": 1.77,
+        "std_dets": 1.34,
+        "mean_conf": 0.4871,
+        "mean_preserve_pct": 57.99,
+        "std_preserve_pct": 45.42,
+        "detect_rate_pct": 89.0,
+        "status": "PARTIAL"
+      },
+      "Without Layer 9": {
+        "mean_dets": 0.04,
+        "std_dets": 0.2,
+        "mean_conf": 0.0172,
+        "mean_preserve_pct": 3.76,
+        "std_preserve_pct": 17.53,
+        "detect_rate_pct": 4.0,
+        "status": "CRITICAL"
+      }
+    },
+    "class_loss_analysis": {
+      "Without Layer 4": [
+        {
+          "class": "person",
+          "lost_count": 8,
+          "pct": 8.0
+        },
+        {
+          "class": "sink",
+          "lost_count": 5,
+          "pct": 5.0
+        },
+        {
+          "class": "clock",
+          "lost_count": 5,
+          "pct": 5.0
+        },
+        {
+          "class": "bottle",
+          "lost_count": 4,
+          "pct": 4.0
+        },
+        {
+          "class": "bowl",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "kite",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "skis",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "cell phone",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "sports ball",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "wine glass",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "vase",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "bench",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "orange",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "traffic light",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "truck",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "remote",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "bird",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "handbag",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "chair",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "broccoli",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "tie",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "book",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "tv",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "stop sign",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "bus",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "car",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "frisbee",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "apple",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "keyboard",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "zebra",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "cake",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "boat",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "suitcase",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "snowboard",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "baseball glove",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "baseball bat",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "refrigerator",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "surfboard",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "teddy bear",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "dining table",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "fork",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "carrot",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "banana",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "mouse",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "pizza",
+          "lost_count": 1,
+          "pct": 1.0
+        }
+      ],
+      "Without Layer 6": [
+        {
+          "class": "bottle",
+          "lost_count": 7,
+          "pct": 7.0
+        },
+        {
+          "class": "person",
+          "lost_count": 7,
+          "pct": 7.0
+        },
+        {
+          "class": "chair",
+          "lost_count": 6,
+          "pct": 6.0
+        },
+        {
+          "class": "vase",
+          "lost_count": 4,
+          "pct": 4.0
+        },
+        {
+          "class": "car",
+          "lost_count": 4,
+          "pct": 4.0
+        },
+        {
+          "class": "clock",
+          "lost_count": 4,
+          "pct": 4.0
+        },
+        {
+          "class": "sink",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "cup",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "truck",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "teddy bear",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "tv",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "skis",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "cell phone",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "wine glass",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "bowl",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "bird",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "dining table",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "toilet",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "bench",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "broccoli",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "apple",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "kite",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "refrigerator",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "keyboard",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "baseball glove",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "handbag",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "sports ball",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "tie",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "book",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "microwave",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "traffic light",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "stop sign",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "bus",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "frisbee",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "couch",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "zebra",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "cake",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "boat",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "scissors",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "spoon",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "suitcase",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "snowboard",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "baseball bat",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "tennis racket",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "remote",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "fork",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "carrot",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "orange",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "banana",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "mouse",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "pizza",
+          "lost_count": 1,
+          "pct": 1.0
+        }
+      ],
+      "Without Layer 9": [
+        {
+          "class": "person",
+          "lost_count": 38,
+          "pct": 38.0
+        },
+        {
+          "class": "dining table",
+          "lost_count": 8,
+          "pct": 8.0
+        },
+        {
+          "class": "chair",
+          "lost_count": 8,
+          "pct": 8.0
+        },
+        {
+          "class": "car",
+          "lost_count": 7,
+          "pct": 7.0
+        },
+        {
+          "class": "bottle",
+          "lost_count": 7,
+          "pct": 7.0
+        },
+        {
+          "class": "cat",
+          "lost_count": 7,
+          "pct": 7.0
+        },
+        {
+          "class": "sink",
+          "lost_count": 5,
+          "pct": 5.0
+        },
+        {
+          "class": "train",
+          "lost_count": 5,
+          "pct": 5.0
+        },
+        {
+          "class": "tennis racket",
+          "lost_count": 5,
+          "pct": 5.0
+        },
+        {
+          "class": "clock",
+          "lost_count": 5,
+          "pct": 5.0
+        },
+        {
+          "class": "vase",
+          "lost_count": 4,
+          "pct": 4.0
+        },
+        {
+          "class": "bowl",
+          "lost_count": 4,
+          "pct": 4.0
+        },
+        {
+          "class": "cup",
+          "lost_count": 4,
+          "pct": 4.0
+        },
+        {
+          "class": "truck",
+          "lost_count": 4,
+          "pct": 4.0
+        },
+        {
+          "class": "giraffe",
+          "lost_count": 4,
+          "pct": 4.0
+        },
+        {
+          "class": "couch",
+          "lost_count": 4,
+          "pct": 4.0
+        },
+        {
+          "class": "bird",
+          "lost_count": 4,
+          "pct": 4.0
+        },
+        {
+          "class": "toilet",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "tie",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "broccoli",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "surfboard",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "apple",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "teddy bear",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "refrigerator",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "tv",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "zebra",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "kite",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "motorcycle",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "skis",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "cell phone",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "banana",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "bed",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "wine glass",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "pizza",
+          "lost_count": 3,
+          "pct": 3.0
+        },
+        {
+          "class": "potted plant",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "cow",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "cake",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "dog",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "bench",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "oven",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "orange",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "snowboard",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "bus",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "traffic light",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "remote",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "keyboard",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "baseball glove",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "horse",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "sandwich",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "handbag",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "sports ball",
+          "lost_count": 2,
+          "pct": 2.0
+        },
+        {
+          "class": "parking meter",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "book",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "microwave",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "stop sign",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "hot dog",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "frisbee",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "elephant",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "fire hydrant",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "bear",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "skateboard",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "boat",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "scissors",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "spoon",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "suitcase",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "baseball bat",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "bicycle",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "fork",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "carrot",
+          "lost_count": 1,
+          "pct": 1.0
+        },
+        {
+          "class": "mouse",
+          "lost_count": 1,
+          "pct": 1.0
+        }
+      ]
+    },
+    "layer_necessity_scores": {
+      "Layer_4": {
+        "mean_detection_loss_pct": 29.02,
+        "images_with_any_loss": 59,
+        "images_with_total_failure": 6,
+        "grade": "MANDATORY"
+      },
+      "Layer_6": {
+        "mean_detection_loss_pct": 39.89,
+        "images_with_any_loss": 67,
+        "images_with_total_failure": 9,
+        "grade": "MANDATORY"
+      },
+      "Layer_9": {
+        "mean_detection_loss_pct": 96.24,
+        "images_with_any_loss": 97,
+        "images_with_total_failure": 93,
+        "grade": "MANDATORY"
+      }
+    }
+  }
+}

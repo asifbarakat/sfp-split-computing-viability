@@ -1,0 +1,53 @@
+{
+  "script": "train_sfp_autoencoder",
+  "timestamp": "20260608_082937",
+  "datetime": "2026-06-08T08:29:37.839062",
+  "platform": {
+    "system": "Windows",
+    "node": "anonymized",
+    "machine": "AMD64",
+    "python": "3.13.3"
+  },
+  "results": {
+    "device": "cuda",
+    "n_train": 40,
+    "n_eval": 24,
+    "epochs": 4,
+    "tau": 0.05,
+    "conf": 0.25,
+    "sfp_int8_payload_kb": 700.0,
+    "learned": [
+      {
+        "depth": 1,
+        "ratio": 0.25,
+        "payload_kb": 175.0,
+        "enc_ram_kb": 756.4,
+        "fidelity_pct": 23.17,
+        "fidelity_std": 12.24,
+        "train_s": 0.8
+      },
+      {
+        "depth": 2,
+        "ratio": 0.25,
+        "payload_kb": 175.0,
+        "enc_ram_kb": 946.8,
+        "fidelity_pct": 20.0,
+        "fidelity_std": 0.0,
+        "train_s": 0.8
+      }
+    ],
+    "sfp_point": {
+      "payload_kb": 700.0,
+      "fidelity_pct": 98.92,
+      "fidelity_std": 2.66,
+      "enc_ram_kb": 0.0
+    },
+    "jpeg_curve": [
+      {
+        "quality": 30,
+        "payload_kb": 28.7,
+        "fidelity_pct": 63.33
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "video": "person-bicycle-car-detection.mp4",
+  "frames": 300,
+  "keyint": 12,
+  "bits": 6,
+  "tau_delta": 0.05,
+  "per_frame_sfp_kb": 388.9,
+  "temporal_delta_kb": 230.4,
+  "payload_reduction_pct": 40.7,
+  "mean_fidelity_pct": 99.37,
+  "fidelity_std": 4.67,
+  "delta_frame_mean_kb": 216.0
+}

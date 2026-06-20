@@ -1,0 +1,13 @@
+{
+  "video": "people-detection.mp4",
+  "frames": 300,
+  "keyint": 12,
+  "bits": 6,
+  "tau_delta": 0.05,
+  "per_frame_sfp_kb": 404.1,
+  "temporal_delta_kb": 182.8,
+  "payload_reduction_pct": 54.8,
+  "mean_fidelity_pct": 99.27,
+  "fidelity_std": 4.69,
+  "delta_frame_mean_kb": 162.6
+}

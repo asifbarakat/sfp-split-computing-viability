@@ -1,0 +1,25 @@
+================================================================================
+  Experiment: measure_fanout
+  Timestamp:  2026-06-11T04:58:39.500814
+  Platform:   Windows AMD64 (anonymized)
+  Python:     3.13.3
+================================================================================
+
+CPU=Intel64 Family 6 Model 154 Stepping 3, GenuineIntel cores=12 (torch intra-op threads=1)
+[single] full=129.74+/-5.85 ms  neck+head=70.11+/-3.20 ms  fan-out=1.85x
+[concurrent W=12] codec(full)=28.9 fps  SFP(neck+head)=57.1 fps  fan-out=1.98x
+cpu: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel
+cores: 12
+single_full_ms: 129.74
+single_neckhead_ms: 70.11
+single_fanout: 1.85
+concurrent_full_fps: 28.9
+concurrent_neckhead_fps: 57.1
+measured_fanout: 1.98
+streams_per_server_at_1fps: {'codec': 28.9, 'sfp': 57.1}
+
+================================================================================
+  Results saved to:
+    TXT: C:\Users\anon\Downloads\tests\pi5_results\measure_fanout_20260611_045839.txt
+    JSON: C:\Users\anon\Downloads\tests\pi5_results\measure_fanout_20260611_045839.json
+================================================================================

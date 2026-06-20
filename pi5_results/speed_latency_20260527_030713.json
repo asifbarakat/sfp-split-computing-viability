@@ -1,0 +1,70 @@
+{
+  "script": "speed_latency",
+  "timestamp": "20260527_030713",
+  "datetime": "2026-05-27T03:07:13.328050",
+  "platform": {
+    "system": "Windows",
+    "node": "anonymized",
+    "machine": "AMD64",
+    "python": "3.13.3"
+  },
+  "results": {
+    "payload_sizes": {
+      "fp16_bytes": 2867200,
+      "fp16_kb": 2800.0,
+      "int8_bytes": 1433600,
+      "int8_kb": 1400.0
+    },
+    "assumptions": {
+      "edge_inference_ms": 60.0,
+      "server_inference_ms": 14.27
+    },
+    "latency_table": {
+      "Gigabit LAN (Perfect)": {
+        "bandwidth_mbps": 1000.0,
+        "ping_ms": 2.0,
+        "fp16_tx_ms": 22.94,
+        "fp16_total_ms": 99.21,
+        "int8_tx_ms": 11.47,
+        "int8_total_ms": 87.74,
+        "int8_fps": 11.4
+      },
+      "Good Wi-Fi (5GHz)": {
+        "bandwidth_mbps": 150.0,
+        "ping_ms": 15.0,
+        "fp16_tx_ms": 152.92,
+        "fp16_total_ms": 242.19,
+        "int8_tx_ms": 76.46,
+        "int8_total_ms": 165.73,
+        "int8_fps": 6.03
+      },
+      "Standard 4G LTE": {
+        "bandwidth_mbps": 30.0,
+        "ping_ms": 45.0,
+        "fp16_tx_ms": 764.59,
+        "fp16_total_ms": 883.86,
+        "int8_tx_ms": 382.29,
+        "int8_total_ms": 501.56,
+        "int8_fps": 1.99
+      },
+      "Degraded 3G/IoT": {
+        "bandwidth_mbps": 5.0,
+        "ping_ms": 120.0,
+        "fp16_tx_ms": 4587.52,
+        "fp16_total_ms": 4781.79,
+        "int8_tx_ms": 2293.76,
+        "int8_total_ms": 2488.03,
+        "int8_fps": 0.4
+      },
+      "Heavy Congestion (<1Mbps)": {
+        "bandwidth_mbps": 1.0,
+        "ping_ms": 300.0,
+        "fp16_tx_ms": 22937.6,
+        "fp16_total_ms": 23311.87,
+        "int8_tx_ms": 11468.8,
+        "int8_total_ms": 11843.07,
+        "int8_fps": 0.08
+      }
+    }
+  }
+}

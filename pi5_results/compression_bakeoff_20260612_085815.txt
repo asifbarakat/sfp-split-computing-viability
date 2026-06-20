@@ -1,0 +1,26 @@
+================================================================================
+  Experiment: compression_bakeoff
+  Timestamp:  2026-06-12T08:58:15.855677
+  Platform:   Windows AMD64 (anonymized)
+  Python:     3.13.3
+================================================================================
+
+n=4 tau=0.05 coders=['zstd-3', 'zstd-19', 'zstd-22', 'zlib-9', 'lzma', 'bz2-9', 'lz4', 'brotli-11', 'png-tiled']
+
+dense INT8 mean = 472.5 KB
+coder             KB  %vs dense  ~700KB eq       ms  lossless
+brotli-11      276.2      41.5%        409   995.56  True
+lzma           280.1      40.7%        415   105.11  True
+zstd-19        305.9      35.3%        453    95.52  True
+zstd-22        305.9      35.3%        453    89.61  True
+bz2-9          306.9      35.0%        455    31.62  True
+zstd-3         311.0      34.2%        461     3.09  True
+zlib-9         312.7      33.8%        463    42.30  True
+png-tiled      323.7      31.5%        479    56.39  True
+lz4            443.7       6.1%        657     0.58  True
+
+================================================================================
+  Results saved to:
+    TXT: pi5_results\compression_bakeoff_20260612_085815.txt
+    JSON: pi5_results\compression_bakeoff_20260612_085815.json
+================================================================================

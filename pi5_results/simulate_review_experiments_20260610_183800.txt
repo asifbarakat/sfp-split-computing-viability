@@ -1,0 +1,21 @@
+================================================================================
+  Experiment: simulate_review_experiments
+  Timestamp:  2026-06-10T18:38:00.279016
+  Platform:   Windows AMD64 (anonymized)
+  Python:     3.13.3
+================================================================================
+
+n=6  tau=0.05  adaptive=P7  zstd_level=19
+n_images: 6
+seed: 42
+tau: 0.05
+entropy_coding: {'dense_int8_kb': {'mean': 490.0, 'std': 49.49747468305833}, 'zstd_tau05_kb': {'mean': 308.3068033854167, 'std': 29.445410637677792}, 'zstd_tau0_kb': {'mean': 316.48046875, 'std': 30.297924756072614}, 'zlib_tau05_kb': {'mean': 316.87451171875, 'std': 30.521442727958654}, 'zstd_level': 19, 'zstd_reduction_pct_vs_dense': np.float64(37.1), 'sparsity_byte_saving_pct': np.float64(2.6)}
+matching: {'greedy_fidelity_pct': np.float64(99.62), 'hungarian_fidelity_pct': np.float64(99.62), 'delta_pts': np.float64(0.0)}
+adaptive_threshold: {'percentile': 7.0, 'fidelity_pct': np.float64(98.77), 'deployed_static_fidelity_pct': np.float64(99.62), 'percentile_cost_ms_desktop': {'mean': 80.23001657178004, 'std': 13.495852359502004}}
+elapsed_s: 3.4
+
+================================================================================
+  Results saved to:
+    TXT: C:\Users\anon\Downloads\tests\pi5_results\simulate_review_experiments_20260610_183800.txt
+    JSON: C:\Users\anon\Downloads\tests\pi5_results\simulate_review_experiments_20260610_183800.json
+================================================================================

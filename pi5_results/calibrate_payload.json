@@ -1,0 +1,39 @@
+{
+  "rows": [
+    {
+      "model": "YOLOv8n (3-level)",
+      "n_tensors": 3,
+      "analytic_kb": 700.0,
+      "serialized_kb": 700.0,
+      "overhead_pct": 0.005
+    },
+    {
+      "model": "YOLO11n (3-level)",
+      "n_tensors": 3,
+      "analytic_kb": 1100.0,
+      "serialized_kb": 1100.0,
+      "overhead_pct": 0.003
+    },
+    {
+      "model": "RetinaNet-R50-FPN (5-level src)",
+      "n_tensors": 3,
+      "analytic_kb": 5600.0,
+      "serialized_kb": 5600.0,
+      "overhead_pct": 0.001
+    },
+    {
+      "model": "FasterRCNN-R50-FPN (two-stage)",
+      "n_tensors": 3,
+      "analytic_kb": 5600.0,
+      "serialized_kb": 5600.0,
+      "overhead_pct": 0.001
+    },
+    {
+      "model": "FasterRCNN-MobileNetV3 (mobile)",
+      "n_tensors": 2,
+      "analytic_kb": 437.5,
+      "serialized_kb": 437.5,
+      "overhead_pct": 0.005
+    }
+  ]
+}

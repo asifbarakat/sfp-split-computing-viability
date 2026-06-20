@@ -1,0 +1,12 @@
+{
+  "script": "visdrone_threshold_sweep",
+  "timestamp": "20260528_014226",
+  "datetime": "2026-05-28T01:42:26.270665",
+  "platform": {
+    "system": "Windows",
+    "node": "anonymized",
+    "machine": "AMD64",
+    "python": "3.13.3"
+  },
+  "results": {}
+}

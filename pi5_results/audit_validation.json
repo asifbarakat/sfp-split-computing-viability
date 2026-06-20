@@ -1,0 +1,404 @@
+{
+  "n": 18,
+  "r2_params": 0.713,
+  "r2_flops": 0.741,
+  "r2_stride8": 0.96,
+  "rows": [
+    {
+      "model": "ghostnet_100",
+      "source": "timm",
+      "kind": "backbone",
+      "params_M": 0.95,
+      "gflops_640": 1.8,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 40,
+      "payload_kb_640": 437.5,
+      "payload_kb_512": 280.0,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 960
+    },
+    {
+      "model": "mobilenetv3_small_100",
+      "source": "timm",
+      "kind": "backbone",
+      "params_M": 0.93,
+      "gflops_640": 0.9,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 24,
+      "payload_kb_640": 450.0,
+      "payload_kb_512": 288.0,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 960
+    },
+    {
+      "model": "mobilenetv2_100",
+      "source": "timm",
+      "kind": "backbone",
+      "params_M": 1.81,
+      "gflops_640": 4.6,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 32,
+      "payload_kb_640": 475.0,
+      "payload_kb_512": 304.0,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 928
+    },
+    {
+      "model": "efficientnet_b0",
+      "source": "timm",
+      "kind": "backbone",
+      "params_M": 3.6,
+      "gflops_640": 5.9,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 40,
+      "payload_kb_640": 550.0,
+      "payload_kb_512": 352.0,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 864
+    },
+    {
+      "model": "efficientnet_b3",
+      "source": "timm",
+      "kind": "backbone",
+      "params_M": 10.1,
+      "gflops_640": 15.2,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 48,
+      "payload_kb_640": 662.5,
+      "payload_kb_512": 424.0,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 768
+    },
+    {
+      "model": "tf_efficientnetv2_s",
+      "source": "timm",
+      "kind": "backbone",
+      "params_M": 19.85,
+      "gflops_640": 43.9,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 64,
+      "payload_kb_640": 750.0,
+      "payload_kb_512": 480.0,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 736
+    },
+    {
+      "model": "mobilenetv3_large_100",
+      "source": "timm",
+      "kind": "backbone",
+      "params_M": 2.97,
+      "gflops_640": 3.5,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 40,
+      "payload_kb_640": 800.0,
+      "payload_kb_512": 512.0,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 704
+    },
+    {
+      "model": "fbnetv3_b",
+      "source": "timm",
+      "kind": "backbone",
+      "params_M": 3.95,
+      "gflops_640": 6.6,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 40,
+      "payload_kb_640": 962.5,
+      "payload_kb_512": 616.0,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 640
+    },
+    {
+      "model": "resnet18",
+      "source": "timm",
+      "kind": "backbone",
+      "params_M": 11.18,
+      "gflops_640": 29.8,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 128,
+      "payload_kb_640": 1400.0,
+      "payload_kb_512": 896.0,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 544
+    },
+    {
+      "model": "regnety_016",
+      "source": "timm",
+      "kind": "backbone",
+      "params_M": 10.31,
+      "gflops_640": 26.3,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 120,
+      "payload_kb_640": 1621.9,
+      "payload_kb_512": 1038.0,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 480
+    },
+    {
+      "model": "convnext_tiny",
+      "source": "timm",
+      "kind": "backbone",
+      "params_M": 27.82,
+      "gflops_640": 72.7,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 192,
+      "payload_kb_640": 2100.0,
+      "payload_kb_512": 1344.0,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 416
+    },
+    {
+      "model": "convnext_small",
+      "source": "timm",
+      "kind": "backbone",
+      "params_M": 49.45,
+      "gflops_640": 141.8,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 192,
+      "payload_kb_640": 2100.0,
+      "payload_kb_512": 1344.0,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 416
+    },
+    {
+      "model": "repvgg_a2",
+      "source": "timm",
+      "kind": "backbone",
+      "params_M": 26.8,
+      "gflops_640": 92.8,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 192,
+      "payload_kb_640": 2350.0,
+      "payload_kb_512": 1504.0,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 416
+    },
+    {
+      "model": "cspresnet50",
+      "source": "timm",
+      "kind": "backbone",
+      "params_M": 20.59,
+      "gflops_640": 56.5,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 256,
+      "payload_kb_640": 2800.0,
+      "payload_kb_512": 1792.0,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 384
+    },
+    {
+      "model": "regnety_032",
+      "source": "timm",
+      "kind": "backbone",
+      "params_M": 17.92,
+      "gflops_640": 51.8,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 216,
+      "payload_kb_640": 2840.6,
+      "payload_kb_512": 1818.0,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 384
+    },
+    {
+      "model": "regnety_080",
+      "source": "timm",
+      "kind": "backbone",
+      "params_M": 37.16,
+      "gflops_640": 129.9,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 448,
+      "payload_kb_640": 4987.5,
+      "payload_kb_512": 3192.0,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 288
+    },
+    {
+      "model": "resnet50",
+      "source": "timm",
+      "kind": "backbone",
+      "params_M": 23.51,
+      "gflops_640": 67.5,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 512,
+      "payload_kb_640": 5600.0,
+      "payload_kb_512": 3584.0,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 256
+    },
+    {
+      "model": "resnet101",
+      "source": "timm",
+      "kind": "backbone",
+      "params_M": 42.5,
+      "gflops_640": 128.4,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 512,
+      "payload_kb_640": 5600.0,
+      "payload_kb_512": 3584.0,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 256
+    }
+  ]
+}

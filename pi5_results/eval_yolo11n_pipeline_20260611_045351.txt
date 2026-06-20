@@ -1,0 +1,21 @@
+================================================================================
+  Experiment: eval_yolo11n_pipeline
+  Timestamp:  2026-06-11T04:53:51.671220
+  Platform:   Windows AMD64 (anonymized)
+  Python:     3.13.3
+================================================================================
+
+weights=yolo11n.pt layers=[4, 6, 10] n=8 tau=0.05
+weights: yolo11n.pt
+layers: [4, 6, 10]
+n_images: 8
+tau: 0.05
+static_fidelity_pct: 99.29
+static_fidelity_std: 0.6
+adaptive_fidelity_pct: 99.25
+
+================================================================================
+  Results saved to:
+    TXT: C:\Users\anon\Downloads\tests\pi5_results\eval_yolo11n_pipeline_20260611_045351.txt
+    JSON: C:\Users\anon\Downloads\tests\pi5_results\eval_yolo11n_pipeline_20260611_045351.json
+================================================================================

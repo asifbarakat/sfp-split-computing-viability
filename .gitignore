@@ -1,0 +1,80 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Model weights (large / auto-downloaded) and datasets
+*.pt
+datasets/
+coco128/
+coco128_images/
+runs/
+test_image.jpg
+
+# Stray images at the repo ROOT only -- paper/figures/*.png are kept
+/*.png
+/*.jpg
+final_split_output.jpg
+paper/graphical_abstract.png
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# LaTeX build artifacts
+paper/*.aux
+paper/*.log
+paper/*.bbl
+paper/*.blg
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.out
+paper/*.spl
+paper/full.log
+
+# LaTeX synctex + editor caches (can embed local absolute paths -> deanonymizing)
+paper/*.synctex.gz
+paper/*.synctex
+.cph/
+
+# De-anonymized / camera-ready only -- never commit to the anonymized repo
+paper/authors.tex
+paper/main_final_format.*
+
+# Internal working documents -- not part of the public repository
+HANDOFF_PLAN.md
+cover_letter.md
+claude_code_task_briefs.md
+anticipated_reviews_response_skeleton.md
+revised_abstract_and_contributions.md
+RESULTS_ANALYSIS.md
+pi5_edge_benchmark_*.md
+INSTRUCTIONS_FOR_AGENT.md
+COLAB_TIER2.md
+EXPLAINER.*
+
+# Large external media (temporal-delta source clips; downloadable from intel-iot-devkit)
+*.mp4
+
+# Scratch run logs
+pi5_results/_task*.log
+
+# Stray root-level LaTeX artifacts (the paper lives in paper/, no root main.tex)
+/main.aux
+/main.bbl
+/main.blg
+/main.log
+/main.out
+/main.spl
+/main.pdf
+
+# Obsolete paper backups
+paper_backup_*/
+
+# Public code/data repo: manuscript, thesis, journal templates, and archives stay out
+paper/
+thesis_report/
+els-cas-templates/
+*.docx
+*.zip

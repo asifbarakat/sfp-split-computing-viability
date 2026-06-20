@@ -1,0 +1,31 @@
+================================================================================
+  Experiment: matching_robustness_experiments
+  Timestamp:  2026-06-11T05:06:06.345515
+  Platform:   Windows AMD64 (anonymized)
+  Python:     3.13.3
+================================================================================
+
+n=500  tau=0.05  adaptive=P7  zstd_levels=3,19
+  50/500  dense=522KB zstd19=323KB  greedy=97.91%  hung=97.91%
+  100/500  dense=511KB zstd19=320KB  greedy=97.72%  hung=97.72%
+  150/500  dense=512KB zstd19=322KB  greedy=98.30%  hung=98.30%
+  200/500  dense=509KB zstd19=321KB  greedy=98.30%  hung=98.30%
+  250/500  dense=508KB zstd19=321KB  greedy=98.45%  hung=98.45%
+  300/500  dense=510KB zstd19=323KB  greedy=98.39%  hung=98.39%
+  350/500  dense=510KB zstd19=323KB  greedy=98.52%  hung=98.52%
+  400/500  dense=511KB zstd19=323KB  greedy=98.46%  hung=98.46%
+  450/500  dense=512KB zstd19=324KB  greedy=98.54%  hung=98.54%
+  500/500  dense=513KB zstd19=325KB  greedy=98.48%  hung=98.48%
+n_images: 500
+seed: 42
+tau: 0.05
+entropy_coding: {'dense_int8_kb': {'mean': 513.17, 'std': 61.74059523522591}, 'zstd_fast_tau05_kb': {'mean': 332.104888671875, 'std': 44.893607957434575}, 'zstd_max_tau05_kb': {'mean': 325.264552734375, 'std': 46.2310255868376}, 'zlib6_tau05_kb': {'mean': 333.701220703125, 'std': 46.29727405543738}, 'zstd_max_tau0_kb': {'mean': 333.894109375, 'std': 47.37623910074987}, 'zstd_fast_encode_ms_desktop': {'mean': 2.9294855971820652, 'std': 0.4211936546644222}, 'zstd_levels': {'fast': 3, 'max': 19}, 'zstd_max_reduction_pct_vs_dense': np.float64(36.6), 'zstd_fast_reduction_pct_vs_dense': np.float64(35.3), 'sparsity_byte_saving_pct': np.float64(2.6), 'canonical_700kb_zstd_max_kb': np.float64(444.0), 'canonical_700kb_zstd_fast_kb': np.float64(453.0)}
+matching: {'greedy_fidelity_pct': np.float64(98.48), 'hungarian_fidelity_pct': np.float64(98.48), 'delta_pts': np.float64(-0.001)}
+adaptive_threshold: {'percentile': 7.0, 'fidelity_pct': np.float64(98.36), 'deployed_static_fidelity_pct': np.float64(98.48), 'percentile_cost_ms_desktop': {'mean': 2.729697204194963, 'std': 0.5200261199807069}}
+elapsed_s: 148.3
+
+================================================================================
+  Results saved to:
+    TXT: C:\Users\anon\Downloads\tests\pi5_results\matching_robustness_experiments_20260611_050606.txt
+    JSON: C:\Users\anon\Downloads\tests\pi5_results\matching_robustness_experiments_20260611_050606.json
+================================================================================

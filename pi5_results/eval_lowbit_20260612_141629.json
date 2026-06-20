@@ -1,0 +1,58 @@
+{
+  "script": "eval_lowbit",
+  "timestamp": "20260612_141629",
+  "datetime": "2026-06-12T14:16:29.320165",
+  "platform": {
+    "system": "Windows",
+    "node": "anonymized",
+    "machine": "AMD64",
+    "python": "3.13.3"
+  },
+  "results": {
+    "baseline_map50": 0.2941,
+    "configs": [
+      {
+        "config": "8b/per-tensor/t0.05",
+        "map50": 0.2939,
+        "map5095": 0.1656,
+        "map50_delta": 0.0001
+      },
+      {
+        "config": "6b/per-tensor/t0.05",
+        "map50": 0.2931,
+        "map5095": 0.165,
+        "map50_delta": 0.0009
+      },
+      {
+        "config": "6b/per-channel/t0.05",
+        "map50": 0.2938,
+        "map5095": 0.1655,
+        "map50_delta": 0.0003
+      },
+      {
+        "config": "4b/per-tensor/t0.05",
+        "map50": 0.2743,
+        "map5095": 0.1533,
+        "map50_delta": 0.0198
+      },
+      {
+        "config": "4b/per-channel/t0.05",
+        "map50": 0.2896,
+        "map5095": 0.1623,
+        "map50_delta": 0.0045
+      },
+      {
+        "config": "8b/per-tensor/t0.10",
+        "map50": 0.294,
+        "map5095": 0.1656,
+        "map50_delta": 0.0001
+      },
+      {
+        "config": "mixed-pc 8/6/4 (L9/L6/L4)",
+        "map50": 0.2904,
+        "map5095": 0.1631,
+        "map50_delta": 0.0036
+      }
+    ]
+  }
+}

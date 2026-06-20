@@ -1,0 +1,21 @@
+================================================================================
+  Experiment: eval_map_awgn
+  Timestamp:  2026-06-08T12:26:35.321926
+  Platform:   Windows AMD64 (anonymized)
+  Python:     3.13.3
+================================================================================
+
+data=coco.yaml  conf=0.001  (standard COCO protocol)
+[baseline]  mAP@50=0.5187  mAP@50:95=0.3681
+[pipeline]  mAP@50=0.5185  mAP@50:95=0.3683  (delta@50=0.0002)
+[AWGN SNR=100.0] mAP@50=0.5187
+[AWGN SNR= 20.0] mAP@50=0.5174
+[AWGN SNR= 15.0] mAP@50=0.5147
+[AWGN SNR= 10.0] mAP@50=0.5083
+[AWGN SNR=  5.0] mAP@50=0.4699
+
+================================================================================
+  Results saved to:
+    TXT: C:\Users\anon\Downloads\tests\pi5_results\eval_map_awgn_20260608_122635.txt
+    JSON: C:\Users\anon\Downloads\tests\pi5_results\eval_map_awgn_20260608_122635.json
+================================================================================

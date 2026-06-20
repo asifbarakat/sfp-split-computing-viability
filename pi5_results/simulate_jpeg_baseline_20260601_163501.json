@@ -1,0 +1,92 @@
+{
+  "script": "simulate_jpeg_baseline",
+  "timestamp": "20260601_163501",
+  "datetime": "2026-06-01T16:35:01.934542",
+  "platform": {
+    "system": "Windows",
+    "node": "anonymized",
+    "machine": "AMD64",
+    "python": "3.13.3"
+  },
+  "results": {
+    "num_images": 100,
+    "aggregate_results": {
+      "Full Quality": {
+        "mean_dets": 4.44,
+        "std_dets": 4.1,
+        "mean_conf": 0.5791,
+        "mean_fidelity_pct": 100.0,
+        "mean_size_kb": 52.0,
+        "verdict": "GROUND TRUTH"
+      },
+      "SFP Pipeline": {
+        "mean_dets": 4.46,
+        "std_dets": 4.14,
+        "mean_conf": 0.5773,
+        "mean_fidelity_pct": 98.96,
+        "mean_size_kb": 700.0,
+        "verdict": "OURS (SAFE)"
+      },
+      "JPEG ~500KB": {
+        "mean_dets": 4.48,
+        "std_dets": 4.24,
+        "mean_conf": 0.5835,
+        "mean_fidelity_pct": 98.2,
+        "mean_size_kb": 238.0,
+        "verdict": "Acceptable"
+      },
+      "JPEG ~200KB": {
+        "mean_dets": 4.44,
+        "std_dets": 4.19,
+        "mean_conf": 0.5845,
+        "mean_fidelity_pct": 97.47,
+        "mean_size_kb": 180.0,
+        "verdict": "Acceptable"
+      },
+      "JPEG ~100KB": {
+        "mean_dets": 4.49,
+        "std_dets": 4.29,
+        "mean_conf": 0.5785,
+        "mean_fidelity_pct": 96.15,
+        "mean_size_kb": 96.0,
+        "verdict": "Acceptable"
+      },
+      "JPEG ~50KB": {
+        "mean_dets": 4.16,
+        "std_dets": 3.74,
+        "mean_conf": 0.566,
+        "mean_fidelity_pct": 88.43,
+        "mean_size_kb": 49.0,
+        "verdict": "Degraded"
+      }
+    },
+    "head_to_head": {
+      "sfp_fidelity_pct": 98.96,
+      "jpeg_500kb_fidelity_pct": 98.2,
+      "jpeg_200kb_fidelity_pct": 97.47,
+      "sfp_wins": true
+    },
+    "jpeg_quality_table": [
+      {
+        "target_kb": 500,
+        "actual_kb": 238.0,
+        "quality_factor": 100.0
+      },
+      {
+        "target_kb": 200,
+        "actual_kb": 180.0,
+        "quality_factor": 98.0
+      },
+      {
+        "target_kb": 100,
+        "actual_kb": 96.0,
+        "quality_factor": 88.0
+      },
+      {
+        "target_kb": 50,
+        "actual_kb": 49.0,
+        "quality_factor": 63.0
+      }
+    ]
+  }
+}

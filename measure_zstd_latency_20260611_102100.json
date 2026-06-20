@@ -1,0 +1,27 @@
+{
+  "script": "measure_zstd_latency",
+  "timestamp": "20260611_102100",
+  "datetime": "2026-06-11T10:21:00.554088",
+  "platform": {
+    "system": "Linux",
+    "node": "anonymized",
+    "machine": "aarch64",
+    "python": "3.11.2"
+  },
+  "results": {
+    "zstd_latency": {
+      "payload_file": "sfp_payload_sample.bin",
+      "payload_bytes": 537600,
+      "payload_kb": 525.0,
+      "compressed_kb": 350.3,
+      "reduction_pct": 33.3,
+      "zstd_level": 3,
+      "reps": 100,
+      "mean_encode_ms": 6.49,
+      "std_encode_ms": 0.42,
+      "min_encode_ms": 6.13,
+      "max_encode_ms": 8.54,
+      "note": "Measured on real SFP payload to avoid zstd's incompressible fast-path."
+    }
+  }
+}

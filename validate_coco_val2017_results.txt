@@ -1,0 +1,56 @@
+======================================================================
+COCO val2017 LARGE-SCALE VALIDATION RESULTS
+======================================================================
+Timestamp: 2026-06-18 18:30:14
+Dataset: COCO val2017 (5000 images attempted, 5000 successful)
+Model: YOLOv8n (yolov8n.pt)
+Pipeline: Sparsity(0.05) → INT8
+Confidence Threshold: 0.25
+IoU Matching Threshold: 0.5
+Total Runtime: 163.4s (2.7m)
+Failed Images: 0
+
+----------------------------------------------------------------------
+DETECTION FIDELITY (Paper Table: Multi-Image Validation)
+----------------------------------------------------------------------
+Mean Fidelity:           0.9880 ± 0.0322
+95% Confidence Interval: [0.9872, 0.9889]
+Median Fidelity:         0.9941
+Min Fidelity:            0.5853
+Max Fidelity:            1.0000
+
+----------------------------------------------------------------------
+DETECTION PRESERVATION
+----------------------------------------------------------------------
+Total Baseline Detections: 26502
+Total Pipeline Detections: 26468
+Preservation Rate:         0.9987 (99.9%)
+Perfect Match Images:      3868/5000 (77.4%)
+High Fidelity (≥90%):      4888/5000 (97.8%)
+
+----------------------------------------------------------------------
+CONFIDENCE PRESERVATION
+----------------------------------------------------------------------
+Mean Confidence Delta:     0.003260
+Std Confidence Delta:      0.002763
+
+----------------------------------------------------------------------
+mAP EVALUATION (COCO-Standard Metrics)
+----------------------------------------------------------------------
+Baseline mAP@50:         0.4219
+Pipeline mAP@50:         0.4217
+mAP@50 Delta:            0.0002
+Baseline mAP@50:95:      0.3129
+Pipeline mAP@50:95:      0.3129
+mAP@50:95 Delta:         0.0000
+
+----------------------------------------------------------------------
+PER-IMAGE STATISTICS
+----------------------------------------------------------------------
+Mean Baseline Dets/Image:  5.30 ± 4.98
+Mean Pipeline Dets/Image:  5.29 ± 4.98
+
+======================================================================
+PAPER-READY SUMMARY TABLE ROW
+======================================================================
+| COCO val2017 (n=5000) | 98.8% ± 0.1% | 26468/26502 (99.9%) | 0.0033 | 98% |

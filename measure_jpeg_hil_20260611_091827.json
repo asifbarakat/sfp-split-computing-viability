@@ -1,0 +1,48 @@
+{
+  "script": "measure_jpeg_hil",
+  "timestamp": "20260611_091827",
+  "datetime": "2026-06-11T09:18:27.904543",
+  "platform": {
+    "system": "Linux",
+    "node": "anonymized",
+    "machine": "aarch64",
+    "python": "3.11.2"
+  },
+  "results": {
+    "reps": 100,
+    "host": "anonymized",
+    "transmission_ms": {
+      "163": {
+        "label": "JPEG full-quality (163 KB)",
+        "payload_kb": 163,
+        "mean_ms": 2226.4,
+        "std_ms": 587.7,
+        "ci95_ms": [
+          2111.2,
+          2341.6
+        ]
+      },
+      "309": {
+        "label": "JPEG ~500KB target (309 KB)",
+        "payload_kb": 309,
+        "mean_ms": 9012.8,
+        "std_ms": 15193.9,
+        "ci95_ms": [
+          6034.8,
+          11990.8
+        ]
+      },
+      "700": {
+        "label": "SFP INT8 (700 KB, cross-check)",
+        "payload_kb": 700,
+        "mean_ms": 9492.7,
+        "std_ms": 4394.5,
+        "ci95_ms": [
+          8631.4,
+          10354.0
+        ]
+      }
+    },
+    "note": "Replaces the per-byte extrapolation in tab:jpegtx with measured HIL transmission over the tc/netem 1Mbps/150ms/2%-loss link."
+  }
+}

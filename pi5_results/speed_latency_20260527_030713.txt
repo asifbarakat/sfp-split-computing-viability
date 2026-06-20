@@ -1,0 +1,33 @@
+================================================================================
+  Experiment: speed_latency
+  Timestamp:  2026-05-27T03:07:13.328114
+  Platform:   Windows AMD64 (anonymized)
+  Python:     3.13.3
+================================================================================
+
+[SYSTEM] Booting Edge-to-Server Latency Simulator...
+
+MULTIPLEXED TENSOR PAYLOAD SIZES:
+   FP16 Payload: 2.73 MB (2800 KB)
+   INT8 Payload: 1.37 MB (1400 KB) <- Deployment Format
+--------------------------------------------------------------------------------
+
+END-TO-END LATENCY SIMULATION
+================================================================================
+Network Condition         | FP16 Tx    | FP16 Total   | INT8 Tx    | INT8 Total   | INT8 FPS
+--------------------------------------------------------------------------------
+Gigabit LAN (Perfect)     |    22.9 ms |      99.2 ms |    11.5 ms |      87.7 ms | 11.40
+Good Wi-Fi (5GHz)         |   152.9 ms |     242.2 ms |    76.5 ms |     165.7 ms |  6.03
+Standard 4G LTE           |   764.6 ms |     883.9 ms |   382.3 ms |     501.6 ms |  1.99
+Degraded 3G/IoT           |  4587.5 ms |    4781.8 ms |  2293.8 ms |    2488.0 ms |  0.40
+Heavy Congestion (<1Mbps) | 22937.6 ms |   23311.9 ms | 11468.8 ms |   11843.1 ms |  0.08
+================================================================================
+
+Key Insight: INT8 halves transmission time vs FP16 with zero detection loss.
+   At <1 Mbps: FP16 takes ~22.9s to transmit, INT8 takes ~11.5s
+
+================================================================================
+  Results saved to:
+    TXT: C:\Users\anon\Downloads\tests\pi5_results\speed_latency_20260527_030713.txt
+    JSON: C:\Users\anon\Downloads\tests\pi5_results\speed_latency_20260527_030713.json
+================================================================================

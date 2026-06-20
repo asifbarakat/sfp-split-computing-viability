@@ -1,0 +1,31 @@
+================================================================================
+  Experiment: eval_feature_inversion
+  Timestamp:  2026-06-11T04:56:20.998010
+  Platform:   Windows AMD64 (anonymized)
+  Python:     3.13.3
+================================================================================
+
+device=cuda n_train=300 n_eval=100 epochs=15
+extracting transmitted SFP (train/eval) ...
+  ep1/15 L1=12.924
+  ep5/15 L1=6.803
+  ep10/15 L1=5.967
+  ep15/15 L1=5.411
+saved paper\figures\fig_inversion.png (orig | reconstruction pairs)
+n_train: 300
+n_eval: 100
+epochs: 15
+psnr_db_mean: 19.04
+psnr_db_std: 2.43
+ssim_mean: 0.57
+ssim_std: 0.147
+orig_imgs_with_face: 39
+recon_imgs_with_face: 54
+train_s: 187.7
+attacker_input: transmitted SFP (sparsity tau=0.05 + INT8) at layers 4/6/9
+
+================================================================================
+  Results saved to:
+    TXT: C:\Users\anon\Downloads\tests\pi5_results\eval_feature_inversion_20260611_045620.txt
+    JSON: C:\Users\anon\Downloads\tests\pi5_results\eval_feature_inversion_20260611_045620.json
+================================================================================

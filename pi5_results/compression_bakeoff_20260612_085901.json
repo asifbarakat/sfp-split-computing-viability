@@ -1,0 +1,89 @@
+{
+  "script": "compression_bakeoff",
+  "timestamp": "20260612_085901",
+  "datetime": "2026-06-12T08:59:01.896259",
+  "platform": {
+    "system": "Windows",
+    "node": "anonymized",
+    "machine": "AMD64",
+    "python": "3.13.3"
+  },
+  "results": {
+    "n_images": 200,
+    "dense_int8_kb": 508.6,
+    "coders": [
+      {
+        "coder": "brotli-11",
+        "mean_kb": 291.1,
+        "mean_ms": 1007.56,
+        "reduction_pct_vs_dense": 42.8,
+        "canonical_700kb_equiv": 401.0,
+        "lossless_roundtrip": true
+      },
+      {
+        "coder": "lzma",
+        "mean_kb": 294.0,
+        "mean_ms": 115.5,
+        "reduction_pct_vs_dense": 42.2,
+        "canonical_700kb_equiv": 405.0,
+        "lossless_roundtrip": true
+      },
+      {
+        "coder": "zstd-19",
+        "mean_kb": 320.8,
+        "mean_ms": 99.48,
+        "reduction_pct_vs_dense": 36.9,
+        "canonical_700kb_equiv": 442.0,
+        "lossless_roundtrip": true
+      },
+      {
+        "coder": "zstd-22",
+        "mean_kb": 320.8,
+        "mean_ms": 98.49,
+        "reduction_pct_vs_dense": 36.9,
+        "canonical_700kb_equiv": 442.0,
+        "lossless_roundtrip": true
+      },
+      {
+        "coder": "bz2-9",
+        "mean_kb": 321.0,
+        "mean_ms": 33.65,
+        "reduction_pct_vs_dense": 36.9,
+        "canonical_700kb_equiv": 442.0,
+        "lossless_roundtrip": true
+      },
+      {
+        "coder": "zstd-3",
+        "mean_kb": 327.6,
+        "mean_ms": 3.11,
+        "reduction_pct_vs_dense": 35.6,
+        "canonical_700kb_equiv": 451.0,
+        "lossless_roundtrip": true
+      },
+      {
+        "coder": "zlib-9",
+        "mean_kb": 328.5,
+        "mean_ms": 53.21,
+        "reduction_pct_vs_dense": 35.4,
+        "canonical_700kb_equiv": 452.0,
+        "lossless_roundtrip": true
+      },
+      {
+        "coder": "png-tiled",
+        "mean_kb": 340.8,
+        "mean_ms": 71.26,
+        "reduction_pct_vs_dense": 33.0,
+        "canonical_700kb_equiv": 469.0,
+        "lossless_roundtrip": true
+      },
+      {
+        "coder": "lz4",
+        "mean_kb": 467.4,
+        "mean_ms": 0.68,
+        "reduction_pct_vs_dense": 8.1,
+        "canonical_700kb_equiv": 643.0,
+        "lossless_roundtrip": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "script": "simulate_combined_pipeline",
+  "timestamp": "20260525_025550",
+  "datetime": "2026-05-25T02:55:50.061377",
+  "platform": {
+    "system": "Linux",
+    "node": "anonymized",
+    "machine": "aarch64",
+    "python": "3.11.2"
+  },
+  "results": {
+    "num_images": 20,
+    "aggregate_pipelines": {
+      "Clean Split": {
+        "mean_dets": 3.2,
+        "std_dets": 2.93,
+        "mean_conf": 0.6509,
+        "mean_preserve_pct": 100.0,
+        "mean_sparsity_pct": 0.0,
+        "status": "CEILING"
+      },
+      "Correct (S->Q)": {
+        "mean_dets": 3.25,
+        "std_dets": 3.01,
+        "mean_conf": 0.651,
+        "mean_preserve_pct": 100.71,
+        "mean_sparsity_pct": 6.92,
+        "status": "SAFE"
+      },
+      "Wrong (Q->S)": {
+        "mean_dets": 3.25,
+        "std_dets": 3.01,
+        "mean_conf": 0.6507,
+        "mean_preserve_pct": 100.71,
+        "mean_sparsity_pct": 6.93,
+        "status": "UNEXPECTED"
+      },
+      "Adaptive P30": {
+        "mean_dets": 3.1,
+        "std_dets": 2.92,
+        "mean_conf": 0.6538,
+        "mean_preserve_pct": 98.87,
+        "mean_sparsity_pct": 30.0,
+        "status": "SAFE"
+      }
+    },
+    "physics_trap": {
+      "correct_order_mean_sparsity": 6.9245,
+      "wrong_order_mean_sparsity": 6.9298,
+      "confirmed": false
+    },
+    "payload_sizes": {
+      "raw_jpeg_kb": 6200,
+      "fp16_kb": 1400.0,
+      "int8_kb": 700.0
+    }
+  }
+}

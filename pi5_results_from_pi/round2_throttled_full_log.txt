@@ -1,0 +1,141 @@
+============================================================================
+  Pi 5 MASTER TEST RUNNER
+  Timestamp: Mon May 25 03:21:44 AM +06 2026
+  Results:   /home/anonymized/thesis_tests/pi5_results/
+============================================================================
+
+--- SYSTEM INFO ---
+Linux anonymized 6.12.75+rpt-rpi-2712 #1 SMP PREEMPT Debian 1:6.12.75-1+rpt1~bookworm (2026-03-11) aarch64 GNU/Linux
+Python 3.11.2
+
+============================================================================
+  [1/9] Running: simulate_quantization.py
+============================================================================
+Traceback (most recent call last):
+  File "/home/anonymized/thesis_tests/simulate_quantization.py", line 1, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+  [FAIL] simulate_quantization.py exited with error
+temp=48.8'C
+
+
+============================================================================
+  [2/9] Running: speed.py
+============================================================================
+Traceback (most recent call last):
+  File "/home/anonymized/thesis_tests/speed.py", line 1, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+  [FAIL] speed.py exited with error
+temp=49.9'C
+
+
+============================================================================
+  [3/9] Running: benchmark_baselines.py
+============================================================================
+Traceback (most recent call last):
+  File "/home/anonymized/thesis_tests/benchmark_baselines.py", line 1, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+  [FAIL] benchmark_baselines.py exited with error
+temp=48.8'C
+
+
+============================================================================
+  [4/9] Running: simulate_threshold_sweep.py
+============================================================================
+Traceback (most recent call last):
+  File "/home/anonymized/thesis_tests/simulate_threshold_sweep.py", line 1, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+  [FAIL] simulate_threshold_sweep.py exited with error
+temp=49.4'C
+
+
+============================================================================
+  [5/9] Running: simulate_combined_pipeline.py
+============================================================================
+Traceback (most recent call last):
+  File "/home/anonymized/thesis_tests/simulate_combined_pipeline.py", line 1, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+  [FAIL] simulate_combined_pipeline.py exited with error
+temp=48.3'C
+
+
+============================================================================
+  [6/9] Running: simulate_ablation.py
+============================================================================
+Traceback (most recent call last):
+  File "/home/anonymized/thesis_tests/simulate_ablation.py", line 1, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+  [FAIL] simulate_ablation.py exited with error
+temp=49.9'C
+
+
+============================================================================
+  [7/9] Running: simulate_packet_loss.py
+============================================================================
+Traceback (most recent call last):
+  File "/home/anonymized/thesis_tests/simulate_packet_loss.py", line 1, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+  [FAIL] simulate_packet_loss.py exited with error
+temp=48.8'C
+
+
+============================================================================
+  [8/9] Running: simulate_jpeg_baseline.py
+============================================================================
+Traceback (most recent call last):
+  File "/home/anonymized/thesis_tests/simulate_jpeg_baseline.py", line 1, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+  [FAIL] simulate_jpeg_baseline.py exited with error
+temp=50.5'C
+
+
+============================================================================
+  [9/9] Running: validate_multi_image.py
+============================================================================
+Traceback (most recent call last):
+  File "/home/anonymized/thesis_tests/validate_multi_image.py", line 1, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+  [FAIL] validate_multi_image.py exited with error
+temp=49.9'C
+
+
+============================================================================
+  TEST SESSION COMPLETE
+============================================================================
+  Passed:  0 / 9
+  Failed:  9 / 9
+
+  All output files:
+-rw-r--r-- 1 anonymized anonymized   762 May 25 02:54 /home/anonymized/thesis_tests/pi5_results/benchmark_baselines_20260525_025225.json
+-rw-r--r-- 1 anonymized anonymized  1859 May 25 02:54 /home/anonymized/thesis_tests/pi5_results/benchmark_baselines_20260525_025225.txt
+-rw-r--r-- 1 anonymized anonymized 53342 May 25 03:00 /home/anonymized/thesis_tests/pi5_results/round1_stock_full_log.txt
+-rw-r--r-- 1 root        root         4629 May 25 03:21 /home/anonymized/thesis_tests/pi5_results/round2_throttled_full_log.txt
+-rw-r--r-- 1 anonymized anonymized  5808 May 25 02:56 /home/anonymized/thesis_tests/pi5_results/simulate_ablation_20260525_025627.json
+-rw-r--r-- 1 anonymized anonymized  6894 May 25 02:56 /home/anonymized/thesis_tests/pi5_results/simulate_ablation_20260525_025627.txt
+-rw-r--r-- 1 anonymized anonymized  1417 May 25 02:56 /home/anonymized/thesis_tests/pi5_results/simulate_combined_pipeline_20260525_025550.json
+-rw-r--r-- 1 anonymized anonymized  5019 May 25 02:56 /home/anonymized/thesis_tests/pi5_results/simulate_combined_pipeline_20260525_025550.txt
+-rw-r--r-- 1 anonymized anonymized  2188 May 25 02:59 /home/anonymized/thesis_tests/pi5_results/simulate_jpeg_baseline_20260525_025849.json
+-rw-r--r-- 1 anonymized anonymized  5574 May 25 02:59 /home/anonymized/thesis_tests/pi5_results/simulate_jpeg_baseline_20260525_025849.txt
+-rw-r--r-- 1 anonymized anonymized  2063 May 25 02:58 /home/anonymized/thesis_tests/pi5_results/simulate_packet_loss_20260525_025701.json
+-rw-r--r-- 1 anonymized anonymized  4844 May 25 02:58 /home/anonymized/thesis_tests/pi5_results/simulate_packet_loss_20260525_025701.txt
+-rw-r--r-- 1 anonymized anonymized  1222 May 25 02:52 /home/anonymized/thesis_tests/pi5_results/simulate_quantization_20260525_025217.json
+-rw-r--r-- 1 anonymized anonymized  1812 May 25 02:52 /home/anonymized/thesis_tests/pi5_results/simulate_quantization_20260525_025217.txt
+-rw-r--r-- 1 anonymized anonymized  5208 May 25 02:55 /home/anonymized/thesis_tests/pi5_results/simulate_threshold_sweep_20260525_025442.json
+-rw-r--r-- 1 anonymized anonymized  6405 May 25 02:55 /home/anonymized/thesis_tests/pi5_results/simulate_threshold_sweep_20260525_025442.txt
+-rw-r--r-- 1 anonymized anonymized  1747 May 25 02:52 /home/anonymized/thesis_tests/pi5_results/speed_latency_20260525_025222.json
+-rw-r--r-- 1 anonymized anonymized  1869 May 25 02:52 /home/anonymized/thesis_tests/pi5_results/speed_latency_20260525_025222.txt
+-rw-r--r-- 1 anonymized anonymized 19248 May 25 03:00 /home/anonymized/thesis_tests/pi5_results/validate_multi_image_20260525_025932.json
+-rw-r--r-- 1 anonymized anonymized  7200 May 25 03:00 /home/anonymized/thesis_tests/pi5_results/validate_multi_image_20260525_025932.txt
+
+  To review results:
+    cat /home/anonymized/thesis_tests/pi5_results/simulate_threshold_sweep_*.txt
+    python3 -m json.tool /home/anonymized/thesis_tests/pi5_results/simulate_threshold_sweep_*.json
+============================================================================

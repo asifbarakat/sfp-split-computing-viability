@@ -1,0 +1,244 @@
+{
+  "script": "measure_energy_pi5",
+  "tag": "stock_clean",
+  "timestamp": "20260618_184524",
+  "idle_power_w": 2.301,
+  "temp_start_c": 59.3,
+  "config": {
+    "frames": 100,
+    "repeats": 3,
+    "tau": 0.05
+  },
+  "runs": {
+    "full": [
+      {
+        "label": "full",
+        "frames": 100,
+        "wall_s": 30.71,
+        "samples": 1160,
+        "mean_power_w": 6.044,
+        "dynamic_power_w": 3.743,
+        "latency_ms_per_frame": 307.1,
+        "energy_j_per_frame_total": 1.8556,
+        "energy_j_per_frame_dynamic": 1.1493
+      },
+      {
+        "label": "full",
+        "frames": 100,
+        "wall_s": 30.213,
+        "samples": 1140,
+        "mean_power_w": 6.126,
+        "dynamic_power_w": 3.825,
+        "latency_ms_per_frame": 302.13,
+        "energy_j_per_frame_total": 1.8503,
+        "energy_j_per_frame_dynamic": 1.1554
+      },
+      {
+        "label": "full",
+        "frames": 100,
+        "wall_s": 30.009,
+        "samples": 1131,
+        "mean_power_w": 6.058,
+        "dynamic_power_w": 3.757,
+        "latency_ms_per_frame": 300.09,
+        "energy_j_per_frame_total": 1.817,
+        "energy_j_per_frame_dynamic": 1.1269
+      }
+    ],
+    "sfp_edge": [
+      {
+        "label": "sfp_edge",
+        "frames": 100,
+        "wall_s": 16.196,
+        "samples": 600,
+        "mean_power_w": 5.928,
+        "dynamic_power_w": 3.627,
+        "latency_ms_per_frame": 161.96,
+        "energy_j_per_frame_total": 0.9586,
+        "energy_j_per_frame_dynamic": 0.5865
+      },
+      {
+        "label": "sfp_edge",
+        "frames": 100,
+        "wall_s": 15.763,
+        "samples": 584,
+        "mean_power_w": 5.871,
+        "dynamic_power_w": 3.571,
+        "latency_ms_per_frame": 157.63,
+        "energy_j_per_frame_total": 0.9248,
+        "energy_j_per_frame_dynamic": 0.5624
+      },
+      {
+        "label": "sfp_edge",
+        "frames": 100,
+        "wall_s": 16.128,
+        "samples": 599,
+        "mean_power_w": 5.958,
+        "dynamic_power_w": 3.658,
+        "latency_ms_per_frame": 161.28,
+        "energy_j_per_frame_total": 0.96,
+        "energy_j_per_frame_dynamic": 0.5893
+      }
+    ],
+    "sfp_edge_deployed": [
+      {
+        "label": "sfp_edge_deployed",
+        "frames": 100,
+        "wall_s": 17.083,
+        "samples": 636,
+        "mean_power_w": 5.705,
+        "dynamic_power_w": 3.404,
+        "latency_ms_per_frame": 170.83,
+        "energy_j_per_frame_total": 0.974,
+        "energy_j_per_frame_dynamic": 0.5812
+      },
+      {
+        "label": "sfp_edge_deployed",
+        "frames": 100,
+        "wall_s": 17.16,
+        "samples": 636,
+        "mean_power_w": 5.651,
+        "dynamic_power_w": 3.35,
+        "latency_ms_per_frame": 171.6,
+        "energy_j_per_frame_total": 0.9692,
+        "energy_j_per_frame_dynamic": 0.5746
+      },
+      {
+        "label": "sfp_edge_deployed",
+        "frames": 100,
+        "wall_s": 16.811,
+        "samples": 625,
+        "mean_power_w": 5.799,
+        "dynamic_power_w": 3.498,
+        "latency_ms_per_frame": 168.11,
+        "energy_j_per_frame_total": 0.9741,
+        "energy_j_per_frame_dynamic": 0.5876
+      }
+    ],
+    "jpeg": [
+      {
+        "label": "jpeg",
+        "frames": 100,
+        "wall_s": 0.561,
+        "samples": 23,
+        "mean_power_w": 3.307,
+        "dynamic_power_w": 1.006,
+        "latency_ms_per_frame": 5.61,
+        "energy_j_per_frame_total": 0.0178,
+        "energy_j_per_frame_dynamic": 0.0054
+      },
+      {
+        "label": "jpeg",
+        "frames": 100,
+        "wall_s": 0.555,
+        "samples": 24,
+        "mean_power_w": 3.59,
+        "dynamic_power_w": 1.29,
+        "latency_ms_per_frame": 5.55,
+        "energy_j_per_frame_total": 0.0199,
+        "energy_j_per_frame_dynamic": 0.0071
+      },
+      {
+        "label": "jpeg",
+        "frames": 100,
+        "wall_s": 0.555,
+        "samples": 24,
+        "mean_power_w": 3.523,
+        "dynamic_power_w": 1.222,
+        "latency_ms_per_frame": 5.55,
+        "energy_j_per_frame_total": 0.0193,
+        "energy_j_per_frame_dynamic": 0.0067
+      }
+    ]
+  },
+  "summary": {
+    "full": {
+      "latency_ms_per_frame": {
+        "mean": 303.1067,
+        "std": 3.6056
+      },
+      "mean_power_w": {
+        "mean": 6.076,
+        "std": 0.0439
+      },
+      "dynamic_power_w": {
+        "mean": 3.775,
+        "std": 0.0439
+      },
+      "energy_j_per_frame_total": {
+        "mean": 1.841,
+        "std": 0.0209
+      },
+      "energy_j_per_frame_dynamic": {
+        "mean": 1.1439,
+        "std": 0.015
+      }
+    },
+    "sfp_edge": {
+      "latency_ms_per_frame": {
+        "mean": 160.29,
+        "std": 2.3286
+      },
+      "mean_power_w": {
+        "mean": 5.919,
+        "std": 0.0442
+      },
+      "dynamic_power_w": {
+        "mean": 3.6187,
+        "std": 0.0441
+      },
+      "energy_j_per_frame_total": {
+        "mean": 0.9478,
+        "std": 0.0199
+      },
+      "energy_j_per_frame_dynamic": {
+        "mean": 0.5794,
+        "std": 0.0148
+      }
+    },
+    "sfp_edge_deployed": {
+      "latency_ms_per_frame": {
+        "mean": 170.18,
+        "std": 1.8335
+      },
+      "mean_power_w": {
+        "mean": 5.7183,
+        "std": 0.0749
+      },
+      "dynamic_power_w": {
+        "mean": 3.4173,
+        "std": 0.0749
+      },
+      "energy_j_per_frame_total": {
+        "mean": 0.9724,
+        "std": 0.0028
+      },
+      "energy_j_per_frame_dynamic": {
+        "mean": 0.5811,
+        "std": 0.0065
+      }
+    },
+    "jpeg": {
+      "latency_ms_per_frame": {
+        "mean": 5.57,
+        "std": 0.0346
+      },
+      "mean_power_w": {
+        "mean": 3.4733,
+        "std": 0.1479
+      },
+      "dynamic_power_w": {
+        "mean": 1.1727,
+        "std": 0.1483
+      },
+      "energy_j_per_frame_total": {
+        "mean": 0.019,
+        "std": 0.0011
+      },
+      "energy_j_per_frame_dynamic": {
+        "mean": 0.0064,
+        "std": 0.0009
+      }
+    }
+  }
+}

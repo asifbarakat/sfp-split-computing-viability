@@ -1,0 +1,22 @@
+{
+  "model": "fasterrcnn_resnet50_fpn",
+  "n_images_with_dets": 4996,
+  "total_baseline_dets": 173398,
+  "tau": 0.05,
+  "conf": 0.001,
+  "mean_fidelity_pct": 98.8,
+  "fidelity_ci95": 0.06,
+  "fidelity_std": 1.99,
+  "high_ge90_frac": 0.991,
+  "avg_sparsity_pct": 64.48,
+  "payload_kb_int8": 25500.0,
+  "seconds": 2017.7,
+  "real_gt_n_images": 5000,
+  "real_gt_baseline_map50": 0.5854,
+  "real_gt_baseline_map5095": 0.3695,
+  "real_gt_compressed_map50": 0.5855,
+  "real_gt_compressed_map5095": 0.3694,
+  "real_gt_map50_delta": -0.0001,
+  "real_gt_map5095_delta": 0.0001,
+  "real_gt_note": "COCO val2017 ground truth; baseline vs SFP-compressed fasterrcnn_resnet50_fpn mAP -- operator accuracy cost = delta"
+}

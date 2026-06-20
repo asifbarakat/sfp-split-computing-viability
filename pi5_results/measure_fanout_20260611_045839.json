@@ -1,0 +1,25 @@
+{
+  "script": "measure_fanout",
+  "timestamp": "20260611_045839",
+  "datetime": "2026-06-11T04:58:39.500802",
+  "platform": {
+    "system": "Windows",
+    "node": "anonymized",
+    "machine": "AMD64",
+    "python": "3.13.3"
+  },
+  "results": {
+    "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "cores": 12,
+    "single_full_ms": 129.74,
+    "single_neckhead_ms": 70.11,
+    "single_fanout": 1.85,
+    "concurrent_full_fps": 28.9,
+    "concurrent_neckhead_fps": 57.1,
+    "measured_fanout": 1.98,
+    "streams_per_server_at_1fps": {
+      "codec": 28.9,
+      "sfp": 57.1
+    }
+  }
+}

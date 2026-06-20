@@ -1,0 +1,183 @@
+================================================================================
+  Experiment: simulate_threshold_sweep
+  Timestamp:  2026-06-08T22:40:38.061953
+  Platform:   Windows AMD64 (anonymized)
+  Python:     3.13.3
+================================================================================
+
+[SYSTEM] Loaded 100 images for multi-image sweep
+[SYSTEM] Booting YOLOv8n for Multi-Image Sparsity Sweep...
+
+===============================================================================================
+  MULTI-IMAGE SPARSITY THRESHOLD SWEEP (n=100)
+===============================================================================================
+
+Processing 100 images across 10 thresholds...
+(===============================================================================================)
+
+  [ 1/100] 000000000009.jpg          baseline=4 dets
+  [ 2/100] 000000000025.jpg          baseline=1 dets
+  [ 3/100] 000000000030.jpg          baseline=1 dets
+  [ 4/100] 000000000034.jpg          baseline=1 dets
+  [ 5/100] 000000000036.jpg          baseline=2 dets
+  [ 6/100] 000000000042.jpg          baseline=2 dets
+  [ 7/100] 000000000049.jpg          baseline=6 dets
+  [ 8/100] 000000000061.jpg          baseline=2 dets
+  [ 9/100] 000000000064.jpg          baseline=4 dets
+  [10/100] 000000000071.jpg          baseline=4 dets
+  [11/100] 000000000072.jpg          baseline=1 dets
+  [12/100] 000000000073.jpg          baseline=1 dets
+  [13/100] 000000000074.jpg          baseline=7 dets
+  [14/100] 000000000077.jpg          baseline=5 dets
+  [15/100] 000000000078.jpg          baseline=3 dets
+  [16/100] 000000000081.jpg          baseline=1 dets
+  [17/100] 000000000086.jpg          baseline=3 dets
+  [18/100] 000000000089.jpg          baseline=13 dets
+  [19/100] 000000000092.jpg          baseline=2 dets
+  [20/100] 000000000094.jpg          baseline=1 dets
+  [21/100] 000000000109.jpg          baseline=6 dets
+  [22/100] 000000000110.jpg          baseline=18 dets
+  [23/100] 000000000113.jpg          baseline=7 dets
+  [24/100] 000000000127.jpg          baseline=6 dets
+  [25/100] 000000000133.jpg          baseline=1 dets
+  [26/100] 000000000136.jpg          baseline=4 dets
+  [27/100] 000000000138.jpg          baseline=11 dets
+  [28/100] 000000000142.jpg          baseline=6 dets
+  [29/100] 000000000143.jpg          baseline=6 dets
+  [30/100] 000000000144.jpg          baseline=4 dets
+  [31/100] 000000000149.jpg          baseline=9 dets
+  [32/100] 000000000151.jpg          baseline=1 dets
+  [33/100] 000000000154.jpg          baseline=3 dets
+  [34/100] 000000000164.jpg          baseline=6 dets
+  [35/100] 000000000165.jpg          baseline=6 dets
+  [36/100] 000000000192.jpg          baseline=5 dets
+  [37/100] 000000000194.jpg          baseline=4 dets
+  [38/100] 000000000196.jpg          baseline=30 dets
+  [39/100] 000000000201.jpg          baseline=12 dets
+  [40/100] 000000000208.jpg          baseline=2 dets
+  [41/100] 000000000241.jpg          baseline=12 dets
+  [42/100] 000000000247.jpg          baseline=4 dets
+  [43/100] 000000000250.jpg          baseline=0 dets
+  [44/100] 000000000257.jpg          baseline=23 dets
+  [45/100] 000000000260.jpg          baseline=4 dets
+  [46/100] 000000000263.jpg          baseline=2 dets
+  [47/100] 000000000283.jpg          baseline=6 dets
+  [48/100] 000000000294.jpg          baseline=4 dets
+  [49/100] 000000000307.jpg          baseline=3 dets
+  [50/100] 000000000308.jpg          baseline=12 dets
+  [51/100] 000000000309.jpg          baseline=2 dets
+  [52/100] 000000000312.jpg          baseline=4 dets
+  [53/100] 000000000315.jpg          baseline=8 dets
+  [54/100] 000000000321.jpg          baseline=4 dets
+  [55/100] 000000000322.jpg          baseline=3 dets
+  [56/100] 000000000326.jpg          baseline=2 dets
+  [57/100] 000000000328.jpg          baseline=7 dets
+  [58/100] 000000000332.jpg          baseline=10 dets
+  [59/100] 000000000338.jpg          baseline=7 dets
+  [60/100] 000000000349.jpg          baseline=3 dets
+  [61/100] 000000000357.jpg          baseline=2 dets
+  [62/100] 000000000359.jpg          baseline=2 dets
+  [63/100] 000000000360.jpg          baseline=1 dets
+  [64/100] 000000000368.jpg          baseline=10 dets
+  [65/100] 000000000370.jpg          baseline=2 dets
+  [66/100] 000000000382.jpg          baseline=3 dets
+  [67/100] 000000000384.jpg          baseline=3 dets
+  [68/100] 000000000387.jpg          baseline=1 dets
+  [69/100] 000000000389.jpg          baseline=9 dets
+  [70/100] 000000000394.jpg          baseline=3 dets
+  [71/100] 000000000395.jpg          baseline=10 dets
+  [72/100] 000000000397.jpg          baseline=1 dets
+  [73/100] 000000000400.jpg          baseline=2 dets
+  [74/100] 000000000404.jpg          baseline=3 dets
+  [75/100] 000000000415.jpg          baseline=4 dets
+  [76/100] 000000000419.jpg          baseline=2 dets
+  [77/100] 000000000428.jpg          baseline=3 dets
+  [78/100] 000000000431.jpg          baseline=2 dets
+  [79/100] 000000000436.jpg          baseline=3 dets
+  [80/100] 000000000438.jpg          baseline=20 dets
+  [81/100] 000000000443.jpg          baseline=4 dets
+  [82/100] 000000000446.jpg          baseline=7 dets
+  [83/100] 000000000450.jpg          baseline=8 dets
+  [84/100] 000000000459.jpg          baseline=2 dets
+  [85/100] 000000000471.jpg          baseline=1 dets
+  [86/100] 000000000472.jpg          baseline=1 dets
+  [87/100] 000000000474.jpg          baseline=2 dets
+  [88/100] 000000000486.jpg          baseline=1 dets
+  [89/100] 000000000488.jpg          baseline=6 dets
+  [90/100] 000000000490.jpg          baseline=2 dets
+  [91/100] 000000000491.jpg          baseline=1 dets
+  [92/100] 000000000502.jpg          baseline=1 dets
+  [93/100] 000000000508.jpg          baseline=0 dets
+  [94/100] 000000000510.jpg          baseline=4 dets
+  [95/100] 000000000514.jpg          baseline=0 dets
+  [96/100] 000000000520.jpg          baseline=10 dets
+  [97/100] 000000000529.jpg          baseline=4 dets
+  [98/100] 000000000531.jpg          baseline=6 dets
+  [99/100] 000000000532.jpg          baseline=5 dets
+  [100/100] 000000000536.jpg          baseline=3 dets
+
+===============================================================================================
+  AGGREGATE RESULTS (n=100 images, mean +/- std)
+===============================================================================================
+
+ Threshold |  Mean Dets |     Std |  Mean Conf |     Std |  Preserve% |  Avg Sprs% | Status
+───────────────────────────────────────────────────────────────────────────────────────────────
+      0.00 |        4.9 |    4.9 |      0.576 |  0.187 |      99.7% |       0.0% | SAFE
+      0.01 |        4.9 |    4.9 |      0.576 |  0.187 |      99.7% |       1.3% | SAFE
+      0.03 |        4.9 |    4.8 |      0.576 |  0.188 |      99.5% |       4.1% | SAFE
+      0.05 |        4.8 |    4.8 |      0.578 |  0.188 |      98.7% |       7.0% | SAFE
+      0.07 |        4.8 |    4.8 |      0.578 |  0.189 |      98.8% |      10.0% | SAFE
+      0.10 |        4.8 |    4.9 |      0.583 |  0.186 |      96.7% |      15.0% | SAFE
+      0.15 |        4.5 |    4.7 |      0.587 |  0.187 |      93.1% |      24.8% | MARGINAL
+      0.20 |        4.1 |    4.3 |      0.584 |  0.191 |      87.6% |      37.0% | MARGINAL
+      0.30 |        0.9 |    1.1 |      0.267 |  0.272 |      27.2% |      80.0% | CRITICAL
+      0.50 |        0.8 |    1.1 |      0.231 |  0.260 |      24.4% |      86.7% | CRITICAL
+───────────────────────────────────────────────────────────────────────────────────────────────
+
+===============================================================================================
+  GENERALIZED CLIFF ANALYSIS (n=100)
+===============================================================================================
+
+  OPTIMAL SAFE THRESHOLD: tau = 0.10
+     -> Mean Detections: 4.8 +/- 4.9
+     -> Mean Confidence: 0.583 +/- 0.186
+     -> Detection Preservation: 96.7%
+     -> Average Sparsity: 15.0%
+
+  GENERALIZED CLIFF AT: tau = 0.30
+     -> Detection Preservation drops to 27.2%
+     -> Mean Detections: 0.9 +/- 1.1
+     -> This confirms the cliff generalizes across 100 diverse images
+
+===============================================================================================
+  PER-LAYER SPARSITY BREAKDOWN (Mean across 100 images)
+===============================================================================================
+
+ Threshold |   L4 Sprs% |   L6 Sprs% |   L9 Sprs% |  Avg Sprs%
+────────────────────────────────────────────────────────────
+      0.00 |       0.0% |       0.0% |       0.0% |       0.0%
+      0.01 |       1.6% |       1.5% |       1.0% |       1.3%
+      0.03 |       4.7% |       4.5% |       3.1% |       4.1%
+      0.05 |       7.9% |       7.5% |       5.5% |       7.0%
+      0.07 |      11.2% |      10.7% |       8.3% |      10.0%
+      0.10 |      16.2% |      15.6% |      13.3% |      15.0%
+      0.15 |      25.3% |      25.1% |      24.1% |      24.8%
+      0.20 |      35.3% |      37.0% |      38.6% |      37.0%
+      0.30 |      65.6% |      82.5% |      91.9% |      80.0%
+      0.50 |      75.5% |      89.5% |      95.0% |      86.7%
+────────────────────────────────────────────────────────────
+
+Baseline Stats: 485 total detections across 100 images (mean: 4.8 per image)
+
+===============================================================================================
+  KEY FINDING FOR PAPER
+===============================================================================================
+   Previous n=1 result: Safe zone 0.00-0.07, cliff at 0.30
+   Multi-image (n=100) result: Safe threshold = 0.10, cliff at 0.3
+   CONFIRMED: Multi-image analysis validates the n=1 conclusions
+
+================================================================================
+  Results saved to:
+    TXT: C:\Users\anon\Downloads\tests\pi5_results\simulate_threshold_sweep_20260608_224038.txt
+    JSON: C:\Users\anon\Downloads\tests\pi5_results\simulate_threshold_sweep_20260608_224038.json
+================================================================================

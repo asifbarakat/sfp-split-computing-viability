@@ -1,0 +1,187 @@
+{
+  "script": "measure_energy_pi5",
+  "tag": "throttled",
+  "timestamp": "20260618_182321",
+  "idle_power_w": 1.97,
+  "temp_start_c": 47.7,
+  "config": {
+    "frames": 100,
+    "repeats": 3,
+    "tau": 0.05
+  },
+  "runs": {
+    "full": [
+      {
+        "label": "full",
+        "frames": 100,
+        "wall_s": 63.338,
+        "samples": 2399,
+        "mean_power_w": 3.25,
+        "dynamic_power_w": 1.28,
+        "latency_ms_per_frame": 633.38,
+        "energy_j_per_frame_total": 2.058,
+        "energy_j_per_frame_dynamic": 0.8105
+      },
+      {
+        "label": "full",
+        "frames": 100,
+        "wall_s": 60.511,
+        "samples": 2312,
+        "mean_power_w": 3.362,
+        "dynamic_power_w": 1.392,
+        "latency_ms_per_frame": 605.11,
+        "energy_j_per_frame_total": 2.0342,
+        "energy_j_per_frame_dynamic": 0.8421
+      },
+      {
+        "label": "full",
+        "frames": 100,
+        "wall_s": 53.279,
+        "samples": 2103,
+        "mean_power_w": 3.039,
+        "dynamic_power_w": 1.069,
+        "latency_ms_per_frame": 532.79,
+        "energy_j_per_frame_total": 1.6191,
+        "energy_j_per_frame_dynamic": 0.5694
+      }
+    ],
+    "sfp_edge": [
+      {
+        "label": "sfp_edge",
+        "frames": 100,
+        "wall_s": 30.977,
+        "samples": 1180,
+        "mean_power_w": 3.303,
+        "dynamic_power_w": 1.332,
+        "latency_ms_per_frame": 309.77,
+        "energy_j_per_frame_total": 1.0229,
+        "energy_j_per_frame_dynamic": 0.4126
+      },
+      {
+        "label": "sfp_edge",
+        "frames": 100,
+        "wall_s": 26.908,
+        "samples": 1066,
+        "mean_power_w": 2.925,
+        "dynamic_power_w": 0.954,
+        "latency_ms_per_frame": 269.08,
+        "energy_j_per_frame_total": 0.7865,
+        "energy_j_per_frame_dynamic": 0.2566
+      },
+      {
+        "label": "sfp_edge",
+        "frames": 100,
+        "wall_s": 26.92,
+        "samples": 1067,
+        "mean_power_w": 2.956,
+        "dynamic_power_w": 0.986,
+        "latency_ms_per_frame": 269.2,
+        "energy_j_per_frame_total": 0.7953,
+        "energy_j_per_frame_dynamic": 0.2652
+      }
+    ],
+    "jpeg": [
+      {
+        "label": "jpeg",
+        "frames": 100,
+        "wall_s": 0.9,
+        "samples": 37,
+        "mean_power_w": 2.298,
+        "dynamic_power_w": 0.327,
+        "latency_ms_per_frame": 9.0,
+        "energy_j_per_frame_total": 0.0207,
+        "energy_j_per_frame_dynamic": 0.0029
+      },
+      {
+        "label": "jpeg",
+        "frames": 100,
+        "wall_s": 0.877,
+        "samples": 37,
+        "mean_power_w": 2.206,
+        "dynamic_power_w": 0.236,
+        "latency_ms_per_frame": 8.77,
+        "energy_j_per_frame_total": 0.0193,
+        "energy_j_per_frame_dynamic": 0.0021
+      },
+      {
+        "label": "jpeg",
+        "frames": 100,
+        "wall_s": 0.877,
+        "samples": 37,
+        "mean_power_w": 2.45,
+        "dynamic_power_w": 0.48,
+        "latency_ms_per_frame": 8.77,
+        "energy_j_per_frame_total": 0.0215,
+        "energy_j_per_frame_dynamic": 0.0042
+      }
+    ]
+  },
+  "summary": {
+    "full": {
+      "latency_ms_per_frame": {
+        "mean": 590.4267,
+        "std": 51.8776
+      },
+      "mean_power_w": {
+        "mean": 3.217,
+        "std": 0.164
+      },
+      "dynamic_power_w": {
+        "mean": 1.247,
+        "std": 0.164
+      },
+      "energy_j_per_frame_total": {
+        "mean": 1.9038,
+        "std": 0.2468
+      },
+      "energy_j_per_frame_dynamic": {
+        "mean": 0.7407,
+        "std": 0.1492
+      }
+    },
+    "sfp_edge": {
+      "latency_ms_per_frame": {
+        "mean": 282.6833,
+        "std": 23.4578
+      },
+      "mean_power_w": {
+        "mean": 3.0613,
+        "std": 0.2099
+      },
+      "dynamic_power_w": {
+        "mean": 1.0907,
+        "std": 0.2096
+      },
+      "energy_j_per_frame_total": {
+        "mean": 0.8682,
+        "std": 0.134
+      },
+      "energy_j_per_frame_dynamic": {
+        "mean": 0.3115,
+        "std": 0.0877
+      }
+    },
+    "jpeg": {
+      "latency_ms_per_frame": {
+        "mean": 8.8467,
+        "std": 0.1328
+      },
+      "mean_power_w": {
+        "mean": 2.318,
+        "std": 0.1232
+      },
+      "dynamic_power_w": {
+        "mean": 0.3477,
+        "std": 0.1233
+      },
+      "energy_j_per_frame_total": {
+        "mean": 0.0205,
+        "std": 0.0011
+      },
+      "energy_j_per_frame_dynamic": {
+        "mean": 0.0031,
+        "std": 0.0011
+      }
+    }
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "script": "simulate_threshold_sweep",
+  "timestamp": "20260525_034425",
+  "datetime": "2026-05-25T03:44:25.676361",
+  "platform": {
+    "system": "Linux",
+    "node": "anonymized",
+    "machine": "aarch64",
+    "python": "3.11.2"
+  },
+  "results": {
+    "num_images": 20,
+    "thresholds_tested": [
+      0.0,
+      0.01,
+      0.03,
+      0.05,
+      0.07,
+      0.1,
+      0.15,
+      0.2,
+      0.3,
+      0.5
+    ],
+    "summary_table": [
+      {
+        "threshold": 0.0,
+        "mean_dets": 3.25,
+        "std_dets": 3.006571749386754,
+        "mean_conf": 0.6490997373064359,
+        "std_conf": 0.1631145936785365,
+        "mean_preserve": 100.0,
+        "mean_sparsity": 0.0,
+        "status": "SAFE"
+      },
+      {
+        "threshold": 0.01,
+        "mean_dets": 3.2,
+        "std_dets": 3.001753873286329,
+        "mean_conf": 0.6533636730947556,
+        "std_conf": 0.16023216534788906,
+        "mean_preserve": 98.75,
+        "mean_sparsity": 1.3344848632812498,
+        "status": "SAFE"
+      },
+      {
+        "threshold": 0.03,
+        "mean_dets": 3.2,
+        "std_dets": 2.930780388260186,
+        "mean_conf": 0.650895227281984,
+        "std_conf": 0.16134729966966718,
+        "mean_preserve": 100.0,
+        "mean_sparsity": 4.063077799479166,
+        "status": "SAFE"
+      },
+      {
+        "threshold": 0.05,
+        "mean_dets": 3.25,
+        "std_dets": 3.006571749386754,
+        "mean_conf": 0.6510258854782354,
+        "std_conf": 0.1623563520149716,
+        "mean_preserve": 100.0,
+        "mean_sparsity": 6.9245035807291675,
+        "status": "SAFE"
+      },
+      {
+        "threshold": 0.07,
+        "mean_dets": 3.25,
+        "std_dets": 3.006571749386754,
+        "mean_conf": 0.650410327024949,
+        "std_conf": 0.16372145117899858,
+        "mean_preserve": 100.0,
+        "mean_sparsity": 9.961877441406248,
+        "status": "SAFE"
+      },
+      {
+        "threshold": 0.1,
+        "mean_dets": 3.25,
+        "std_dets": 3.058637467549029,
+        "mean_conf": 0.6530199927715208,
+        "std_conf": 0.16243655410638141,
+        "mean_preserve": 98.75,
+        "mean_sparsity": 14.90146484375,
+        "status": "SAFE"
+      },
+      {
+        "threshold": 0.15,
+        "mean_dets": 3.1,
+        "std_dets": 2.84512510131018,
+        "mean_conf": 0.6542677073257093,
+        "std_conf": 0.16442758919744108,
+        "mean_preserve": 96.78571428571429,
+        "mean_sparsity": 24.530122884114583,
+        "status": "SAFE"
+      },
+      {
+        "threshold": 0.2,
+        "mean_dets": 3.0,
+        "std_dets": 2.809757434745082,
+        "mean_conf": 0.6443350822306597,
+        "std_conf": 0.17514651330324926,
+        "mean_preserve": 94.70238095238095,
+        "mean_sparsity": 36.5867919921875,
+        "status": "MARGINAL"
+      },
+      {
+        "threshold": 0.3,
+        "mean_dets": 0.75,
+        "std_dets": 1.0699237552766379,
+        "mean_conf": 0.23973261564970016,
+        "std_conf": 0.28423773212676257,
+        "mean_preserve": 27.00274725274725,
+        "mean_sparsity": 79.75825602213541,
+        "status": "CRITICAL"
+      },
+      {
+        "threshold": 0.5,
+        "mean_dets": 0.75,
+        "std_dets": 1.0699237552766379,
+        "mean_conf": 0.2037302330136299,
+        "std_conf": 0.24605973612051918,
+        "mean_preserve": 27.00274725274725,
+        "mean_sparsity": 86.46627197265626,
+        "status": "CRITICAL"
+      }
+    ],
+    "layer_breakdown": [
+      {
+        "threshold": 0.0,
+        "L4": 0.0,
+        "L6": 0.0,
+        "L9": 0.0,
+        "avg": 0.0
+      },
+      {
+        "threshold": 0.01,
+        "L4": 1.54,
+        "L6": 1.5,
+        "L9": 0.96,
+        "avg": 1.33
+      },
+      {
+        "threshold": 0.03,
+        "L4": 4.64,
+        "L6": 4.5,
+        "L9": 3.05,
+        "avg": 4.06
+      },
+      {
+        "threshold": 0.05,
+        "L4": 7.78,
+        "L6": 7.57,
+        "L9": 5.42,
+        "avg": 6.92
+      },
+      {
+        "threshold": 0.07,
+        "L4": 10.98,
+        "L6": 10.7,
+        "L9": 8.2,
+        "avg": 9.96
+      },
+      {
+        "threshold": 0.1,
+        "L4": 15.93,
+        "L6": 15.66,
+        "L9": 13.11,
+        "avg": 14.9
+      },
+      {
+        "threshold": 0.15,
+        "L4": 24.83,
+        "L6": 25.02,
+        "L9": 23.73,
+        "avg": 24.53
+      },
+      {
+        "threshold": 0.2,
+        "L4": 34.82,
+        "L6": 36.88,
+        "L9": 38.07,
+        "avg": 36.59
+      },
+      {
+        "threshold": 0.3,
+        "L4": 65.19,
+        "L6": 82.31,
+        "L9": 91.77,
+        "avg": 79.76
+      },
+      {
+        "threshold": 0.5,
+        "L4": 75.06,
+        "L6": 89.4,
+        "L9": 94.94,
+        "avg": 86.47
+      }
+    ],
+    "baseline_stats": {
+      "total_detections": 64,
+      "mean_per_image": 3.2
+    },
+    "optimal_threshold": {
+      "tau": 0.15,
+      "mean_dets": 3.1,
+      "std_dets": 2.84512510131018,
+      "mean_conf": 0.6542677073257093,
+      "mean_preserve_pct": 96.78571428571429,
+      "mean_sparsity_pct": 24.530122884114583
+    },
+    "cliff_threshold": {
+      "tau": 0.3,
+      "mean_preserve_pct": 27.00274725274725,
+      "mean_dets": 0.75
+    },
+    "key_finding": "Safe threshold = 0.15, cliff at 0.3"
+  }
+}

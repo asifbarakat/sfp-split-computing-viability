@@ -1,0 +1,75 @@
+================================================================================
+  Experiment: simulate_combined_pipeline
+  Timestamp:  2026-05-25T03:47:10.286925
+  Platform:   Linux aarch64 (anonymized)
+  Python:     3.11.2
+================================================================================
+
+[SYSTEM] Loaded 20 images for multi-image pipeline validation
+
+===============================================================================================
+  MULTI-IMAGE PIPELINE ORDERING VALIDATION (n=20)
+===============================================================================================
+  [ 1/20] 000000000009.jpg          clean= 4 correct= 4 wrong= 4 adaptive= 2
+  [ 2/20] 000000000025.jpg          clean= 1 correct= 1 wrong= 1 adaptive= 1
+  [ 3/20] 000000000030.jpg          clean= 1 correct= 1 wrong= 1 adaptive= 1
+  [ 4/20] 000000000034.jpg          clean= 1 correct= 1 wrong= 1 adaptive= 1
+  [ 5/20] 000000000036.jpg          clean= 2 correct= 2 wrong= 2 adaptive= 2
+  [ 6/20] 000000000042.jpg          clean= 2 correct= 2 wrong= 2 adaptive= 3
+  [ 7/20] 000000000049.jpg          clean= 6 correct= 6 wrong= 6 adaptive= 7
+  [ 8/20] 000000000061.jpg          clean= 2 correct= 2 wrong= 2 adaptive= 2
+  [ 9/20] 000000000064.jpg          clean= 4 correct= 4 wrong= 4 adaptive= 4
+  [10/20] 000000000071.jpg          clean= 4 correct= 4 wrong= 4 adaptive= 3
+  [11/20] 000000000072.jpg          clean= 1 correct= 1 wrong= 1 adaptive= 1
+  [12/20] 000000000073.jpg          clean= 1 correct= 1 wrong= 1 adaptive= 1
+  [13/20] 000000000074.jpg          clean= 7 correct= 8 wrong= 8 adaptive= 6
+  [14/20] 000000000077.jpg          clean= 5 correct= 5 wrong= 5 adaptive= 5
+  [15/20] 000000000078.jpg          clean= 3 correct= 3 wrong= 3 adaptive= 3
+  [16/20] 000000000081.jpg          clean= 1 correct= 1 wrong= 1 adaptive= 1
+  [17/20] 000000000086.jpg          clean= 3 correct= 3 wrong= 3 adaptive= 3
+  [18/20] 000000000089.jpg          clean=13 correct=13 wrong=13 adaptive=13
+  [19/20] 000000000092.jpg          clean= 2 correct= 2 wrong= 2 adaptive= 2
+  [20/20] 000000000094.jpg          clean= 1 correct= 1 wrong= 1 adaptive= 1
+
+===============================================================================================
+  AGGREGATE PIPELINE COMPARISON (n=20)
+===============================================================================================
+
+Pipeline             |  Mean Dets |     Std |  Mean Conf |  Preserve% |  Avg Sprs% | Status
+───────────────────────────────────────────────────────────────────────────────────────────────
+Clean Split          |        3.2 |    2.9 |      0.651 |     100.0% |       0.0% | CEILING
+Correct (S->Q)       |        3.2 |    3.0 |      0.651 |     100.7% |       6.9% | SAFE
+Wrong (Q->S)         |        3.2 |    3.0 |      0.651 |     100.7% |       6.9% | UNEXPECTED
+Adaptive P30         |        3.1 |    2.9 |      0.654 |      98.9% |      30.0% | SAFE
+───────────────────────────────────────────────────────────────────────────────────────────────
+
+===============================================================================================
+  PHYSICS TRAP VALIDATION (n=20)
+===============================================================================================
+
+  CORRECT order (Sparsity->INT8):  Mean sparsity = 6.92%
+  WRONG order   (INT8->Sparsity):  Mean sparsity = 6.93%
+
+  UNEXPECTED: Wrong order achieved 6.93% sparsity
+     This may indicate the threshold is unusually high relative to INT8 range
+
+===============================================================================================
+  PAYLOAD SIZE SUMMARY
+===============================================================================================
+
+  Raw 1080p JPEG:                6200 KB
+  FP16 SFP (no compression):     1400 KB
+  INT8 Quantized (dense):         700 KB  (-89% from raw)
+
+===============================================================================================
+  KEY FINDING FOR PAPER
+===============================================================================================
+  Previous n=1 finding: Wrong order prunes ~0.0% sparsity (Physics Trap)
+  Multi-image (n=20): Wrong order = 6.93%, Correct = 6.92%
+  REVISED: Physics Trap needs re-examination
+
+================================================================================
+  Results saved to:
+    TXT: /home/anonymized/thesis_tests/pi5_results/simulate_combined_pipeline_20260525_034710.txt
+    JSON: /home/anonymized/thesis_tests/pi5_results/simulate_combined_pipeline_20260525_034710.json
+================================================================================

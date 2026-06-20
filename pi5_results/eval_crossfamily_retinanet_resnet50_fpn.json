@@ -1,0 +1,17 @@
+{
+  "model": "retinanet_resnet50_fpn",
+  "n_images_with_dets": 547,
+  "total_baseline_dets": 47538,
+  "tau": 0.05,
+  "conf": 0.25,
+  "mean_fidelity_pct": 99.27,
+  "fidelity_ci95": 0.08,
+  "fidelity_std": 0.97,
+  "high_ge90_frac": 0.996,
+  "avg_sparsity_pct": 78.17,
+  "payload_kb_int8": 14112.0,
+  "seconds": 262.8,
+  "agreement_map5095": 0.9857,
+  "agreement_map50": 0.9875,
+  "map_note": "COCO mAP protocol with the uncompressed detector's outputs as ground truth"
+}

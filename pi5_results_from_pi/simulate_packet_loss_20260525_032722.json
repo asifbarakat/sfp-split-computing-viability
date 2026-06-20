@@ -1,0 +1,85 @@
+{
+  "script": "simulate_packet_loss",
+  "timestamp": "20260525_032722",
+  "datetime": "2026-05-25T03:27:22.244622",
+  "platform": {
+    "system": "Linux",
+    "node": "anonymized",
+    "machine": "aarch64",
+    "python": "3.11.2"
+  },
+  "results": {
+    "num_images": 20,
+    "num_trials_per_rate": 3,
+    "loss_rates_tested": [
+      0.0,
+      10.0,
+      20.0,
+      30.0,
+      40.0,
+      50.0
+    ],
+    "aggregate_results": {
+      "0%": {
+        "mean_dets": 3.2,
+        "std_dets": 2.93,
+        "mean_conf": 0.6509,
+        "mean_preserve_pct": 100.0,
+        "survival_rate_pct": 100.0,
+        "mean_classes_lost": 0.0,
+        "status": "RESILIENT"
+      },
+      "10%": {
+        "mean_dets": 2.88,
+        "std_dets": 2.56,
+        "mean_conf": 0.6283,
+        "mean_preserve_pct": 96.43,
+        "survival_rate_pct": 100.0,
+        "mean_classes_lost": 0.1,
+        "status": "RESILIENT"
+      },
+      "20%": {
+        "mean_dets": 2.48,
+        "std_dets": 2.05,
+        "mean_conf": 0.6032,
+        "mean_preserve_pct": 89.22,
+        "survival_rate_pct": 100.0,
+        "mean_classes_lost": 0.23,
+        "status": "RESILIENT"
+      },
+      "30%": {
+        "mean_dets": 2.02,
+        "std_dets": 1.25,
+        "mean_conf": 0.5671,
+        "mean_preserve_pct": 88.74,
+        "survival_rate_pct": 100.0,
+        "mean_classes_lost": 0.45,
+        "status": "RESILIENT"
+      },
+      "40%": {
+        "mean_dets": 1.18,
+        "std_dets": 0.89,
+        "mean_conf": 0.3928,
+        "mean_preserve_pct": 61.24,
+        "survival_rate_pct": 80.0,
+        "mean_classes_lost": 0.92,
+        "status": "DEGRADED"
+      },
+      "50%": {
+        "mean_dets": 0.43,
+        "std_dets": 0.65,
+        "mean_conf": 0.1525,
+        "mean_preserve_pct": 25.6,
+        "survival_rate_pct": 40.0,
+        "mean_classes_lost": 1.45,
+        "status": "FAILURE"
+      }
+    },
+    "ceiling_analysis": {
+      "ceiling_rate_pct": 50.0,
+      "survival_at_ceiling": 40.0,
+      "preserve_at_ceiling": 25.6,
+      "max_safe_rate_pct": 40.0
+    }
+  }
+}

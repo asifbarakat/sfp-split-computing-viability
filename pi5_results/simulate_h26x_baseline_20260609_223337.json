@@ -1,0 +1,70 @@
+{
+  "script": "simulate_h26x_baseline",
+  "timestamp": "20260609_223337",
+  "datetime": "2026-06-09T22:33:37.309172",
+  "platform": {
+    "system": "Windows",
+    "node": "anonymized",
+    "machine": "AMD64",
+    "python": "3.13.3"
+  },
+  "results": {
+    "num_images": 100,
+    "crf_points": [
+      18,
+      26,
+      34,
+      42
+    ],
+    "aggregate_results": {
+      "H.264 (CRF 18)": {
+        "mean_dets": 4.23,
+        "mean_fidelity_pct": 94.8,
+        "std_fidelity_pct": 14.74,
+        "mean_size_kb": 119.3
+      },
+      "H.264 (CRF 26)": {
+        "mean_dets": 4.19,
+        "mean_fidelity_pct": 90.41,
+        "std_fidelity_pct": 18.73,
+        "mean_size_kb": 56.9
+      },
+      "H.264 (CRF 34)": {
+        "mean_dets": 3.81,
+        "mean_fidelity_pct": 76.34,
+        "std_fidelity_pct": 31.95,
+        "mean_size_kb": 23.1
+      },
+      "H.264 (CRF 42)": {
+        "mean_dets": 2.71,
+        "mean_fidelity_pct": 50.48,
+        "std_fidelity_pct": 38.83,
+        "mean_size_kb": 8.6
+      },
+      "H.265 (CRF 18)": {
+        "mean_dets": 4.13,
+        "mean_fidelity_pct": 92.7,
+        "std_fidelity_pct": 17.12,
+        "mean_size_kb": 124.1
+      },
+      "H.265 (CRF 26)": {
+        "mean_dets": 4.17,
+        "mean_fidelity_pct": 91.17,
+        "std_fidelity_pct": 19.05,
+        "mean_size_kb": 62.7
+      },
+      "H.265 (CRF 34)": {
+        "mean_dets": 3.94,
+        "mean_fidelity_pct": 83.49,
+        "std_fidelity_pct": 24.03,
+        "mean_size_kb": 28.1
+      },
+      "H.265 (CRF 42)": {
+        "mean_dets": 3.63,
+        "mean_fidelity_pct": 71.4,
+        "std_fidelity_pct": 31.33,
+        "mean_size_kb": 11.6
+      }
+    }
+  }
+}

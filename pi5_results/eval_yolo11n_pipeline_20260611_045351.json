@@ -1,0 +1,24 @@
+{
+  "script": "eval_yolo11n_pipeline",
+  "timestamp": "20260611_045351",
+  "datetime": "2026-06-11T04:53:51.671204",
+  "platform": {
+    "system": "Windows",
+    "node": "anonymized",
+    "machine": "AMD64",
+    "python": "3.13.3"
+  },
+  "results": {
+    "weights": "yolo11n.pt",
+    "layers": [
+      4,
+      6,
+      10
+    ],
+    "n_images": 8,
+    "tau": 0.05,
+    "static_fidelity_pct": 99.29,
+    "static_fidelity_std": 0.6,
+    "adaptive_fidelity_pct": 99.25
+  }
+}

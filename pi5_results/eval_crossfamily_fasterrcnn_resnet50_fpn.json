@@ -1,0 +1,17 @@
+{
+  "model": "fasterrcnn_resnet50_fpn",
+  "n_images_with_dets": 548,
+  "total_baseline_dets": 29824,
+  "tau": 0.05,
+  "conf": 0.25,
+  "mean_fidelity_pct": 98.82,
+  "fidelity_ci95": 0.09,
+  "fidelity_std": 1.03,
+  "high_ge90_frac": 0.998,
+  "avg_sparsity_pct": 65.27,
+  "payload_kb_int8": 30240.0,
+  "seconds": 246.7,
+  "agreement_map5095": 0.969,
+  "agreement_map50": 0.9776,
+  "map_note": "COCO mAP protocol with the uncompressed detector's outputs as ground truth"
+}

@@ -1,0 +1,39 @@
+================================================================================
+  Experiment: benchmark_baselines
+  Timestamp:  2026-05-25T02:52:25.982061
+  Platform:   Linux aarch64 (anonymized)
+  Python:     3.11.2
+================================================================================
+
+
+===============================================================================================
+  PHASE 1: Q1 JOURNAL NATIVE BASELINE BENCHMARK
+===============================================================================================
+[SYSTEM] Booting Heavyweight Cloud Baseline: Faster R-CNN (ResNet-50)...
+[SYSTEM] Booting Lightweight Edge Baseline: SSD-MobileNetV3...
+[SYSTEM] Booting Your Architecture Baseline: YOLOv8n...
+
+[BENCHMARKING] Cloud Goliath: Faster R-CNN (ResNet-50)
+   Brain Size:  41.76 Million Parameters
+   CPU Latency: 7272.0 ms (0.1 FPS)
+   Detections:  Found 5 objects with >50% confidence
+
+[BENCHMARKING] Edge Lightweight: SSD (MobileNetV3)
+   Brain Size:  3.44 Million Parameters
+   CPU Latency: 152.0 ms (6.6 FPS)
+   Detections:  Found 4 objects with >50% confidence
+
+[BENCHMARKING] Your Champion: YOLOv8n (Native)
+   Brain Size:  3.16 Million Parameters
+   CPU Latency: 202.8 ms (4.9 FPS)
+   Detections:  Found 4 objects with >50% confidence
+
+===============================================================================================
+  BENCHMARK COMPLETE
+===============================================================================================
+
+================================================================================
+  Results saved to:
+    TXT: /home/anonymized/thesis_tests/pi5_results/benchmark_baselines_20260525_025225.txt
+    JSON: /home/anonymized/thesis_tests/pi5_results/benchmark_baselines_20260525_025225.json
+================================================================================

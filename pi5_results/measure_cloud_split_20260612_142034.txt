@@ -1,0 +1,39 @@
+================================================================================
+  Experiment: measure_cloud_split
+  Timestamp:  2026-06-12T14:20:34.668260
+  Platform:   Windows AMD64 (anonymized)
+  Python:     3.13.3
+================================================================================
+
+CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel
+
+===============================================================================================
+  CLOUD-SIDE COST DECOMPOSITION (desktop CPU, layers of YOLOv8n)
+===============================================================================================
+  T_full (0-22)      = 72.19 ms  (+/- 2.37)
+  T_backbone (0-9)   = 31.50 ms  (+/- 1.04)
+  T_neckhead (10-22) = 40.68 ms   <- SFP server runs only this
+  Server fan-out (T_full / T_neckhead) = 1.77x
+
+===============================================================================================
+  SINGLE-STREAM BANDWIDTH CROSSOVER  B* = 8*(P_SFP - P_codec) / T_backbone
+===============================================================================================
+  P_SFP = dense INT8 (700 KB):
+    vs JPEG full-quality (163KB) : dPayload=    537 KB -> B* =   139.6 Mbps 
+    vs JPEG ~500KB (97.6%)       : dPayload=    391 KB -> B* =   101.7 Mbps 
+    vs JPEG ~200KB (97.1%)       : dPayload=    513 KB -> B* =   133.4 Mbps 
+    vs H.265 CRF18 (92.7%)       : dPayload=    576 KB -> B* =   149.8 Mbps 
+    vs H.264 CRF18 (94.8%)       : dPayload=    581 KB -> B* =   151.1 Mbps 
+  P_SFP = 6b/per-channel+entropy (270 KB):
+    vs JPEG full-quality (163KB) : dPayload=    107 KB -> B* =    27.8 Mbps 
+    vs JPEG ~500KB (97.6%)       : dPayload=    -39 KB -> B* =   -10.1 Mbps (SFP already smaller)
+    vs JPEG ~200KB (97.1%)       : dPayload=     83 KB -> B* =    21.6 Mbps 
+    vs H.265 CRF18 (92.7%)       : dPayload=    146 KB -> B* =    38.0 Mbps 
+    vs H.264 CRF18 (94.8%)       : dPayload=    151 KB -> B* =    39.3 Mbps 
+  (above B*: SFP wins single-stream latency; below: the codec wins)
+
+================================================================================
+  Results saved to:
+    TXT: pi5_results\measure_cloud_split_20260612_142034.txt
+    JSON: pi5_results\measure_cloud_split_20260612_142034.json
+================================================================================

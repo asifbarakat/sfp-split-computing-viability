@@ -1,0 +1,24 @@
+{
+  "script": "eval_feature_inversion",
+  "timestamp": "20260611_045620",
+  "datetime": "2026-06-11T04:56:20.997995",
+  "platform": {
+    "system": "Windows",
+    "node": "anonymized",
+    "machine": "AMD64",
+    "python": "3.13.3"
+  },
+  "results": {
+    "n_train": 300,
+    "n_eval": 100,
+    "epochs": 15,
+    "psnr_db_mean": 19.04,
+    "psnr_db_std": 2.43,
+    "ssim_mean": 0.57,
+    "ssim_std": 0.147,
+    "orig_imgs_with_face": 39,
+    "recon_imgs_with_face": 54,
+    "train_s": 187.7,
+    "attacker_input": "transmitted SFP (sparsity tau=0.05 + INT8) at layers 4/6/9"
+  }
+}

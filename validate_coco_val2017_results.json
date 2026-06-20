@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-18 18:30:14",
+  "dataset": "COCO val2017",
+  "n_images": 5000,
+  "pipeline": "Sparsity(0.05) + INT8",
+  "mean_fidelity": 0.9880491230010986,
+  "std_fidelity": 0.03219765970189817,
+  "ci95_fidelity": 0.0008924735937311218,
+  "preservation_rate": 0.9987170779563806,
+  "total_baseline_detections": 26502,
+  "total_pipeline_detections": 26468,
+  "mean_confidence_delta": 0.0032598755363200324,
+  "perfect_match_rate": 0.7736,
+  "high_fidelity_rate": 0.9776,
+  "runtime_seconds": 163.3848762512207,
+  "baseline_map50": 0.42192965769405183,
+  "pipeline_map50": 0.42168864927147975,
+  "baseline_map5095": 0.3129251427361336,
+  "pipeline_map5095": 0.31294038706565985
+}

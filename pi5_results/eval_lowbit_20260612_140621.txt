@@ -1,0 +1,31 @@
+================================================================================
+  Experiment: eval_lowbit
+  Timestamp:  2026-06-12T14:06:21.364296
+  Platform:   Windows AMD64 (anonymized)
+  Python:     3.13.3
+================================================================================
+
+fidelity + lzma payload per config | n=548 (canon 8b dense=700 KB)
+  50/548
+  100/548
+  150/548
+  200/548
+  250/548
+  300/548
+  350/548
+  400/548
+  450/548
+  500/548
+8b/per-tensor/t0.05    fid= 98.88%  lzma= 249.1 KB  (dense 700 KB)
+6b/per-tensor/t0.05    fid= 97.78%  lzma= 167.2 KB  (dense 525 KB)
+6b/per-channel/t0.05   fid= 98.69%  lzma= 221.6 KB  (dense 525 KB)
+4b/per-tensor/t0.05    fid= 92.33%  lzma=  82.9 KB  (dense 350 KB)
+4b/per-channel/t0.05   fid= 96.53%  lzma= 134.0 KB  (dense 350 KB)
+8b/per-tensor/t0.10    fid= 97.30%  lzma= 233.3 KB  (dense 700 KB)
+mixed-pc 8/6/4 (L9/L6/L4) fid= 97.41%  lzma= 183.8 KB  (dense 450 KB)
+
+================================================================================
+  Results saved to:
+    TXT: pi5_results\eval_lowbit_20260612_140621.txt
+    JSON: pi5_results\eval_lowbit_20260612_140621.json
+================================================================================

@@ -1,0 +1,16 @@
+================================================================================
+  Experiment: visdrone_threshold_sweep
+  Timestamp:  2026-05-28T01:42:26.270685
+  Platform:   Windows AMD64 (anonymized)
+  Python:     3.13.3
+================================================================================
+
+[SYSTEM] Loaded 20 VisDrone images for threshold sweep
+[SYSTEM] Loading VisDrone-tuned YOLOv8n...
+[ERROR] Model weights not found: C:\Users\anon\Downloads\tests\runs\visdrone\yolov8n_visdrone\weights\best.pt
+
+================================================================================
+  Results saved to:
+    TXT: C:\Users\anon\Downloads\tests\pi5_results\visdrone_threshold_sweep_20260528_014226.txt
+    JSON: C:\Users\anon\Downloads\tests\pi5_results\visdrone_threshold_sweep_20260528_014226.json
+================================================================================

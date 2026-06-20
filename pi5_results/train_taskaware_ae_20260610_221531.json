@@ -1,0 +1,30 @@
+{
+  "script": "train_taskaware_ae",
+  "timestamp": "20260610_221531",
+  "datetime": "2026-06-10T22:15:31.921198",
+  "platform": {
+    "system": "Windows",
+    "node": "anonymized",
+    "machine": "AMD64",
+    "python": "3.13.3"
+  },
+  "results": {
+    "device": "cuda",
+    "n_train": 40,
+    "n_eval": 24,
+    "epochs": 2,
+    "objective": "detection-distillation",
+    "depth": 1,
+    "sfp_int8_payload_kb": 700.0,
+    "taskaware": [
+      {
+        "ratio": 0.25,
+        "payload_kb": 175.0,
+        "enc_ram_kb": 756.4,
+        "fidelity_pct": 22.17,
+        "fidelity_std": 8.01,
+        "train_s": 2.3
+      }
+    ]
+  }
+}

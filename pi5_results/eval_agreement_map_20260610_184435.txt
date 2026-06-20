@@ -1,0 +1,33 @@
+================================================================================
+  Experiment: eval_agreement_map
+  Timestamp:  2026-06-10T18:44:35.535718
+  Platform:   Windows AMD64 (anonymized)
+  Python:     3.13.3
+================================================================================
+
+agreement-mAP: baseline-as-GT vs pipeline-as-DT | n=500 conf=0.001 tau=0.05
+  50/500  (GT anns=6397, DT dets=6358)
+  100/500  (GT anns=13671, DT dets=13663)
+  150/500  (GT anns=18932, DT dets=18911)
+  200/500  (GT anns=25190, DT dets=25152)
+  250/500  (GT anns=32041, DT dets=32005)
+  300/500  (GT anns=38048, DT dets=38028)
+  350/500  (GT anns=44358, DT dets=44312)
+  400/500  (GT anns=51395, DT dets=51334)
+  450/500  (GT anns=58482, DT dets=58429)
+  500/500  (GT anns=64367, DT dets=64308)
+n_images: 500
+seed: 42
+conf: 0.001
+tau: 0.05
+n_baseline_dets_as_gt: 64367
+n_pipeline_dets: 64308
+agreement_map50: 0.91
+agreement_map5095: 0.8906
+interpretation: pipeline detections scored against baseline detections as GT; 1.0 = perfect reproduction of the uncompressed model.
+
+================================================================================
+  Results saved to:
+    TXT: C:\Users\anon\Downloads\tests\pi5_results\eval_agreement_map_20260610_184435.txt
+    JSON: C:\Users\anon\Downloads\tests\pi5_results\eval_agreement_map_20260610_184435.json
+================================================================================

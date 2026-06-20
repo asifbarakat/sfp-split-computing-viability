@@ -1,0 +1,21 @@
+================================================================================
+  Experiment: simulate_review_experiments
+  Timestamp:  2026-06-10T18:40:45.742918
+  Platform:   Windows AMD64 (anonymized)
+  Python:     3.13.3
+================================================================================
+
+n=6  tau=0.05  adaptive=P7  zstd_levels=3,19
+n_images: 6
+seed: 42
+tau: 0.05
+entropy_coding: {'dense_int8_kb': {'mean': 490.0, 'std': 49.49747468305833}, 'zstd_fast_tau05_kb': {'mean': 315.8331705729167, 'std': 29.770277904403926}, 'zstd_max_tau05_kb': {'mean': 308.3068033854167, 'std': 29.445410637677792}, 'zlib6_tau05_kb': {'mean': 316.87451171875, 'std': 30.521442727958654}, 'zstd_max_tau0_kb': {'mean': 316.48046875, 'std': 30.297924756072614}, 'zstd_fast_encode_ms_desktop': {'mean': 3.0610000248998404, 'std': 0.3647280731851609}, 'zstd_levels': {'fast': 3, 'max': 19}, 'zstd_max_reduction_pct_vs_dense': np.float64(37.1), 'zstd_fast_reduction_pct_vs_dense': np.float64(35.5), 'sparsity_byte_saving_pct': np.float64(2.6), 'canonical_700kb_zstd_max_kb': np.float64(440.0), 'canonical_700kb_zstd_fast_kb': np.float64(451.0)}
+matching: {'greedy_fidelity_pct': np.float64(99.62), 'hungarian_fidelity_pct': np.float64(99.62), 'delta_pts': np.float64(0.0)}
+adaptive_threshold: {'percentile': 7.0, 'fidelity_pct': np.float64(98.78), 'deployed_static_fidelity_pct': np.float64(99.62), 'percentile_cost_ms_desktop': {'mean': 3.7433666875585914, 'std': 1.1365087074673035}}
+elapsed_s: 2.6
+
+================================================================================
+  Results saved to:
+    TXT: C:\Users\anon\Downloads\tests\pi5_results\simulate_review_experiments_20260610_184045.txt
+    JSON: C:\Users\anon\Downloads\tests\pi5_results\simulate_review_experiments_20260610_184045.json
+================================================================================

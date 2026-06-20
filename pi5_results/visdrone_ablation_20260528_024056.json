@@ -1,0 +1,212 @@
+{
+  "script": "visdrone_ablation",
+  "timestamp": "20260528_024056",
+  "datetime": "2026-05-28T02:40:56.286015",
+  "platform": {
+    "system": "Windows",
+    "node": "anonymized",
+    "machine": "AMD64",
+    "python": "3.13.3"
+  },
+  "results": {
+    "dataset": "VisDrone-DET",
+    "num_images": 20,
+    "aggregate_scenarios": {
+      "All Layers (4,6,9)": {
+        "mean_dets": 44.45,
+        "std_dets": 34.88,
+        "mean_conf": 0.4385,
+        "mean_preserve_pct": 100.0,
+        "detect_rate_pct": 100.0,
+        "status": "BASELINE"
+      },
+      "Without Layer 4": {
+        "mean_dets": 1.55,
+        "std_dets": 2.72,
+        "mean_conf": 0.2241,
+        "mean_preserve_pct": 5.07,
+        "detect_rate_pct": 55.0,
+        "status": "DEGRADED"
+      },
+      "Without Layer 6": {
+        "mean_dets": 17.2,
+        "std_dets": 13.13,
+        "mean_conf": 0.3442,
+        "mean_preserve_pct": 41.31,
+        "detect_rate_pct": 100.0,
+        "status": "PARTIAL"
+      },
+      "Without Layer 9": {
+        "mean_dets": 24.45,
+        "std_dets": 29.41,
+        "mean_conf": 0.3239,
+        "mean_preserve_pct": 38.34,
+        "detect_rate_pct": 90.0,
+        "status": "PARTIAL"
+      }
+    },
+    "class_loss_analysis": {
+      "Without Layer 4": [
+        {
+          "class": "pedestrian",
+          "lost_count": 17,
+          "pct": 85.0
+        },
+        {
+          "class": "motor",
+          "lost_count": 11,
+          "pct": 55.0
+        },
+        {
+          "class": "people",
+          "lost_count": 6,
+          "pct": 30.0
+        },
+        {
+          "class": "bicycle",
+          "lost_count": 6,
+          "pct": 30.0
+        },
+        {
+          "class": "van",
+          "lost_count": 5,
+          "pct": 25.0
+        },
+        {
+          "class": "awning-tricycle",
+          "lost_count": 4,
+          "pct": 20.0
+        },
+        {
+          "class": "truck",
+          "lost_count": 4,
+          "pct": 20.0
+        },
+        {
+          "class": "car",
+          "lost_count": 3,
+          "pct": 15.0
+        },
+        {
+          "class": "tricycle",
+          "lost_count": 2,
+          "pct": 10.0
+        }
+      ],
+      "Without Layer 6": [
+        {
+          "class": "van",
+          "lost_count": 8,
+          "pct": 40.0
+        },
+        {
+          "class": "people",
+          "lost_count": 7,
+          "pct": 35.0
+        },
+        {
+          "class": "bicycle",
+          "lost_count": 6,
+          "pct": 30.0
+        },
+        {
+          "class": "motor",
+          "lost_count": 6,
+          "pct": 30.0
+        },
+        {
+          "class": "truck",
+          "lost_count": 5,
+          "pct": 25.0
+        },
+        {
+          "class": "awning-tricycle",
+          "lost_count": 3,
+          "pct": 15.0
+        },
+        {
+          "class": "car",
+          "lost_count": 3,
+          "pct": 15.0
+        },
+        {
+          "class": "tricycle",
+          "lost_count": 2,
+          "pct": 10.0
+        },
+        {
+          "class": "pedestrian",
+          "lost_count": 1,
+          "pct": 5.0
+        }
+      ],
+      "Without Layer 9": [
+        {
+          "class": "motor",
+          "lost_count": 6,
+          "pct": 30.0
+        },
+        {
+          "class": "people",
+          "lost_count": 6,
+          "pct": 30.0
+        },
+        {
+          "class": "bicycle",
+          "lost_count": 6,
+          "pct": 30.0
+        },
+        {
+          "class": "awning-tricycle",
+          "lost_count": 4,
+          "pct": 20.0
+        },
+        {
+          "class": "tricycle",
+          "lost_count": 2,
+          "pct": 10.0
+        },
+        {
+          "class": "pedestrian",
+          "lost_count": 2,
+          "pct": 10.0
+        },
+        {
+          "class": "car",
+          "lost_count": 1,
+          "pct": 5.0
+        },
+        {
+          "class": "truck",
+          "lost_count": 1,
+          "pct": 5.0
+        },
+        {
+          "class": "van",
+          "lost_count": 1,
+          "pct": 5.0
+        }
+      ]
+    },
+    "layer_necessity_scores": {
+      "Layer_4": {
+        "mean_detection_loss_pct": 94.93,
+        "images_with_any_loss": 20,
+        "images_with_total_failure": 9,
+        "grade": "MANDATORY"
+      },
+      "Layer_6": {
+        "mean_detection_loss_pct": 58.69,
+        "images_with_any_loss": 20,
+        "images_with_total_failure": 0,
+        "grade": "MANDATORY"
+      },
+      "Layer_9": {
+        "mean_detection_loss_pct": 61.66,
+        "images_with_any_loss": 19,
+        "images_with_total_failure": 2,
+        "grade": "MANDATORY"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+================================================================================
+  Experiment: eval_yolo11n_pipeline
+  Timestamp:  2026-06-11T04:54:06.187113
+  Platform:   Windows AMD64 (anonymized)
+  Python:     3.13.3
+================================================================================
+
+weights=yolo11n.pt layers=[4, 6, 10] n=200 tau=0.05
+  50/200 static=98.92% adaptive=98.89%
+  100/200 static=98.57% adaptive=98.95%
+  150/200 static=98.66% adaptive=98.91%
+  200/200 static=98.77% adaptive=98.86%
+weights: yolo11n.pt
+layers: [4, 6, 10]
+n_images: 200
+tau: 0.05
+static_fidelity_pct: 98.77
+static_fidelity_std: 3.55
+adaptive_fidelity_pct: 98.86
+
+================================================================================
+  Results saved to:
+    TXT: C:\Users\anon\Downloads\tests\pi5_results\eval_yolo11n_pipeline_20260611_045406.txt
+    JSON: C:\Users\anon\Downloads\tests\pi5_results\eval_yolo11n_pipeline_20260611_045406.json
+================================================================================

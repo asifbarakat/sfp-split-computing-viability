@@ -1,0 +1,127 @@
+================================================================================
+  Experiment: visdrone_ablation
+  Timestamp:  2026-05-28T02:40:56.286035
+  Platform:   Windows AMD64 (anonymized)
+  Python:     3.13.3
+================================================================================
+
+[SYSTEM] Loaded 20 VisDrone images for ablation study
+[SYSTEM] Loading VisDrone-tuned YOLOv8n...
+[SYSTEM] Model classes: ['pedestrian', 'people', 'bicycle', 'car', 'van', 'truck', 'tricycle', 'awning-tricycle', 'bus', 'motor']
+
+===============================================================================================
+  VISDRONE LAYER ABLATION STUDY (n=20)
+===============================================================================================
+  [ 1/20] 0000001_02999_d_0000005.jpg all=39 | -L4= 0 | -L6= 7 | -L9=19
+  [ 2/20] 0000001_03499_d_0000006.jpg all=39 | -L4= 4 | -L6=11 | -L9=18
+  [ 3/20] 0000001_03999_d_0000007.jpg all=27 | -L4= 2 | -L6=16 | -L9=14
+  [ 4/20] 0000001_04527_d_0000008.jpg all=81 | -L4= 0 | -L6=37 | -L9=37
+  [ 5/20] 0000001_05249_d_0000009.jpg all=105 | -L4= 1 | -L6=40 | -L9=72
+  [ 6/20] 0000001_05499_d_0000010.jpg all=84 | -L4=12 | -L6=15 | -L9=87
+  [ 7/20] 0000001_05999_d_0000011.jpg all=112 | -L4= 2 | -L6=32 | -L9=82
+  [ 8/20] 0000001_07999_d_0000012.jpg all=66 | -L4= 0 | -L6=22 | -L9=45
+  [ 9/20] 0000001_08414_d_0000013.jpg all=99 | -L4= 1 | -L6=27 | -L9=64
+  [10/20] 0000021_00000_d_0000001.jpg all= 9 | -L4= 0 | -L6= 5 | -L9= 1
+  [11/20] 0000021_00500_d_0000002.jpg all= 9 | -L4= 1 | -L6= 3 | -L9= 1
+  [12/20] 0000021_00800_d_0000003.jpg all= 8 | -L4= 0 | -L6= 5 | -L9= 2
+  [13/20] 0000022_00000_d_0000004.jpg all=39 | -L4= 0 | -L6=24 | -L9=15
+  [14/20] 0000022_00500_d_0000005.jpg all=43 | -L4= 0 | -L6=40 | -L9= 5
+  [15/20] 0000022_01036_d_0000006.jpg all= 6 | -L4= 0 | -L6= 1 | -L9= 1
+  [16/20] 0000022_01251_d_0000007.jpg all=13 | -L4= 2 | -L6= 2 | -L9= 0
+  [17/20] 0000023_00000_d_0000008.jpg all=39 | -L4= 0 | -L6=24 | -L9=15
+  [18/20] 0000023_00300_d_0000009.jpg all=42 | -L4= 1 | -L6=21 | -L9= 6
+  [19/20] 0000023_00868_d_0000010.jpg all=17 | -L4= 2 | -L6= 8 | -L9= 5
+  [20/20] 0000023_01233_d_0000011.jpg all=12 | -L4= 3 | -L6= 4 | -L9= 0
+
+===============================================================================================
+  AGGREGATE ABLATION RESULTS (n=20)
+===============================================================================================
+
+Scenario                  |  Mean Dets |     Std |  Mean Conf |  Preserve% |   Any Dets | Status
+───────────────────────────────────────────────────────────────────────────────────────────────
+All Layers (4,6,9)        |       44.5 |   34.9 |      0.439 |     100.0% |     100.0% | BASELINE
+Without Layer 4           |        1.6 |    2.7 |      0.224 |       5.1% |      55.0% | DEGRADED
+Without Layer 6           |       17.2 |   13.1 |      0.344 |      41.3% |     100.0% | PARTIAL
+Without Layer 9           |       24.4 |   29.4 |      0.324 |      38.3% |      90.0% | PARTIAL
+───────────────────────────────────────────────────────────────────────────────────────────────
+
+===============================================================================================
+  CLASS LOSS ANALYSIS — Which Surveillance Objects Are Lost?
+===============================================================================================
+
+  Without Layer 4:
+    -> 'pedestrian' lost in 17/20 images (85%)
+    -> 'motor' lost in 11/20 images (55%)
+    -> 'people' lost in 6/20 images (30%)
+    -> 'bicycle' lost in 6/20 images (30%)
+    -> 'van' lost in 5/20 images (25%)
+    -> 'awning-tricycle' lost in 4/20 images (20%)
+    -> 'truck' lost in 4/20 images (20%)
+    -> 'car' lost in 3/20 images (15%)
+    -> 'tricycle' lost in 2/20 images (10%)
+
+  Without Layer 6:
+    -> 'van' lost in 8/20 images (40%)
+    -> 'people' lost in 7/20 images (35%)
+    -> 'bicycle' lost in 6/20 images (30%)
+    -> 'motor' lost in 6/20 images (30%)
+    -> 'truck' lost in 5/20 images (25%)
+    -> 'awning-tricycle' lost in 3/20 images (15%)
+    -> 'car' lost in 3/20 images (15%)
+    -> 'tricycle' lost in 2/20 images (10%)
+    -> 'pedestrian' lost in 1/20 images (5%)
+
+  Without Layer 9:
+    -> 'motor' lost in 6/20 images (30%)
+    -> 'people' lost in 6/20 images (30%)
+    -> 'bicycle' lost in 6/20 images (30%)
+    -> 'awning-tricycle' lost in 4/20 images (20%)
+    -> 'tricycle' lost in 2/20 images (10%)
+    -> 'pedestrian' lost in 2/20 images (10%)
+    -> 'car' lost in 1/20 images (5%)
+    -> 'truck' lost in 1/20 images (5%)
+    -> 'van' lost in 1/20 images (5%)
+
+===============================================================================================
+  LAYER NECESSITY SCORES — VISDRONE (n=20)
+===============================================================================================
+
+  Layer 4:
+    -> Mean Detection Loss:     94.9%
+    -> Images With Any Loss:    20/20 (100%)
+    -> Images With Total Death:  9/20 (45%)
+    -> NECESSITY GRADE: MANDATORY
+
+  Layer 6:
+    -> Mean Detection Loss:     58.7%
+    -> Images With Any Loss:    20/20 (100%)
+    -> Images With Total Death:  0/20 (0%)
+    -> NECESSITY GRADE: MANDATORY
+
+  Layer 9:
+    -> Mean Detection Loss:     61.7%
+    -> Images With Any Loss:    19/20 (95%)
+    -> Images With Total Death:  2/20 (10%)
+    -> NECESSITY GRADE: MANDATORY
+
+===============================================================================================
+  KEY FINDING — COCO vs VISDRONE ABLATION COMPARISON
+===============================================================================================
+  COCO (n=20):
+    -L4: 23.4% detection loss (Layer 4 = micro-object detail)
+    -L6: 34.1% detection loss (Layer 6 = medium structure)
+    -L9: 100% detection failure (Layer 9 = classification anchor)
+
+  VISDRONE (n=20):
+    -L4: 94.9% detection loss (MANDATORY)
+    -L6: 58.7% detection loss (MANDATORY)
+    -L9: 61.7% detection loss (MANDATORY)
+
+  HYPOTHESIS CHECK:
+    Layer 4 impact on VisDrone vs COCO: CONFIRMED — tiny objects rely heavily on P3/8
+
+================================================================================
+  Results saved to:
+    TXT: C:\Users\anon\Downloads\tests\pi5_results\visdrone_ablation_20260528_024056.txt
+    JSON: C:\Users\anon\Downloads\tests\pi5_results\visdrone_ablation_20260528_024056.json
+================================================================================

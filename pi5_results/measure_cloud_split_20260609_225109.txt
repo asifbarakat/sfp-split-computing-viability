@@ -1,0 +1,31 @@
+================================================================================
+  Experiment: measure_cloud_split
+  Timestamp:  2026-06-09T22:51:09.364192
+  Platform:   Windows AMD64 (anonymized)
+  Python:     3.13.3
+================================================================================
+
+CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel
+
+===============================================================================================
+  CLOUD-SIDE COST DECOMPOSITION (desktop CPU, layers of YOLOv8n)
+===============================================================================================
+  T_full (0-22)      = 71.71 ms  (+/- 3.11)
+  T_backbone (0-9)   = 32.28 ms  (+/- 1.12)
+  T_neckhead (10-22) = 39.43 ms   <- SFP server runs only this
+  Server fan-out (T_full / T_neckhead) = 1.82x
+
+===============================================================================================
+  SINGLE-STREAM BANDWIDTH CROSSOVER  B* = 8*(P_SFP - P_codec) / T_backbone
+===============================================================================================
+  vs JPEG ~500KB (97.6%)   : dPayload=   391 KB -> B* =   99.2 Mbps
+  vs JPEG ~200KB (97.1%)   : dPayload=   513 KB -> B* =  130.2 Mbps
+  vs H.265 CRF18 (92.7%)   : dPayload=   576 KB -> B* =  146.2 Mbps
+  vs H.264 CRF18 (94.8%)   : dPayload=   581 KB -> B* =  147.4 Mbps
+  (above B*: SFP wins single-stream latency; below: the codec wins)
+
+================================================================================
+  Results saved to:
+    TXT: C:\Users\anon\Downloads\tests\pi5_results\measure_cloud_split_20260609_225109.txt
+    JSON: C:\Users\anon\Downloads\tests\pi5_results\measure_cloud_split_20260609_225109.json
+================================================================================

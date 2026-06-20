@@ -1,0 +1,36 @@
+================================================================================
+  Experiment: simulate_quantization
+  Timestamp:  2026-05-25T02:52:17.662888
+  Platform:   Linux aarch64 (anonymized)
+  Python:     3.11.2
+================================================================================
+
+[SYSTEM] Booting YOLOv8n...
+
+===============================================================================================
+  INT8 PAYLOAD QUANTIZATION SQUEEZE
+===============================================================================================
+[EDGE] Original FP16 Payload Size: ~1.37 MB
+[EDGE] Crushing tensors to INT8 (256 discrete levels)...
+[EDGE] New Simulated Payload Size: ~685 KB
+------------------------------------------------------------
+[SERVER] Reconstructing Bounding Boxes from INT8 Data...
+
+   Detected: PERSON     | Confidence: 0.90
+   Detected: PERSON     | Confidence: 0.89
+   Detected: BUS        | Confidence: 0.88
+   Detected: PERSON     | Confidence: 0.87
+   Detected: PERSON     | Confidence: 0.56
+
+===============================================================================================
+  QUANTIZATION TEST COMPLETE
+===============================================================================================
+  Layer 4: shape=[1, 64, 80, 80], FP16=800 KB, INT8=400 KB
+  Layer 6: shape=[1, 128, 40, 40], FP16=400 KB, INT8=200 KB
+  Layer 9: shape=[1, 256, 20, 20], FP16=200 KB, INT8=100 KB
+
+================================================================================
+  Results saved to:
+    TXT: /home/anonymized/thesis_tests/pi5_results/simulate_quantization_20260525_025217.txt
+    JSON: /home/anonymized/thesis_tests/pi5_results/simulate_quantization_20260525_025217.json
+================================================================================

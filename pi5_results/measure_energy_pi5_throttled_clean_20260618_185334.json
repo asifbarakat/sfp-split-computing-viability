@@ -1,0 +1,244 @@
+{
+  "script": "measure_energy_pi5",
+  "tag": "throttled_clean",
+  "timestamp": "20260618_185334",
+  "idle_power_w": 1.941,
+  "temp_start_c": 50.5,
+  "config": {
+    "frames": 100,
+    "repeats": 3,
+    "tau": 0.05
+  },
+  "runs": {
+    "full": [
+      {
+        "label": "full",
+        "frames": 100,
+        "wall_s": 56.66,
+        "samples": 2197,
+        "mean_power_w": 3.275,
+        "dynamic_power_w": 1.334,
+        "latency_ms_per_frame": 566.6,
+        "energy_j_per_frame_total": 1.8548,
+        "energy_j_per_frame_dynamic": 0.7554
+      },
+      {
+        "label": "full",
+        "frames": 100,
+        "wall_s": 53.152,
+        "samples": 2103,
+        "mean_power_w": 3.125,
+        "dynamic_power_w": 1.184,
+        "latency_ms_per_frame": 531.52,
+        "energy_j_per_frame_total": 1.6605,
+        "energy_j_per_frame_dynamic": 0.6291
+      },
+      {
+        "label": "full",
+        "frames": 100,
+        "wall_s": 52.894,
+        "samples": 2086,
+        "mean_power_w": 3.143,
+        "dynamic_power_w": 1.202,
+        "latency_ms_per_frame": 528.94,
+        "energy_j_per_frame_total": 1.6625,
+        "energy_j_per_frame_dynamic": 0.6359
+      }
+    ],
+    "sfp_edge": [
+      {
+        "label": "sfp_edge",
+        "frames": 100,
+        "wall_s": 27.046,
+        "samples": 1065,
+        "mean_power_w": 3.154,
+        "dynamic_power_w": 1.213,
+        "latency_ms_per_frame": 270.46,
+        "energy_j_per_frame_total": 0.8525,
+        "energy_j_per_frame_dynamic": 0.3278
+      },
+      {
+        "label": "sfp_edge",
+        "frames": 100,
+        "wall_s": 27.051,
+        "samples": 1072,
+        "mean_power_w": 3.16,
+        "dynamic_power_w": 1.219,
+        "latency_ms_per_frame": 270.51,
+        "energy_j_per_frame_total": 0.8547,
+        "energy_j_per_frame_dynamic": 0.3297
+      },
+      {
+        "label": "sfp_edge",
+        "frames": 100,
+        "wall_s": 26.993,
+        "samples": 1069,
+        "mean_power_w": 3.074,
+        "dynamic_power_w": 1.133,
+        "latency_ms_per_frame": 269.93,
+        "energy_j_per_frame_total": 0.8298,
+        "energy_j_per_frame_dynamic": 0.3059
+      }
+    ],
+    "sfp_edge_deployed": [
+      {
+        "label": "sfp_edge_deployed",
+        "frames": 100,
+        "wall_s": 28.399,
+        "samples": 1128,
+        "mean_power_w": 3.023,
+        "dynamic_power_w": 1.083,
+        "latency_ms_per_frame": 283.99,
+        "energy_j_per_frame_total": 0.8585,
+        "energy_j_per_frame_dynamic": 0.3074
+      },
+      {
+        "label": "sfp_edge_deployed",
+        "frames": 100,
+        "wall_s": 28.584,
+        "samples": 1129,
+        "mean_power_w": 2.928,
+        "dynamic_power_w": 0.987,
+        "latency_ms_per_frame": 285.84,
+        "energy_j_per_frame_total": 0.8367,
+        "energy_j_per_frame_dynamic": 0.282
+      },
+      {
+        "label": "sfp_edge_deployed",
+        "frames": 100,
+        "wall_s": 28.278,
+        "samples": 1122,
+        "mean_power_w": 3.037,
+        "dynamic_power_w": 1.096,
+        "latency_ms_per_frame": 282.78,
+        "energy_j_per_frame_total": 0.8589,
+        "energy_j_per_frame_dynamic": 0.31
+      }
+    ],
+    "jpeg": [
+      {
+        "label": "jpeg",
+        "frames": 100,
+        "wall_s": 0.876,
+        "samples": 37,
+        "mean_power_w": 2.391,
+        "dynamic_power_w": 0.45,
+        "latency_ms_per_frame": 8.76,
+        "energy_j_per_frame_total": 0.0208,
+        "energy_j_per_frame_dynamic": 0.0039
+      },
+      {
+        "label": "jpeg",
+        "frames": 100,
+        "wall_s": 0.877,
+        "samples": 37,
+        "mean_power_w": 2.539,
+        "dynamic_power_w": 0.599,
+        "latency_ms_per_frame": 8.77,
+        "energy_j_per_frame_total": 0.0222,
+        "energy_j_per_frame_dynamic": 0.0052
+      },
+      {
+        "label": "jpeg",
+        "frames": 100,
+        "wall_s": 0.879,
+        "samples": 37,
+        "mean_power_w": 2.503,
+        "dynamic_power_w": 0.562,
+        "latency_ms_per_frame": 8.79,
+        "energy_j_per_frame_total": 0.0219,
+        "energy_j_per_frame_dynamic": 0.0049
+      }
+    ]
+  },
+  "summary": {
+    "full": {
+      "latency_ms_per_frame": {
+        "mean": 542.3533,
+        "std": 21.0378
+      },
+      "mean_power_w": {
+        "mean": 3.181,
+        "std": 0.0819
+      },
+      "dynamic_power_w": {
+        "mean": 1.24,
+        "std": 0.0819
+      },
+      "energy_j_per_frame_total": {
+        "mean": 1.7259,
+        "std": 0.1116
+      },
+      "energy_j_per_frame_dynamic": {
+        "mean": 0.6735,
+        "std": 0.071
+      }
+    },
+    "sfp_edge": {
+      "latency_ms_per_frame": {
+        "mean": 270.3,
+        "std": 0.3214
+      },
+      "mean_power_w": {
+        "mean": 3.1293,
+        "std": 0.048
+      },
+      "dynamic_power_w": {
+        "mean": 1.1883,
+        "std": 0.048
+      },
+      "energy_j_per_frame_total": {
+        "mean": 0.8457,
+        "std": 0.0138
+      },
+      "energy_j_per_frame_dynamic": {
+        "mean": 0.3211,
+        "std": 0.0132
+      }
+    },
+    "sfp_edge_deployed": {
+      "latency_ms_per_frame": {
+        "mean": 284.2033,
+        "std": 1.5411
+      },
+      "mean_power_w": {
+        "mean": 2.996,
+        "std": 0.0593
+      },
+      "dynamic_power_w": {
+        "mean": 1.0553,
+        "std": 0.0595
+      },
+      "energy_j_per_frame_total": {
+        "mean": 0.8514,
+        "std": 0.0127
+      },
+      "energy_j_per_frame_dynamic": {
+        "mean": 0.2998,
+        "std": 0.0155
+      }
+    },
+    "jpeg": {
+      "latency_ms_per_frame": {
+        "mean": 8.7733,
+        "std": 0.0153
+      },
+      "mean_power_w": {
+        "mean": 2.4777,
+        "std": 0.0772
+      },
+      "dynamic_power_w": {
+        "mean": 0.537,
+        "std": 0.0776
+      },
+      "energy_j_per_frame_total": {
+        "mean": 0.0216,
+        "std": 0.0007
+      },
+      "energy_j_per_frame_dynamic": {
+        "mean": 0.0047,
+        "std": 0.0007
+      }
+    }
+  }
+}

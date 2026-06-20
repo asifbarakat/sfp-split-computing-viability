@@ -1,0 +1,22 @@
+{
+  "script": "eval_agreement_map",
+  "timestamp": "20260610_184435",
+  "datetime": "2026-06-10T18:44:35.535699",
+  "platform": {
+    "system": "Windows",
+    "node": "anonymized",
+    "machine": "AMD64",
+    "python": "3.13.3"
+  },
+  "results": {
+    "n_images": 500,
+    "seed": 42,
+    "conf": 0.001,
+    "tau": 0.05,
+    "n_baseline_dets_as_gt": 64367,
+    "n_pipeline_dets": 64308,
+    "agreement_map50": 0.91,
+    "agreement_map5095": 0.8906,
+    "interpretation": "pipeline detections scored against baseline detections as GT; 1.0 = perfect reproduction of the uncompressed model."
+  }
+}

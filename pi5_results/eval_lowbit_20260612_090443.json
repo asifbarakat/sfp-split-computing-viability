@@ -1,0 +1,70 @@
+{
+  "script": "eval_lowbit",
+  "timestamp": "20260612_090443",
+  "datetime": "2026-06-12T09:04:43.124630",
+  "platform": {
+    "system": "Windows",
+    "node": "anonymized",
+    "machine": "AMD64",
+    "python": "3.13.3"
+  },
+  "results": {
+    "n_images": 6,
+    "configs": [
+      {
+        "config": "8b/per-tensor/t0.05",
+        "bits": 8,
+        "per_channel": false,
+        "tau": 0.05,
+        "fidelity_pct": 99.62,
+        "lzma_kb": 282.1,
+        "dense_canon_kb": 700.0
+      },
+      {
+        "config": "6b/per-tensor/t0.05",
+        "bits": 6,
+        "per_channel": false,
+        "tau": 0.05,
+        "fidelity_pct": 98.52,
+        "lzma_kb": 186.5,
+        "dense_canon_kb": 525.0
+      },
+      {
+        "config": "6b/per-channel/t0.05",
+        "bits": 6,
+        "per_channel": true,
+        "tau": 0.05,
+        "fidelity_pct": 99.68,
+        "lzma_kb": 257.9,
+        "dense_canon_kb": 525.0
+      },
+      {
+        "config": "4b/per-tensor/t0.05",
+        "bits": 4,
+        "per_channel": false,
+        "tau": 0.05,
+        "fidelity_pct": 93.41,
+        "lzma_kb": 86.4,
+        "dense_canon_kb": 350.0
+      },
+      {
+        "config": "4b/per-channel/t0.05",
+        "bits": 4,
+        "per_channel": true,
+        "tau": 0.05,
+        "fidelity_pct": 99.2,
+        "lzma_kb": 152.7,
+        "dense_canon_kb": 350.0
+      },
+      {
+        "config": "8b/per-tensor/t0.10",
+        "bits": 8,
+        "per_channel": false,
+        "tau": 0.1,
+        "fidelity_pct": 95.73,
+        "lzma_kb": 263.5,
+        "dense_canon_kb": 700.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+# SFP Split-Computing — pinned dependencies for reproducibility.
+# Experiments in the paper were run with PyTorch 2.11 and Ultralytics 8.4 (CPU-only
+# on the Raspberry Pi 5; CUDA build on the desktop cloud surrogate). Pin to the
+# minor versions below; the pipeline is not sensitive to patch releases.
+#
+# Install:  python -m pip install -r requirements.txt
+# All experiments use a fixed random seed (42).
+
+ultralytics==8.4.*
+torch==2.11.*
+torchvision==0.26.*
+opencv-python==4.* ; platform_system != "Linux"
+opencv-python-headless==4.* ; platform_system == "Linux"
+numpy>=1.26,<3
+matplotlib>=3.8

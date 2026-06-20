@@ -1,0 +1,29 @@
+================================================================================
+  Experiment: train_sfp_autoencoder
+  Timestamp:  2026-06-08T08:30:13.982159
+  Platform:   Windows AMD64 (anonymized)
+  Python:     3.13.3
+================================================================================
+
+device=cuda n_train=600 n_eval=200 epochs=40 (norm + QAT + cosine LR)
+extracting training SFP features ...
+extracting eval baseline + features ...
+[SFP zero-param] payload=700KB fidelity=98.66%
+[AE d1 r0.5] payload=350.0KB RAM=1512.9KB fidelity=76.31%
+[AE d1 r0.25] payload=175.0KB RAM=756.4KB fidelity=58.42%
+[AE d1 r0.125] payload=87.5KB RAM=378.2KB fidelity=41.61%
+[AE d2 r0.5] payload=350.0KB RAM=2271.5KB fidelity=59.87%
+[AE d2 r0.25] payload=175.0KB RAM=946.8KB fidelity=46.59%
+[AE d2 r0.125] payload=87.5KB RAM=426.1KB fidelity=32.33%
+[AE d3 r0.5] payload=350.0KB RAM=3030.1KB fidelity=51.64%
+[AE d3 r0.25] payload=175.0KB RAM=1137.1KB fidelity=40.0%
+[AE d3 r0.125] payload=87.5KB RAM=474.0KB fidelity=28.93%
+[JPEG q50] payload=43.1KB fidelity=74.70%
+[JPEG q30] payload=31.3KB fidelity=65.28%
+[JPEG q15] payload=20.4KB fidelity=46.41%
+
+================================================================================
+  Results saved to:
+    TXT: C:\Users\anon\Downloads\tests\pi5_results\train_sfp_autoencoder_20260608_083013.txt
+    JSON: C:\Users\anon\Downloads\tests\pi5_results\train_sfp_autoencoder_20260608_083013.json
+================================================================================

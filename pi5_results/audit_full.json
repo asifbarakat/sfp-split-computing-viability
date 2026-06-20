@@ -1,0 +1,2707 @@
+{
+  "n": 103,
+  "n_backbones": 93,
+  "r2_params": 0.59,
+  "r2_flops": 0.702,
+  "r2_stride8": 0.966,
+  "spearman_params": 0.796,
+  "spearman_flops": 0.855,
+  "spearman_stride8": 0.966,
+  "partial_stride8_given_params_flops": 0.946,
+  "r2_ci_params": [
+    0.464,
+    0.709
+  ],
+  "r2_ci_flops": [
+    0.612,
+    0.783
+  ],
+  "r2_ci_stride8": [
+    0.944,
+    0.983
+  ],
+  "budgets": {
+    "1MB_IoT": 1048576,
+    "270KB_tight": 276480,
+    "50KB_LoRa": 51200
+  },
+  "rows": [
+    {
+      "model": "mobilenetv2_050",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "mobilenetv",
+      "params_M": 0.48,
+      "gflops_640": 1.4,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 16,
+      "payload_kb_640": 237.5,
+      "payload_kb_512": 152.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": true,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 1280,
+      "serialized": false
+    },
+    {
+      "model": "tinynet_b",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "tinynet",
+      "params_M": 2.14,
+      "gflops_640": 4.2,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 32,
+      "payload_kb_640": 431.2,
+      "payload_kb_512": 276.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 960,
+      "serialized": false
+    },
+    {
+      "model": "ghostnet_100",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "ghostnet",
+      "params_M": 0.95,
+      "gflops_640": 1.8,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 40,
+      "payload_kb_640": 437.5,
+      "payload_kb_512": 280.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 960,
+      "serialized": false
+    },
+    {
+      "model": "ghostnetv2_100",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "ghostnetv",
+      "params_M": 1.25,
+      "gflops_640": 2.2,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 40,
+      "payload_kb_640": 437.5,
+      "payload_kb_512": 280.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 960,
+      "serialized": false
+    },
+    {
+      "model": "repghostnet_100",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "repghostnet",
+      "params_M": 0.52,
+      "gflops_640": 2.0,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 40,
+      "payload_kb_640": 437.5,
+      "payload_kb_512": 280.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 960,
+      "serialized": false
+    },
+    {
+      "model": "FasterRCNN-MobileNetV3",
+      "source": "torchvision",
+      "kind": "detector",
+      "family": "FasterRCNN",
+      "params_M": 19.41,
+      "gflops_640": null,
+      "n_levels_ge8": 2,
+      "strides": [
+        32,
+        32
+      ],
+      "stride8_ch": null,
+      "payload_kb_640": 437.5,
+      "payload_kb_512": 280.0,
+      "payload_kb_native": 683.6,
+      "native_res": 800,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 960,
+      "serialized": false
+    },
+    {
+      "model": "mobilenetv3_small_100",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "mobilenetv",
+      "params_M": 0.93,
+      "gflops_640": 0.9,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 24,
+      "payload_kb_640": 450.0,
+      "payload_kb_512": 288.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 960,
+      "serialized": false
+    },
+    {
+      "model": "mobilenetv2_100",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "mobilenetv",
+      "params_M": 1.81,
+      "gflops_640": 4.6,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 32,
+      "payload_kb_640": 475.0,
+      "payload_kb_512": 304.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 928,
+      "serialized": false
+    },
+    {
+      "model": "mixnet_s",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "mixnet",
+      "params_M": 2.29,
+      "gflops_640": 3.6,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 40,
+      "payload_kb_640": 515.6,
+      "payload_kb_512": 330.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 896,
+      "serialized": false
+    },
+    {
+      "model": "mnasnet_100",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "mnasnet",
+      "params_M": 2.69,
+      "gflops_640": 4.8,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 40,
+      "payload_kb_640": 525.0,
+      "payload_kb_512": 336.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 864,
+      "serialized": false
+    },
+    {
+      "model": "spnasnet_100",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "spnasnet",
+      "params_M": 2.73,
+      "gflops_640": 5.1,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 40,
+      "payload_kb_640": 525.0,
+      "payload_kb_512": 336.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 864,
+      "serialized": false
+    },
+    {
+      "model": "efficientnet_b0",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "efficientnet",
+      "params_M": 3.6,
+      "gflops_640": 5.9,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 40,
+      "payload_kb_640": 550.0,
+      "payload_kb_512": 352.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 864,
+      "serialized": false
+    },
+    {
+      "model": "efficientnet_b1",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "efficientnet",
+      "params_M": 6.1,
+      "gflops_640": 8.9,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 40,
+      "payload_kb_640": 550.0,
+      "payload_kb_512": 352.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 864,
+      "serialized": false
+    },
+    {
+      "model": "efficientnet_lite0",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "efficientnet",
+      "params_M": 2.96,
+      "gflops_640": 5.9,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 40,
+      "payload_kb_640": 550.0,
+      "payload_kb_512": 352.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 864,
+      "serialized": false
+    },
+    {
+      "model": "semnasnet_100",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "semnasnet",
+      "params_M": 2.19,
+      "gflops_640": 4.7,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 40,
+      "payload_kb_640": 550.0,
+      "payload_kb_512": 352.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 864,
+      "serialized": false
+    },
+    {
+      "model": "tf_efficientnetv2_b0",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "tf",
+      "params_M": 5.61,
+      "gflops_640": 10.4,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 48,
+      "payload_kb_640": 550.0,
+      "payload_kb_512": 352.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 864,
+      "serialized": false
+    },
+    {
+      "model": "tinynet_a",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "tinynet",
+      "params_M": 4.49,
+      "gflops_640": 7.1,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 40,
+      "payload_kb_640": 550.0,
+      "payload_kb_512": 352.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 864,
+      "serialized": false
+    },
+    {
+      "model": "efficientnet_b2",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "efficientnet",
+      "params_M": 7.2,
+      "gflops_640": 10.3,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 48,
+      "payload_kb_640": 625.0,
+      "payload_kb_512": 400.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 800,
+      "serialized": false
+    },
+    {
+      "model": "edgenext_x_small",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "edgenext",
+      "params_M": 2.14,
+      "gflops_640": 6.7,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 64,
+      "payload_kb_640": 631.2,
+      "payload_kb_512": 404.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 800,
+      "serialized": false
+    },
+    {
+      "model": "rexnet_100",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "rexnet",
+      "params_M": 3.28,
+      "gflops_640": 6.3,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 61,
+      "payload_kb_640": 653.5,
+      "payload_kb_512": 418.2,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 800,
+      "serialized": false
+    },
+    {
+      "model": "efficientnet_b3",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "efficientnet",
+      "params_M": 10.1,
+      "gflops_640": 15.2,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 48,
+      "payload_kb_640": 662.5,
+      "payload_kb_512": 424.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 768,
+      "serialized": false
+    },
+    {
+      "model": "mobilevit_xs",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "mobilevit",
+      "params_M": 1.93,
+      "gflops_640": 11.4,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 64,
+      "payload_kb_640": 675.0,
+      "payload_kb_512": 432.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 768,
+      "serialized": false
+    },
+    {
+      "model": "mobilenetv2_140",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "mobilenetv",
+      "params_M": 3.51,
+      "gflops_640": 8.8,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 48,
+      "payload_kb_640": 687.5,
+      "payload_kb_512": 440.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 768,
+      "serialized": false
+    },
+    {
+      "model": "lcnet_050",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "lcnet",
+      "params_M": 0.27,
+      "gflops_640": 0.7,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 64,
+      "payload_kb_640": 700.0,
+      "payload_kb_512": 448.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 768,
+      "serialized": false
+    },
+    {
+      "model": "YOLOv5n",
+      "source": "ultralytics",
+      "kind": "detector",
+      "family": "YOLO",
+      "params_M": 2.65,
+      "gflops_640": null,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 64,
+      "payload_kb_640": 700.0,
+      "payload_kb_512": 448.0,
+      "payload_kb_native": 700.0,
+      "native_res": 640,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 768,
+      "serialized": false
+    },
+    {
+      "model": "YOLOv8n",
+      "source": "ultralytics",
+      "kind": "detector",
+      "family": "YOLO",
+      "params_M": 3.16,
+      "gflops_640": null,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 64,
+      "payload_kb_640": 700.0,
+      "payload_kb_512": 448.0,
+      "payload_kb_native": 700.0,
+      "native_res": 640,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 768,
+      "serialized": false
+    },
+    {
+      "model": "mixnet_l",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "mixnet",
+      "params_M": 5.38,
+      "gflops_640": 8.7,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 56,
+      "payload_kb_640": 703.1,
+      "payload_kb_512": 450.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 768,
+      "serialized": false
+    },
+    {
+      "model": "regnetx_002",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "regnetx",
+      "params_M": 2.32,
+      "gflops_640": 3.2,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 56,
+      "payload_kb_640": 731.2,
+      "payload_kb_512": 468.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 736,
+      "serialized": false
+    },
+    {
+      "model": "regnety_002",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "regnety",
+      "params_M": 2.79,
+      "gflops_640": 3.2,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 56,
+      "payload_kb_640": 731.2,
+      "payload_kb_512": 468.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 736,
+      "serialized": false
+    },
+    {
+      "model": "pvt_v2_b0",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "pvt",
+      "params_M": 3.41,
+      "gflops_640": 8.6,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 64,
+      "payload_kb_640": 750.0,
+      "payload_kb_512": 480.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 736,
+      "serialized": false
+    },
+    {
+      "model": "tf_efficientnetv2_s",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "tf",
+      "params_M": 19.85,
+      "gflops_640": 43.9,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 64,
+      "payload_kb_640": 750.0,
+      "payload_kb_512": 480.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 736,
+      "serialized": false
+    },
+    {
+      "model": "efficientnet_b4",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "efficientnet",
+      "params_M": 16.74,
+      "gflops_640": 23.8,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 56,
+      "payload_kb_640": 775.0,
+      "payload_kb_512": 496.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 704,
+      "serialized": false
+    },
+    {
+      "model": "hardcorenas_a",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "hardcorenas",
+      "params_M": 2.75,
+      "gflops_640": 3.6,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 40,
+      "payload_kb_640": 800.0,
+      "payload_kb_512": 512.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 704,
+      "serialized": false
+    },
+    {
+      "model": "hardcorenas_f",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "hardcorenas",
+      "params_M": 5.69,
+      "gflops_640": 5.5,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 40,
+      "payload_kb_640": 800.0,
+      "payload_kb_512": 512.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 704,
+      "serialized": false
+    },
+    {
+      "model": "mobilenetv3_large_100",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "mobilenetv",
+      "params_M": 2.97,
+      "gflops_640": 3.5,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 40,
+      "payload_kb_640": 800.0,
+      "payload_kb_512": 512.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 704,
+      "serialized": false
+    },
+    {
+      "model": "convnext_atto",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "convnext",
+      "params_M": 3.37,
+      "gflops_640": 8.9,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 80,
+      "payload_kb_640": 875.0,
+      "payload_kb_512": 560.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 672,
+      "serialized": false
+    },
+    {
+      "model": "efficientnet_b5",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "efficientnet",
+      "params_M": 27.29,
+      "gflops_640": 37.5,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 64,
+      "payload_kb_640": 875.0,
+      "payload_kb_512": 560.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 672,
+      "serialized": false
+    },
+    {
+      "model": "fbnetv3_b",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "fbnetv",
+      "params_M": 3.95,
+      "gflops_640": 6.6,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 40,
+      "payload_kb_640": 962.5,
+      "payload_kb_512": 616.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 640,
+      "serialized": false
+    },
+    {
+      "model": "edgenext_small",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "edgenext",
+      "params_M": 5.28,
+      "gflops_640": 15.7,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 96,
+      "payload_kb_640": 968.8,
+      "payload_kb_512": 620.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 640,
+      "serialized": false
+    },
+    {
+      "model": "tf_efficientnetv2_m",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "tf",
+      "params_M": 52.2,
+      "gflops_640": 84.6,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 80,
+      "payload_kb_640": 975.0,
+      "payload_kb_512": 624.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 640,
+      "serialized": false
+    },
+    {
+      "model": "rexnet_150",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "rexnet",
+      "params_M": 7.27,
+      "gflops_640": 13.8,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 92,
+      "payload_kb_640": 984.8,
+      "payload_kb_512": 630.2,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 640,
+      "serialized": false
+    },
+    {
+      "model": "fbnetv3_d",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "fbnetv",
+      "params_M": 5.46,
+      "gflops_640": 8.1,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 40,
+      "payload_kb_640": 1012.5,
+      "payload_kb_512": 648.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": true,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 640,
+      "serialized": false
+    },
+    {
+      "model": "convnext_femto",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "convnext",
+      "params_M": 4.83,
+      "gflops_640": 12.7,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 96,
+      "payload_kb_640": 1050.0,
+      "payload_kb_512": 672.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 608,
+      "serialized": false
+    },
+    {
+      "model": "fastvit_t8",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "fastvit",
+      "params_M": 3.17,
+      "gflops_640": 8.7,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 96,
+      "payload_kb_640": 1050.0,
+      "payload_kb_512": 672.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 608,
+      "serialized": false
+    },
+    {
+      "model": "mobilevit_s",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "mobilevit",
+      "params_M": 4.94,
+      "gflops_640": 22.8,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 96,
+      "payload_kb_640": 1050.0,
+      "payload_kb_512": 672.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 608,
+      "serialized": false
+    },
+    {
+      "model": "YOLO11n",
+      "source": "ultralytics",
+      "kind": "detector",
+      "family": "YOLO",
+      "params_M": 2.62,
+      "gflops_640": null,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 128,
+      "payload_kb_640": 1100.0,
+      "payload_kb_512": 704.0,
+      "payload_kb_native": 1100.0,
+      "native_res": 640,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 608,
+      "serialized": false
+    },
+    {
+      "model": "fbnetv3_g",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "fbnetv",
+      "params_M": 11.21,
+      "gflops_640": 17.0,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 56,
+      "payload_kb_640": 1275.0,
+      "payload_kb_512": 816.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 544,
+      "serialized": false
+    },
+    {
+      "model": "convnext_pico",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "convnext",
+      "params_M": 8.53,
+      "gflops_640": 22.3,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 128,
+      "payload_kb_640": 1400.0,
+      "payload_kb_512": 896.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 544,
+      "serialized": false
+    },
+    {
+      "model": "dla34",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "dla",
+      "params_M": 15.23,
+      "gflops_640": 50.3,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 128,
+      "payload_kb_640": 1400.0,
+      "payload_kb_512": 896.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 544,
+      "serialized": false
+    },
+    {
+      "model": "fastvit_sa12",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "fastvit",
+      "params_M": 10.41,
+      "gflops_640": 24.3,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 128,
+      "payload_kb_640": 1400.0,
+      "payload_kb_512": 896.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 544,
+      "serialized": false
+    },
+    {
+      "model": "lcnet_100",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "lcnet",
+      "params_M": 1.02,
+      "gflops_640": 2.5,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 128,
+      "payload_kb_640": 1400.0,
+      "payload_kb_512": 896.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 544,
+      "serialized": false
+    },
+    {
+      "model": "repvgg_a0",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "repvgg",
+      "params_M": 7.83,
+      "gflops_640": 24.7,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 96,
+      "payload_kb_640": 1400.0,
+      "payload_kb_512": 896.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 544,
+      "serialized": false
+    },
+    {
+      "model": "resnet18",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "resnet",
+      "params_M": 11.18,
+      "gflops_640": 29.8,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 128,
+      "payload_kb_640": 1400.0,
+      "payload_kb_512": 896.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 544,
+      "serialized": false
+    },
+    {
+      "model": "resnet34",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "resnet",
+      "params_M": 21.28,
+      "gflops_640": 60.1,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 128,
+      "payload_kb_640": 1400.0,
+      "payload_kb_512": 896.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 544,
+      "serialized": false
+    },
+    {
+      "model": "YOLOv8s",
+      "source": "ultralytics",
+      "kind": "detector",
+      "family": "YOLO",
+      "params_M": 11.17,
+      "gflops_640": null,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 128,
+      "payload_kb_640": 1400.0,
+      "payload_kb_512": 896.0,
+      "payload_kb_native": 1400.0,
+      "native_res": 640,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 544,
+      "serialized": false
+    },
+    {
+      "model": "regnetx_008",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "regnetx",
+      "params_M": 6.59,
+      "gflops_640": 13.0,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 128,
+      "payload_kb_640": 1512.5,
+      "payload_kb_512": 968.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 512,
+      "serialized": false
+    },
+    {
+      "model": "mobileone_s0",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "mobileone",
+      "params_M": 4.27,
+      "gflops_640": 17.2,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 128,
+      "payload_kb_640": 1600.0,
+      "payload_kb_512": 1024.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 512,
+      "serialized": false
+    },
+    {
+      "model": "regnety_008",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "regnety",
+      "params_M": 5.49,
+      "gflops_640": 13.0,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 128,
+      "payload_kb_640": 1600.0,
+      "payload_kb_512": 1024.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 512,
+      "serialized": false
+    },
+    {
+      "model": "regnety_016",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "regnety",
+      "params_M": 10.31,
+      "gflops_640": 26.3,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 120,
+      "payload_kb_640": 1621.9,
+      "payload_kb_512": 1038.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 480,
+      "serialized": false
+    },
+    {
+      "model": "repvgg_a1",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "repvgg",
+      "params_M": 12.81,
+      "gflops_640": 42.9,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 128,
+      "payload_kb_640": 1700.0,
+      "payload_kb_512": 1088.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 480,
+      "serialized": false
+    },
+    {
+      "model": "repvgg_b0",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "repvgg",
+      "params_M": 14.54,
+      "gflops_640": 55.4,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 128,
+      "payload_kb_640": 1700.0,
+      "payload_kb_512": 1088.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 480,
+      "serialized": false
+    },
+    {
+      "model": "convnext_nano",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "convnext",
+      "params_M": 14.95,
+      "gflops_640": 39.9,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 160,
+      "payload_kb_640": 1750.0,
+      "payload_kb_512": 1120.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 480,
+      "serialized": false
+    },
+    {
+      "model": "convnextv2_nano",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "convnextv",
+      "params_M": 14.98,
+      "gflops_640": 39.9,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 160,
+      "payload_kb_640": 1750.0,
+      "payload_kb_512": 1120.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 480,
+      "serialized": false
+    },
+    {
+      "model": "YOLOv8m",
+      "source": "ultralytics",
+      "kind": "detector",
+      "family": "YOLO",
+      "params_M": 25.9,
+      "gflops_640": null,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 192,
+      "payload_kb_640": 2025.0,
+      "payload_kb_512": 1296.0,
+      "payload_kb_native": 2025.0,
+      "native_res": 640,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 448,
+      "serialized": false
+    },
+    {
+      "model": "regnetx_016",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "regnetx",
+      "params_M": 8.28,
+      "gflops_640": 26.2,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 168,
+      "payload_kb_640": 2043.8,
+      "payload_kb_512": 1308.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 448,
+      "serialized": false
+    },
+    {
+      "model": "convnext_small",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "convnext",
+      "params_M": 49.45,
+      "gflops_640": 141.8,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 192,
+      "payload_kb_640": 2100.0,
+      "payload_kb_512": 1344.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 416,
+      "serialized": false
+    },
+    {
+      "model": "convnext_tiny",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "convnext",
+      "params_M": 27.82,
+      "gflops_640": 72.7,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 192,
+      "payload_kb_640": 2100.0,
+      "payload_kb_512": 1344.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 416,
+      "serialized": false
+    },
+    {
+      "model": "YOLO11s",
+      "source": "ultralytics",
+      "kind": "detector",
+      "family": "YOLO",
+      "params_M": 9.46,
+      "gflops_640": null,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 256,
+      "payload_kb_640": 2200.0,
+      "payload_kb_512": 1408.0,
+      "payload_kb_native": 2200.0,
+      "native_res": 640,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 416,
+      "serialized": false
+    },
+    {
+      "model": "regnetx_032",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "regnetx",
+      "params_M": 14.29,
+      "gflops_640": 51.8,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 192,
+      "payload_kb_640": 2268.8,
+      "payload_kb_512": 1452.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 416,
+      "serialized": false
+    },
+    {
+      "model": "repvgg_a2",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "repvgg",
+      "params_M": 26.8,
+      "gflops_640": 92.8,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 192,
+      "payload_kb_640": 2350.0,
+      "payload_kb_512": 1504.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 416,
+      "serialized": false
+    },
+    {
+      "model": "convnext_base",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "convnext",
+      "params_M": 87.56,
+      "gflops_640": 250.7,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 256,
+      "payload_kb_640": 2800.0,
+      "payload_kb_512": 1792.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 384,
+      "serialized": false
+    },
+    {
+      "model": "cspdarknet53",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "cspdarknet",
+      "params_M": 26.62,
+      "gflops_640": 81.7,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 256,
+      "payload_kb_640": 2800.0,
+      "payload_kb_512": 1792.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 384,
+      "serialized": false
+    },
+    {
+      "model": "cspresnet50",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "cspresnet",
+      "params_M": 20.59,
+      "gflops_640": 56.5,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 256,
+      "payload_kb_640": 2800.0,
+      "payload_kb_512": 1792.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 384,
+      "serialized": false
+    },
+    {
+      "model": "darknet53",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "darknet",
+      "params_M": 40.58,
+      "gflops_640": 116.1,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 256,
+      "payload_kb_640": 2800.0,
+      "payload_kb_512": 1792.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 384,
+      "serialized": false
+    },
+    {
+      "model": "dla102",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "dla",
+      "params_M": 32.24,
+      "gflops_640": 117.9,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 256,
+      "payload_kb_640": 2800.0,
+      "payload_kb_512": 1792.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 384,
+      "serialized": false
+    },
+    {
+      "model": "dla60",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "dla",
+      "params_M": 21.01,
+      "gflops_640": 69.8,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 256,
+      "payload_kb_640": 2800.0,
+      "payload_kb_512": 1792.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 384,
+      "serialized": false
+    },
+    {
+      "model": "hrnet_w18",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "hrnet",
+      "params_M": 10.95,
+      "gflops_640": 58.0,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 256,
+      "payload_kb_640": 2800.0,
+      "payload_kb_512": 1792.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 384,
+      "serialized": false
+    },
+    {
+      "model": "hrnet_w32",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "hrnet",
+      "params_M": 30.88,
+      "gflops_640": 134.1,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 256,
+      "payload_kb_640": 2800.0,
+      "payload_kb_512": 1792.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 384,
+      "serialized": false
+    },
+    {
+      "model": "regnety_032",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "regnety",
+      "params_M": 17.92,
+      "gflops_640": 51.8,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 216,
+      "payload_kb_640": 2840.6,
+      "payload_kb_512": 1818.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 384,
+      "serialized": false
+    },
+    {
+      "model": "regnetx_080",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "regnetx",
+      "params_M": 37.65,
+      "gflops_640": 130.5,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 240,
+      "payload_kb_640": 3375.0,
+      "payload_kb_512": 2160.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 352,
+      "serialized": false
+    },
+    {
+      "model": "mobileone_s2",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "mobileone",
+      "params_M": 5.84,
+      "gflops_640": 21.3,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 256,
+      "payload_kb_640": 3400.0,
+      "payload_kb_512": 2176.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 320,
+      "serialized": false
+    },
+    {
+      "model": "regnety_080",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "regnety",
+      "params_M": 37.16,
+      "gflops_640": 129.9,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 448,
+      "payload_kb_640": 4987.5,
+      "payload_kb_512": 3192.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 288,
+      "serialized": false
+    },
+    {
+      "model": "mobileone_s4",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "mobileone",
+      "params_M": 12.9,
+      "gflops_640": 48.7,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 448,
+      "payload_kb_640": 5000.0,
+      "payload_kb_512": 3200.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 288,
+      "serialized": false
+    },
+    {
+      "model": "densenet121",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "densenet",
+      "params_M": 6.95,
+      "gflops_640": 46.3,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 512,
+      "payload_kb_640": 5200.0,
+      "payload_kb_512": 3328.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 256,
+      "serialized": false
+    },
+    {
+      "model": "cspresnext50",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "cspresnext",
+      "params_M": 18.52,
+      "gflops_640": 50.2,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 512,
+      "payload_kb_640": 5600.0,
+      "payload_kb_512": 3584.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 256,
+      "serialized": false
+    },
+    {
+      "model": "ecaresnet50d",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "ecaresnet50d",
+      "params_M": 23.53,
+      "gflops_640": 71.4,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 512,
+      "payload_kb_640": 5600.0,
+      "payload_kb_512": 3584.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 256,
+      "serialized": false
+    },
+    {
+      "model": "res2net50_26w_4s",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "res2net",
+      "params_M": 23.65,
+      "gflops_640": 70.3,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 512,
+      "payload_kb_640": 5600.0,
+      "payload_kb_512": 3584.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 256,
+      "serialized": false
+    },
+    {
+      "model": "resnest50d",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "resnest50d",
+      "params_M": 25.43,
+      "gflops_640": 88.6,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 512,
+      "payload_kb_640": 5600.0,
+      "payload_kb_512": 3584.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 256,
+      "serialized": false
+    },
+    {
+      "model": "resnet101",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "resnet",
+      "params_M": 42.5,
+      "gflops_640": 128.4,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 512,
+      "payload_kb_640": 5600.0,
+      "payload_kb_512": 3584.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 256,
+      "serialized": false
+    },
+    {
+      "model": "resnet152",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "resnet",
+      "params_M": 58.14,
+      "gflops_640": 189.4,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 512,
+      "payload_kb_640": 5600.0,
+      "payload_kb_512": 3584.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 256,
+      "serialized": false
+    },
+    {
+      "model": "resnet26",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "resnet",
+      "params_M": 13.95,
+      "gflops_640": 38.7,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 512,
+      "payload_kb_640": 5600.0,
+      "payload_kb_512": 3584.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 256,
+      "serialized": false
+    },
+    {
+      "model": "resnet50",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "resnet",
+      "params_M": 23.51,
+      "gflops_640": 67.5,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 512,
+      "payload_kb_640": 5600.0,
+      "payload_kb_512": 3584.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 256,
+      "serialized": false
+    },
+    {
+      "model": "resnext101_32x8d",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "resnext",
+      "params_M": 86.74,
+      "gflops_640": 270.0,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 512,
+      "payload_kb_640": 5600.0,
+      "payload_kb_512": 3584.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 256,
+      "serialized": false
+    },
+    {
+      "model": "resnext50_32x4d",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "resnext",
+      "params_M": 22.98,
+      "gflops_640": 70.0,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 512,
+      "payload_kb_640": 5600.0,
+      "payload_kb_512": 3584.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 256,
+      "serialized": false
+    },
+    {
+      "model": "seresnet50",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "seresnet",
+      "params_M": 26.04,
+      "gflops_640": 67.5,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 512,
+      "payload_kb_640": 5600.0,
+      "payload_kb_512": 3584.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 256,
+      "serialized": false
+    },
+    {
+      "model": "wide_resnet50_2",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "wide",
+      "params_M": 66.83,
+      "gflops_640": 187.0,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 512,
+      "payload_kb_640": 5600.0,
+      "payload_kb_512": 3584.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 256,
+      "serialized": false
+    },
+    {
+      "model": "FasterRCNN-R50-FPN",
+      "source": "torchvision",
+      "kind": "detector",
+      "family": "FasterRCNN",
+      "params_M": 41.81,
+      "gflops_640": null,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 512,
+      "payload_kb_640": 5600.0,
+      "payload_kb_512": 3584.0,
+      "payload_kb_native": 8750.0,
+      "native_res": 800,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 256,
+      "serialized": false
+    },
+    {
+      "model": "RetinaNet-R50-FPN",
+      "source": "torchvision",
+      "kind": "detector",
+      "family": "RetinaNet",
+      "params_M": 34.07,
+      "gflops_640": null,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 512,
+      "payload_kb_640": 5600.0,
+      "payload_kb_512": 3584.0,
+      "payload_kb_native": 8750.0,
+      "native_res": 800,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 256,
+      "serialized": false
+    },
+    {
+      "model": "FCOS-R50-FPN",
+      "source": "torchvision",
+      "kind": "detector",
+      "family": "FCOS",
+      "params_M": 32.32,
+      "gflops_640": null,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 512,
+      "payload_kb_640": 5600.0,
+      "payload_kb_512": 3584.0,
+      "payload_kb_native": 8750.0,
+      "native_res": 800,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 256,
+      "serialized": false
+    },
+    {
+      "model": "densenet169",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "densenet",
+      "params_M": 12.48,
+      "gflops_640": 54.8,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 512,
+      "payload_kb_640": 5850.0,
+      "payload_kb_512": 3744.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 256,
+      "serialized": false
+    },
+    {
+      "model": "regnety_160",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "regnety",
+      "params_M": 80.57,
+      "gflops_640": 259.6,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 448,
+      "payload_kb_640": 5906.2,
+      "payload_kb_512": 3780.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 256,
+      "serialized": false
+    },
+    {
+      "model": "eca_nfnet_l0",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "eca",
+      "params_M": 21.84,
+      "gflops_640": 0.0,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 512,
+      "payload_kb_640": 6500.0,
+      "payload_kb_512": 4160.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 224,
+      "serialized": false
+    },
+    {
+      "model": "densenet201",
+      "source": "timm",
+      "kind": "backbone",
+      "family": "densenet",
+      "params_M": 18.09,
+      "gflops_640": 70.0,
+      "n_levels_ge8": 3,
+      "strides": [
+        8,
+        16,
+        32
+      ],
+      "stride8_ch": 512,
+      "payload_kb_640": 6750.0,
+      "payload_kb_512": 4320.0,
+      "payload_kb_native": null,
+      "native_res": null,
+      "verdict_640": {
+        "1MB_IoT": false,
+        "270KB_tight": false,
+        "50KB_LoRa": false
+      },
+      "max_res_1MB": 224,
+      "serialized": false
+    }
+  ]
+}

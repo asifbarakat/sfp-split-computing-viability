@@ -1,0 +1,276 @@
+{
+  "script": "simulate_ablation",
+  "timestamp": "20260525_032635",
+  "datetime": "2026-05-25T03:26:35.736667",
+  "platform": {
+    "system": "Linux",
+    "node": "anonymized",
+    "machine": "aarch64",
+    "python": "3.11.2"
+  },
+  "results": {
+    "num_images": 20,
+    "aggregate_scenarios": {
+      "All Layers (4,6,9)": {
+        "mean_dets": 3.2,
+        "std_dets": 2.93,
+        "mean_conf": 0.6509,
+        "mean_preserve_pct": 100.0,
+        "detect_rate_pct": 100.0,
+        "status": "BASELINE"
+      },
+      "Without Layer 4": {
+        "mean_dets": 1.9,
+        "std_dets": 1.33,
+        "mean_conf": 0.6129,
+        "mean_preserve_pct": 76.57,
+        "detect_rate_pct": 95.0,
+        "status": "PARTIAL"
+      },
+      "Without Layer 6": {
+        "mean_dets": 1.65,
+        "std_dets": 1.95,
+        "mean_conf": 0.4356,
+        "mean_preserve_pct": 65.94,
+        "detect_rate_pct": 80.0,
+        "status": "PARTIAL"
+      },
+      "Without Layer 9": {
+        "mean_dets": 0.0,
+        "std_dets": 0.0,
+        "mean_conf": 0,
+        "mean_preserve_pct": 0.0,
+        "detect_rate_pct": 0.0,
+        "status": "CRITICAL"
+      }
+    },
+    "class_loss_analysis": {
+      "Without Layer 4": [
+        {
+          "class": "person",
+          "lost_count": 3,
+          "pct": 15.0
+        },
+        {
+          "class": "car",
+          "lost_count": 2,
+          "pct": 10.0
+        },
+        {
+          "class": "sandwich",
+          "lost_count": 1,
+          "pct": 5.0
+        },
+        {
+          "class": "dog",
+          "lost_count": 1,
+          "pct": 5.0
+        },
+        {
+          "class": "skateboard",
+          "lost_count": 1,
+          "pct": 5.0
+        }
+      ],
+      "Without Layer 6": [
+        {
+          "class": "person",
+          "lost_count": 2,
+          "pct": 10.0
+        },
+        {
+          "class": "car",
+          "lost_count": 2,
+          "pct": 10.0
+        },
+        {
+          "class": "bowl",
+          "lost_count": 1,
+          "pct": 5.0
+        },
+        {
+          "class": "broccoli",
+          "lost_count": 1,
+          "pct": 5.0
+        },
+        {
+          "class": "sandwich",
+          "lost_count": 1,
+          "pct": 5.0
+        },
+        {
+          "class": "suitcase",
+          "lost_count": 1,
+          "pct": 5.0
+        },
+        {
+          "class": "train",
+          "lost_count": 1,
+          "pct": 5.0
+        },
+        {
+          "class": "skateboard",
+          "lost_count": 1,
+          "pct": 5.0
+        },
+        {
+          "class": "vase",
+          "lost_count": 1,
+          "pct": 5.0
+        },
+        {
+          "class": "clock",
+          "lost_count": 1,
+          "pct": 5.0
+        },
+        {
+          "class": "microwave",
+          "lost_count": 1,
+          "pct": 5.0
+        }
+      ],
+      "Without Layer 9": [
+        {
+          "class": "person",
+          "lost_count": 6,
+          "pct": 30.0
+        },
+        {
+          "class": "car",
+          "lost_count": 3,
+          "pct": 15.0
+        },
+        {
+          "class": "giraffe",
+          "lost_count": 2,
+          "pct": 10.0
+        },
+        {
+          "class": "vase",
+          "lost_count": 2,
+          "pct": 10.0
+        },
+        {
+          "class": "dog",
+          "lost_count": 2,
+          "pct": 10.0
+        },
+        {
+          "class": "clock",
+          "lost_count": 2,
+          "pct": 10.0
+        },
+        {
+          "class": "motorcycle",
+          "lost_count": 2,
+          "pct": 10.0
+        },
+        {
+          "class": "bicycle",
+          "lost_count": 2,
+          "pct": 10.0
+        },
+        {
+          "class": "bowl",
+          "lost_count": 1,
+          "pct": 5.0
+        },
+        {
+          "class": "broccoli",
+          "lost_count": 1,
+          "pct": 5.0
+        },
+        {
+          "class": "sandwich",
+          "lost_count": 1,
+          "pct": 5.0
+        },
+        {
+          "class": "zebra",
+          "lost_count": 1,
+          "pct": 5.0
+        },
+        {
+          "class": "umbrella",
+          "lost_count": 1,
+          "pct": 5.0
+        },
+        {
+          "class": "suitcase",
+          "lost_count": 1,
+          "pct": 5.0
+        },
+        {
+          "class": "horse",
+          "lost_count": 1,
+          "pct": 5.0
+        },
+        {
+          "class": "elephant",
+          "lost_count": 1,
+          "pct": 5.0
+        },
+        {
+          "class": "train",
+          "lost_count": 1,
+          "pct": 5.0
+        },
+        {
+          "class": "skateboard",
+          "lost_count": 1,
+          "pct": 5.0
+        },
+        {
+          "class": "airplane",
+          "lost_count": 1,
+          "pct": 5.0
+        },
+        {
+          "class": "oven",
+          "lost_count": 1,
+          "pct": 5.0
+        },
+        {
+          "class": "knife",
+          "lost_count": 1,
+          "pct": 5.0
+        },
+        {
+          "class": "microwave",
+          "lost_count": 1,
+          "pct": 5.0
+        },
+        {
+          "class": "cake",
+          "lost_count": 1,
+          "pct": 5.0
+        },
+        {
+          "class": "fork",
+          "lost_count": 1,
+          "pct": 5.0
+        }
+      ]
+    },
+    "layer_necessity_scores": {
+      "Layer_4": {
+        "mean_detection_loss_pct": 23.43,
+        "images_with_any_loss": 10,
+        "images_with_total_failure": 1,
+        "grade": "BENEFICIAL"
+      },
+      "Layer_6": {
+        "mean_detection_loss_pct": 34.06,
+        "images_with_any_loss": 11,
+        "images_with_total_failure": 4,
+        "grade": "MANDATORY"
+      },
+      "Layer_9": {
+        "mean_detection_loss_pct": 100.0,
+        "images_with_any_loss": 20,
+        "images_with_total_failure": 20,
+        "grade": "MANDATORY"
+      }
+    }
+  }
+}

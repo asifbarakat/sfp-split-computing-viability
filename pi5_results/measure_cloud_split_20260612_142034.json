@@ -1,0 +1,34 @@
+{
+  "script": "measure_cloud_split",
+  "timestamp": "20260612_142034",
+  "datetime": "2026-06-12T14:20:34.668247",
+  "platform": {
+    "system": "Windows",
+    "node": "anonymized",
+    "machine": "AMD64",
+    "python": "3.13.3"
+  },
+  "results": {
+    "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "t_full_ms": 72.19,
+    "t_backbone_ms": 31.5,
+    "t_neckhead_ms": 40.68,
+    "server_fanout": 1.77,
+    "bandwidth_crossover_mbps": {
+      "dense INT8 (700 KB)": {
+        "JPEG full-quality (163KB)": 139.6,
+        "JPEG ~500KB (97.6%)": 101.7,
+        "JPEG ~200KB (97.1%)": 133.4,
+        "H.265 CRF18 (92.7%)": 149.8,
+        "H.264 CRF18 (94.8%)": 151.1
+      },
+      "6b/per-channel+entropy (270 KB)": {
+        "JPEG full-quality (163KB)": 27.8,
+        "JPEG ~500KB (97.6%)": -10.1,
+        "JPEG ~200KB (97.1%)": 21.6,
+        "H.265 CRF18 (92.7%)": 38.0,
+        "H.264 CRF18 (94.8%)": 39.3
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "script": "benchmark_baselines",
+  "timestamp": "20260525_025225",
+  "datetime": "2026-05-25T02:52:25.982043",
+  "platform": {
+    "system": "Linux",
+    "node": "anonymized",
+    "machine": "aarch64",
+    "python": "3.11.2"
+  },
+  "results": {
+    "benchmark_results": {
+      "Cloud Goliath: Faster R-CNN (ResNet-50)": {
+        "params_M": 41.76,
+        "inference_ms": 7272.0,
+        "fps": 0.1,
+        "detections_gt50": 5
+      },
+      "Edge Lightweight: SSD (MobileNetV3)": {
+        "params_M": 3.44,
+        "inference_ms": 152.0,
+        "fps": 6.6,
+        "detections_gt50": 4
+      },
+      "YOLOv8n (Champion)": {
+        "params_M": 3.16,
+        "inference_ms": 202.8,
+        "fps": 4.9,
+        "detections_gt50": 4
+      }
+    }
+  }
+}

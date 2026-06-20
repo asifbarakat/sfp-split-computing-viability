@@ -1,0 +1,339 @@
+================================================================================
+  Experiment: simulate_ablation
+  Timestamp:  2026-06-01T16:36:10.571342
+  Platform:   Windows AMD64 (anonymized)
+  Python:     3.13.3
+================================================================================
+
+[SYSTEM] Loaded 100 images for multi-image ablation
+[SYSTEM] Booting YOLOv8n for Multi-Image Ablation Study...
+
+===============================================================================================
+  MULTI-IMAGE LAYER ABLATION STUDY (n=100)
+===============================================================================================
+  [ 1/100] 000000000326.jpg          all= 2 | -L4= 2 | -L6= 1 | -L9= 0
+  [ 2/100] 000000000241.jpg          all=12 | -L4= 9 | -L6= 6 | -L9= 1
+  [ 3/100] 000000000094.jpg          all= 1 | -L4= 0 | -L6= 0 | -L9= 0
+  [ 4/100] 000000000151.jpg          all= 1 | -L4= 0 | -L6= 1 | -L9= 0
+  [ 5/100] 000000000532.jpg          all= 5 | -L4= 4 | -L6= 4 | -L9= 0
+  [ 6/100] 000000000328.jpg          all= 7 | -L4= 4 | -L6= 4 | -L9= 0
+  [ 7/100] 000000000394.jpg          all= 3 | -L4= 3 | -L6= 3 | -L9= 0
+  [ 8/100] 000000000562.jpg          all= 1 | -L4= 1 | -L6= 0 | -L9= 0
+  [ 9/100] 000000000446.jpg          all= 7 | -L4= 1 | -L6= 1 | -L9= 1
+  [10/100] 000000000138.jpg          all=11 | -L4= 3 | -L6= 3 | -L9= 0
+  [11/100] 000000000514.jpg          all= 0 | -L4= 0 | -L6= 0 | -L9= 0
+  [12/100] 000000000142.jpg          all= 6 | -L4= 5 | -L6= 1 | -L9= 0
+  [13/100] 000000000370.jpg          all= 2 | -L4= 2 | -L6= 1 | -L9= 0
+  [14/100] 000000000036.jpg          all= 2 | -L4= 2 | -L6= 2 | -L9= 0
+  [15/100] 000000000529.jpg          all= 4 | -L4= 2 | -L6= 3 | -L9= 0
+  [16/100] 000000000595.jpg          all= 1 | -L4= 1 | -L6= 0 | -L9= 0
+  [17/100] 000000000194.jpg          all= 4 | -L4= 2 | -L6= 1 | -L9= 0
+  [18/100] 000000000443.jpg          all= 4 | -L4= 3 | -L6= 1 | -L9= 0
+  [19/100] 000000000641.jpg          all= 1 | -L4= 1 | -L6= 1 | -L9= 0
+  [20/100] 000000000471.jpg          all= 1 | -L4= 1 | -L6= 1 | -L9= 0
+  [21/100] 000000000092.jpg          all= 2 | -L4= 2 | -L6= 2 | -L9= 0
+  [22/100] 000000000072.jpg          all= 1 | -L4= 1 | -L6= 2 | -L9= 0
+  [23/100] 000000000620.jpg          all= 2 | -L4= 1 | -L6= 2 | -L9= 0
+  [24/100] 000000000073.jpg          all= 1 | -L4= 1 | -L6= 1 | -L9= 0
+  [25/100] 000000000564.jpg          all=18 | -L4= 2 | -L6= 5 | -L9= 0
+  [26/100] 000000000263.jpg          all= 2 | -L4= 1 | -L6= 1 | -L9= 0
+  [27/100] 000000000395.jpg          all=10 | -L4= 5 | -L6= 3 | -L9= 0
+  [28/100] 000000000436.jpg          all= 3 | -L4= 2 | -L6= 1 | -L9= 0
+  [29/100] 000000000294.jpg          all= 4 | -L4= 1 | -L6= 1 | -L9= 0
+  [30/100] 000000000009.jpg          all= 4 | -L4= 3 | -L6= 0 | -L9= 0
+  [31/100] 000000000074.jpg          all= 7 | -L4= 2 | -L6= 3 | -L9= 0
+  [32/100] 000000000250.jpg          all= 0 | -L4= 0 | -L6= 0 | -L9= 0
+  [33/100] 000000000643.jpg          all= 4 | -L4= 1 | -L6= 0 | -L9= 0
+  [34/100] 000000000133.jpg          all= 1 | -L4= 0 | -L6= 1 | -L9= 0
+  [35/100] 000000000387.jpg          all= 1 | -L4= 0 | -L6= 0 | -L9= 0
+  [36/100] 000000000589.jpg          all= 1 | -L4= 1 | -L6= 1 | -L9= 0
+  [37/100] 000000000490.jpg          all= 2 | -L4= 2 | -L6= 1 | -L9= 0
+  [38/100] 000000000081.jpg          all= 1 | -L4= 1 | -L6= 1 | -L9= 0
+  [39/100] 000000000431.jpg          all= 2 | -L4= 2 | -L6= 3 | -L9= 0
+  [40/100] 000000000113.jpg          all= 7 | -L4= 5 | -L6= 4 | -L9= 0
+  [41/100] 000000000260.jpg          all= 4 | -L4= 2 | -L6= 1 | -L9= 0
+  [42/100] 000000000382.jpg          all= 3 | -L4= 1 | -L6= 1 | -L9= 0
+  [43/100] 000000000520.jpg          all=10 | -L4= 0 | -L6= 4 | -L9= 0
+  [44/100] 000000000149.jpg          all= 9 | -L4= 0 | -L6= 5 | -L9= 0
+  [45/100] 000000000360.jpg          all= 1 | -L4= 0 | -L6= 0 | -L9= 0
+  [46/100] 000000000626.jpg          all= 2 | -L4= 0 | -L6= 0 | -L9= 0
+  [47/100] 000000000071.jpg          all= 4 | -L4= 1 | -L6= 0 | -L9= 0
+  [48/100] 000000000164.jpg          all= 6 | -L4= 1 | -L6= 1 | -L9= 0
+  [49/100] 000000000384.jpg          all= 3 | -L4= 1 | -L6= 0 | -L9= 0
+  [50/100] 000000000136.jpg          all= 4 | -L4= 4 | -L6= 2 | -L9= 0
+  [51/100] 000000000599.jpg          all= 4 | -L4= 3 | -L6= 2 | -L9= 0
+  [52/100] 000000000143.jpg          all= 6 | -L4= 3 | -L6= 3 | -L9= 0
+  [53/100] 000000000531.jpg          all= 6 | -L4= 2 | -L6= 3 | -L9= 0
+  [54/100] 000000000502.jpg          all= 1 | -L4= 1 | -L6= 1 | -L9= 0
+  [55/100] 000000000321.jpg          all= 4 | -L4= 4 | -L6= 4 | -L9= 0
+  [56/100] 000000000042.jpg          all= 2 | -L4= 1 | -L6= 1 | -L9= 0
+  [57/100] 000000000389.jpg          all= 9 | -L4= 6 | -L6= 5 | -L9= 0
+  [58/100] 000000000404.jpg          all= 3 | -L4= 1 | -L6= 0 | -L9= 0
+  [59/100] 000000000208.jpg          all= 2 | -L4= 1 | -L6= 0 | -L9= 0
+  [60/100] 000000000308.jpg          all=12 | -L4= 6 | -L6= 5 | -L9= 0
+  [61/100] 000000000192.jpg          all= 5 | -L4= 4 | -L6= 4 | -L9= 0
+  [62/100] 000000000086.jpg          all= 3 | -L4= 3 | -L6= 3 | -L9= 0
+  [63/100] 000000000629.jpg          all= 1 | -L4= 1 | -L6= 1 | -L9= 0
+  [64/100] 000000000165.jpg          all= 6 | -L4= 2 | -L6= 3 | -L9= 0
+  [65/100] 000000000472.jpg          all= 1 | -L4= 0 | -L6= 0 | -L9= 0
+  [66/100] 000000000061.jpg          all= 2 | -L4= 1 | -L6= 1 | -L9= 0
+  [67/100] 000000000257.jpg          all=23 | -L4= 6 | -L6= 3 | -L9= 0
+  [68/100] 000000000428.jpg          all= 3 | -L4= 1 | -L6= 2 | -L9= 0
+  [69/100] 000000000590.jpg          all= 2 | -L4= 1 | -L6= 0 | -L9= 0
+  [70/100] 000000000575.jpg          all= 1 | -L4= 1 | -L6= 1 | -L9= 0
+  [71/100] 000000000064.jpg          all= 4 | -L4= 2 | -L6= 2 | -L9= 0
+  [72/100] 000000000077.jpg          all= 5 | -L4= 2 | -L6= 2 | -L9= 0
+  [73/100] 000000000510.jpg          all= 4 | -L4= 2 | -L6= 2 | -L9= 0
+  [74/100] 000000000034.jpg          all= 1 | -L4= 1 | -L6= 1 | -L9= 0
+  [75/100] 000000000089.jpg          all=13 | -L4= 6 | -L6= 9 | -L9= 0
+  [76/100] 000000000201.jpg          all=12 | -L4= 7 | -L6= 2 | -L9= 0
+  [77/100] 000000000400.jpg          all= 2 | -L4= 1 | -L6= 1 | -L9= 0
+  [78/100] 000000000540.jpg          all= 1 | -L4= 1 | -L6= 1 | -L9= 0
+  [79/100] 000000000049.jpg          all= 6 | -L4= 2 | -L6= 1 | -L9= 0
+  [80/100] 000000000459.jpg          all= 2 | -L4= 2 | -L6= 2 | -L9= 0
+  [81/100] 000000000584.jpg          all= 8 | -L4= 5 | -L6= 2 | -L9= 0
+  [82/100] 000000000623.jpg          all= 4 | -L4= 3 | -L6= 2 | -L9= 0
+  [83/100] 000000000322.jpg          all= 3 | -L4= 1 | -L6= 1 | -L9= 0
+  [84/100] 000000000309.jpg          all= 2 | -L4= 2 | -L6= 2 | -L9= 0
+  [85/100] 000000000612.jpg          all= 5 | -L4= 1 | -L6= 0 | -L9= 0
+  [86/100] 000000000283.jpg          all= 6 | -L4= 3 | -L6= 3 | -L9= 0
+  [87/100] 000000000634.jpg          all= 6 | -L4= 3 | -L6= 5 | -L9= 0
+  [88/100] 000000000359.jpg          all= 2 | -L4= 1 | -L6= 1 | -L9= 0
+  [89/100] 000000000636.jpg          all= 2 | -L4= 1 | -L6= 2 | -L9= 0
+  [90/100] 000000000438.jpg          all=20 | -L4=14 | -L6= 1 | -L9= 0
+  [91/100] 000000000542.jpg          all= 9 | -L4= 7 | -L6= 2 | -L9= 0
+  [92/100] 000000000247.jpg          all= 4 | -L4= 2 | -L6= 1 | -L9= 0
+  [93/100] 000000000338.jpg          all= 7 | -L4= 2 | -L6= 0 | -L9= 0
+  [94/100] 000000000491.jpg          all= 1 | -L4= 1 | -L6= 1 | -L9= 0
+  [95/100] 000000000307.jpg          all= 3 | -L4= 2 | -L6= 2 | -L9= 0
+  [96/100] 000000000488.jpg          all= 6 | -L4= 4 | -L6= 4 | -L9= 0
+  [97/100] 000000000581.jpg          all= 2 | -L4= 1 | -L6= 1 | -L9= 0
+  [98/100] 000000000332.jpg          all=10 | -L4= 5 | -L6= 2 | -L9= 0
+  [99/100] 000000000419.jpg          all= 2 | -L4= 2 | -L6= 1 | -L9= 0
+  [100/100] 000000000154.jpg          all= 3 | -L4= 3 | -L6= 3 | -L9= 0
+
+===============================================================================================
+  AGGREGATE ABLATION RESULTS (n=100)
+===============================================================================================
+
+Scenario                  |  Mean Dets |     Std |  Mean Conf |  Preserve% |   Any Dets | Status
+───────────────────────────────────────────────────────────────────────────────────────────────
+All Layers (4,6,9)        |        4.5 |    4.1 |      0.579 |     100.0% |      98.0% | BASELINE
+Without Layer 4           |        2.3 |    2.2 |      0.528 |      59.8% |      89.0% | PARTIAL
+Without Layer 6           |        1.8 |    1.6 |      0.459 |      53.0% |      82.0% | PARTIAL
+Without Layer 9           |        0.0 |    0.1 |      0.006 |       2.2% |       2.0% | CRITICAL
+───────────────────────────────────────────────────────────────────────────────────────────────
+
+===============================================================================================
+  CLASS LOSS ANALYSIS — Which Object Types Are Lost?
+===============================================================================================
+
+  Without Layer 4:
+    -> 'person' lost in 8/100 images (8%)
+    -> 'car' lost in 4/100 images (4%)
+    -> 'clock' lost in 4/100 images (4%)
+    -> 'bottle' lost in 4/100 images (4%)
+    -> 'bowl' lost in 3/100 images (3%)
+    -> 'vase' lost in 3/100 images (3%)
+    -> 'sink' lost in 3/100 images (3%)
+    -> 'backpack' lost in 2/100 images (2%)
+    -> 'stop sign' lost in 2/100 images (2%)
+    -> 'book' lost in 2/100 images (2%)
+    -> 'potted plant' lost in 2/100 images (2%)
+    -> 'chair' lost in 2/100 images (2%)
+    -> 'sandwich' lost in 2/100 images (2%)
+    -> 'microwave' lost in 2/100 images (2%)
+    -> 'skateboard' lost in 2/100 images (2%)
+    -> 'kite' lost in 2/100 images (2%)
+    -> 'dog' lost in 2/100 images (2%)
+    -> 'baseball glove' lost in 2/100 images (2%)
+    -> 'traffic light' lost in 2/100 images (2%)
+    -> 'carrot' lost in 2/100 images (2%)
+    -> 'handbag' lost in 1/100 images (1%)
+    -> 'remote' lost in 1/100 images (1%)
+    -> 'truck' lost in 1/100 images (1%)
+    -> 'tie' lost in 1/100 images (1%)
+    -> 'cat' lost in 1/100 images (1%)
+    -> 'sports ball' lost in 1/100 images (1%)
+    -> 'banana' lost in 1/100 images (1%)
+    -> 'fork' lost in 1/100 images (1%)
+    -> 'broccoli' lost in 1/100 images (1%)
+    -> 'cell phone' lost in 1/100 images (1%)
+    -> 'dining table' lost in 1/100 images (1%)
+    -> 'knife' lost in 1/100 images (1%)
+    -> 'bus' lost in 1/100 images (1%)
+    -> 'skis' lost in 1/100 images (1%)
+    -> 'bird' lost in 1/100 images (1%)
+    -> 'refrigerator' lost in 1/100 images (1%)
+    -> 'umbrella' lost in 1/100 images (1%)
+    -> 'surfboard' lost in 1/100 images (1%)
+    -> 'scissors' lost in 1/100 images (1%)
+    -> 'airplane' lost in 1/100 images (1%)
+    -> 'wine glass' lost in 1/100 images (1%)
+    -> 'cake' lost in 1/100 images (1%)
+    -> 'cup' lost in 1/100 images (1%)
+    -> 'frisbee' lost in 1/100 images (1%)
+    -> 'couch' lost in 1/100 images (1%)
+    -> 'teddy bear' lost in 1/100 images (1%)
+    -> 'mouse' lost in 1/100 images (1%)
+    -> 'bench' lost in 1/100 images (1%)
+
+  Without Layer 6:
+    -> 'person' lost in 8/100 images (8%)
+    -> 'bottle' lost in 7/100 images (7%)
+    -> 'car' lost in 4/100 images (4%)
+    -> 'bowl' lost in 4/100 images (4%)
+    -> 'clock' lost in 4/100 images (4%)
+    -> 'sink' lost in 4/100 images (4%)
+    -> 'backpack' lost in 3/100 images (3%)
+    -> 'cat' lost in 3/100 images (3%)
+    -> 'potted plant' lost in 3/100 images (3%)
+    -> 'refrigerator' lost in 3/100 images (3%)
+    -> 'cup' lost in 3/100 images (3%)
+    -> 'broccoli' lost in 3/100 images (3%)
+    -> 'microwave' lost in 3/100 images (3%)
+    -> 'vase' lost in 3/100 images (3%)
+    -> 'train' lost in 3/100 images (3%)
+    -> 'couch' lost in 3/100 images (3%)
+    -> 'wine glass' lost in 2/100 images (2%)
+    -> 'remote' lost in 2/100 images (2%)
+    -> 'book' lost in 2/100 images (2%)
+    -> 'dining table' lost in 2/100 images (2%)
+    -> 'tv' lost in 2/100 images (2%)
+    -> 'sandwich' lost in 2/100 images (2%)
+    -> 'skateboard' lost in 2/100 images (2%)
+    -> 'cake' lost in 2/100 images (2%)
+    -> 'bus' lost in 2/100 images (2%)
+    -> 'skis' lost in 2/100 images (2%)
+    -> 'baseball glove' lost in 2/100 images (2%)
+    -> 'traffic light' lost in 2/100 images (2%)
+    -> 'frisbee' lost in 2/100 images (2%)
+    -> 'handbag' lost in 1/100 images (1%)
+    -> 'truck' lost in 1/100 images (1%)
+    -> 'toothbrush' lost in 1/100 images (1%)
+    -> 'sports ball' lost in 1/100 images (1%)
+    -> 'oven' lost in 1/100 images (1%)
+    -> 'banana' lost in 1/100 images (1%)
+    -> 'fork' lost in 1/100 images (1%)
+    -> 'cell phone' lost in 1/100 images (1%)
+    -> 'knife' lost in 1/100 images (1%)
+    -> 'kite' lost in 1/100 images (1%)
+    -> 'suitcase' lost in 1/100 images (1%)
+    -> 'boat' lost in 1/100 images (1%)
+    -> 'umbrella' lost in 1/100 images (1%)
+    -> 'surfboard' lost in 1/100 images (1%)
+    -> 'scissors' lost in 1/100 images (1%)
+    -> 'airplane' lost in 1/100 images (1%)
+    -> 'stop sign' lost in 1/100 images (1%)
+    -> 'dog' lost in 1/100 images (1%)
+    -> 'carrot' lost in 1/100 images (1%)
+    -> 'teddy bear' lost in 1/100 images (1%)
+    -> 'chair' lost in 1/100 images (1%)
+    -> 'mouse' lost in 1/100 images (1%)
+    -> 'bench' lost in 1/100 images (1%)
+
+  Without Layer 9:
+    -> 'person' lost in 46/100 images (46%)
+    -> 'dog' lost in 9/100 images (9%)
+    -> 'bottle' lost in 8/100 images (8%)
+    -> 'car' lost in 7/100 images (7%)
+    -> 'bowl' lost in 6/100 images (6%)
+    -> 'bus' lost in 5/100 images (5%)
+    -> 'clock' lost in 5/100 images (5%)
+    -> 'dining table' lost in 5/100 images (5%)
+    -> 'wine glass' lost in 4/100 images (4%)
+    -> 'couch' lost in 4/100 images (4%)
+    -> 'cat' lost in 4/100 images (4%)
+    -> 'vase' lost in 4/100 images (4%)
+    -> 'cake' lost in 4/100 images (4%)
+    -> 'motorcycle' lost in 4/100 images (4%)
+    -> 'sink' lost in 4/100 images (4%)
+    -> 'backpack' lost in 3/100 images (3%)
+    -> 'truck' lost in 3/100 images (3%)
+    -> 'tie' lost in 3/100 images (3%)
+    -> 'frisbee' lost in 3/100 images (3%)
+    -> 'potted plant' lost in 3/100 images (3%)
+    -> 'refrigerator' lost in 3/100 images (3%)
+    -> 'cup' lost in 3/100 images (3%)
+    -> 'broccoli' lost in 3/100 images (3%)
+    -> 'chair' lost in 3/100 images (3%)
+    -> 'sandwich' lost in 3/100 images (3%)
+    -> 'microwave' lost in 3/100 images (3%)
+    -> 'skateboard' lost in 3/100 images (3%)
+    -> 'airplane' lost in 3/100 images (3%)
+    -> 'train' lost in 3/100 images (3%)
+    -> 'bird' lost in 3/100 images (3%)
+    -> 'remote' lost in 2/100 images (2%)
+    -> 'stop sign' lost in 2/100 images (2%)
+    -> 'book' lost in 2/100 images (2%)
+    -> 'oven' lost in 2/100 images (2%)
+    -> 'umbrella' lost in 2/100 images (2%)
+    -> 'tv' lost in 2/100 images (2%)
+    -> 'pizza' lost in 2/100 images (2%)
+    -> 'fork' lost in 2/100 images (2%)
+    -> 'giraffe' lost in 2/100 images (2%)
+    -> 'elephant' lost in 2/100 images (2%)
+    -> 'bicycle' lost in 2/100 images (2%)
+    -> 'knife' lost in 2/100 images (2%)
+    -> 'skis' lost in 2/100 images (2%)
+    -> 'kite' lost in 2/100 images (2%)
+    -> 'baseball glove' lost in 2/100 images (2%)
+    -> 'traffic light' lost in 2/100 images (2%)
+    -> 'bench' lost in 2/100 images (2%)
+    -> 'zebra' lost in 2/100 images (2%)
+    -> 'carrot' lost in 2/100 images (2%)
+    -> 'teddy bear' lost in 2/100 images (2%)
+    -> 'handbag' lost in 1/100 images (1%)
+    -> 'toothbrush' lost in 1/100 images (1%)
+    -> 'banana' lost in 1/100 images (1%)
+    -> 'cell phone' lost in 1/100 images (1%)
+    -> 'tennis racket' lost in 1/100 images (1%)
+    -> 'bear' lost in 1/100 images (1%)
+    -> 'hot dog' lost in 1/100 images (1%)
+    -> 'suitcase' lost in 1/100 images (1%)
+    -> 'boat' lost in 1/100 images (1%)
+    -> 'surfboard' lost in 1/100 images (1%)
+    -> 'scissors' lost in 1/100 images (1%)
+    -> 'snowboard' lost in 1/100 images (1%)
+    -> 'horse' lost in 1/100 images (1%)
+    -> 'spoon' lost in 1/100 images (1%)
+    -> 'toilet' lost in 1/100 images (1%)
+    -> 'mouse' lost in 1/100 images (1%)
+    -> 'donut' lost in 1/100 images (1%)
+
+===============================================================================================
+  LAYER NECESSITY SCORES (n=100)
+===============================================================================================
+
+  Layer 4:
+    -> Mean Detection Loss:     40.2%
+    -> Images With Any Loss:    70/100 (70%)
+    -> Images With Total Death:  9/100 (9%)
+    -> NECESSITY GRADE: MANDATORY
+
+  Layer 6:
+    -> Mean Detection Loss:     47.0%
+    -> Images With Any Loss:    73/100 (73%)
+    -> Images With Total Death:  16/100 (16%)
+    -> NECESSITY GRADE: MANDATORY
+
+  Layer 9:
+    -> Mean Detection Loss:     97.8%
+    -> Images With Any Loss:    98/100 (98%)
+    -> Images With Total Death:  96/100 (96%)
+    -> NECESSITY GRADE: MANDATORY
+
+===============================================================================================
+  KEY FINDING FOR PAPER
+===============================================================================================
+  Previous n=1 result: All 3 layers mandatory; removing any = total system death
+  Multi-image (n=100) result:
+    -L4: 11/100 total failures, 60% mean preservation
+    -L6: 18/100 total failures, 53% mean preservation
+    -L9: 98/100 total failures, 2% mean preservation
+
+================================================================================
+  Results saved to:
+    TXT: C:\Users\anon\Downloads\tests\pi5_results\simulate_ablation_20260601_163610.txt
+    JSON: C:\Users\anon\Downloads\tests\pi5_results\simulate_ablation_20260601_163610.json
+================================================================================

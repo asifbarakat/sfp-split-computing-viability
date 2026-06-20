@@ -1,0 +1,21 @@
+================================================================================
+  Experiment: eval_lowbit
+  Timestamp:  2026-06-12T09:11:20.670928
+  Platform:   Windows AMD64 (anonymized)
+  Python:     3.13.3
+================================================================================
+
+COCO val2017 mAP @ conf=0.001 per config
+[baseline 8b/t0] mAP@50=0.5191
+[8b/per-tensor/t0.05] mAP@50=0.5185 (delta +0.0006)
+[6b/per-tensor/t0.05] mAP@50=0.5171 (delta +0.0019)
+[6b/per-channel/t0.05] mAP@50=0.5182 (delta +0.0009)
+[4b/per-tensor/t0.05] mAP@50=0.4901 (delta +0.0289)
+[4b/per-channel/t0.05] mAP@50=0.5128 (delta +0.0062)
+[8b/per-tensor/t0.10] mAP@50=0.5176 (delta +0.0015)
+
+================================================================================
+  Results saved to:
+    TXT: pi5_results\eval_lowbit_20260612_091120.txt
+    JSON: pi5_results\eval_lowbit_20260612_091120.json
+================================================================================

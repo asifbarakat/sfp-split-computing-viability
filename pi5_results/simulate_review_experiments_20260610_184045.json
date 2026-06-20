@@ -1,0 +1,66 @@
+{
+  "script": "simulate_review_experiments",
+  "timestamp": "20260610_184045",
+  "datetime": "2026-06-10T18:40:45.742902",
+  "platform": {
+    "system": "Windows",
+    "node": "anonymized",
+    "machine": "AMD64",
+    "python": "3.13.3"
+  },
+  "results": {
+    "n_images": 6,
+    "seed": 42,
+    "tau": 0.05,
+    "entropy_coding": {
+      "dense_int8_kb": {
+        "mean": 490.0,
+        "std": 49.49747468305833
+      },
+      "zstd_fast_tau05_kb": {
+        "mean": 315.8331705729167,
+        "std": 29.770277904403926
+      },
+      "zstd_max_tau05_kb": {
+        "mean": 308.3068033854167,
+        "std": 29.445410637677792
+      },
+      "zlib6_tau05_kb": {
+        "mean": 316.87451171875,
+        "std": 30.521442727958654
+      },
+      "zstd_max_tau0_kb": {
+        "mean": 316.48046875,
+        "std": 30.297924756072614
+      },
+      "zstd_fast_encode_ms_desktop": {
+        "mean": 3.0610000248998404,
+        "std": 0.3647280731851609
+      },
+      "zstd_levels": {
+        "fast": 3,
+        "max": 19
+      },
+      "zstd_max_reduction_pct_vs_dense": 37.1,
+      "zstd_fast_reduction_pct_vs_dense": 35.5,
+      "sparsity_byte_saving_pct": 2.6,
+      "canonical_700kb_zstd_max_kb": 440.0,
+      "canonical_700kb_zstd_fast_kb": 451.0
+    },
+    "matching": {
+      "greedy_fidelity_pct": 99.62,
+      "hungarian_fidelity_pct": 99.62,
+      "delta_pts": 0.0
+    },
+    "adaptive_threshold": {
+      "percentile": 7.0,
+      "fidelity_pct": 98.78,
+      "deployed_static_fidelity_pct": 99.62,
+      "percentile_cost_ms_desktop": {
+        "mean": 3.7433666875585914,
+        "std": 1.1365087074673035
+      }
+    },
+    "elapsed_s": 2.6
+  }
+}

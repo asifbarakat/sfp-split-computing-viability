@@ -1,0 +1,69 @@
+{
+  "script": "simulate_quantization",
+  "timestamp": "20260525_032340",
+  "datetime": "2026-05-25T03:23:40.424599",
+  "platform": {
+    "system": "Linux",
+    "node": "anonymized",
+    "machine": "aarch64",
+    "python": "3.11.2"
+  },
+  "results": {
+    "detections": [
+      {
+        "class": "person",
+        "confidence": 0.8954
+      },
+      {
+        "class": "person",
+        "confidence": 0.887
+      },
+      {
+        "class": "bus",
+        "confidence": 0.8787
+      },
+      {
+        "class": "person",
+        "confidence": 0.8682
+      },
+      {
+        "class": "person",
+        "confidence": 0.5635
+      }
+    ],
+    "num_detections": 5,
+    "quantization_lossless": true,
+    "tensor_sizes": {
+      "layer_4": {
+        "shape": [
+          1,
+          64,
+          80,
+          80
+        ],
+        "fp16_kb": 800.0,
+        "int8_kb": 400.0
+      },
+      "layer_6": {
+        "shape": [
+          1,
+          128,
+          40,
+          40
+        ],
+        "fp16_kb": 400.0,
+        "int8_kb": 200.0
+      },
+      "layer_9": {
+        "shape": [
+          1,
+          256,
+          20,
+          20
+        ],
+        "fp16_kb": 200.0,
+        "int8_kb": 100.0
+      }
+    }
+  }
+}
