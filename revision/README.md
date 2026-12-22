@@ -17,6 +17,14 @@ Use Windows, CUDA PyTorch 2.6.0 and compatible torchvision, and a MinGW-w64 GCC 
 
 No raw imagery, pretrained weights, executable binaries or prediction caches are distributed here. b3_streaming_ae.py describes the training procedure. A new training run can change the results. The name analysis/paired refers to COCO detection accuracy and analysis/matched to VisDrone accuracy and both datasets' packet sizes.
 
+## Environment and file conventions
+
+Use a CUDA-enabled Windows environment for the original inference path. Install the matching PyTorch and torchvision builds first. The remaining recorded Python dependencies can be installed with the following command.
+
+    python -m pip install numpy==2.5.4 opencv-python==5.1.0.95 pycocotools==2.0.11 scipy==1.18.1 ultralytics==8.4.236 zstandard==0.26.0 matplotlib==3.11.2
+
+The recorded Python source hashes use LF line endings. A Windows editor or extraction tool may convert LF to CRLF. Compare the LF version before concluding a source file has changed. In matched tables, vd denotes VisDrone, s4 and s6 denote 4-bit and 6-bit SFP, ae denotes the frozen autoencoder and base denotes FP32. In the paired COCO tables, sfp denotes 6-bit SFP. Check the unit column when reading a contrast.
+
 ## Reproduction order
 
     g++ -O3 -march=native -std=c++17 -shared -static -o analysis/paired/weighted.dll analysis/paired/weighted.cpp

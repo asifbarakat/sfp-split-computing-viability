@@ -1,3 +1,5 @@
+> Historical reference for the original implementation. Use the [reviewer guide](README.md) for the revised evaluation.
+
 # Glossary
 
 A plain-language reference for every concept used in this project. Each entry is written for a

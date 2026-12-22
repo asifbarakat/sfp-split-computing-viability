@@ -1,3 +1,5 @@
+> Historical reference for the original implementation. Use the [reviewer guide](README.md) for the revised evaluation.
+
 # Reproducing the SFP Split-Computing Results
 
 This guide reproduces the non-hardware results of *When Zero-Parameter Split Computing Wins:
