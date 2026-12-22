@@ -1,0 +1,22 @@
+{
+  "yolov8n.pt": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+  "visdrone_yolov8n.pt": "d8dd1525dc9cac9888bf920b76382a201fb78f9b88576a0423dee69607459500",
+  "instances_val2017.json": "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f",
+  "eval_core.py": "350d26510edf12eadc18b03284fcaff389b1c69ea2c2a53ff625c60f42050c48",
+  "eval_multi_arch_e2e.py": "f51f5fb63c924d472a0e6feebe316a962ebabe22ed1cfb77a7d1179ea5734c67",
+  "sfp_autoencoder.py": "92cf19de55aa0a76e23d143758cf4eb11f5a08af132d9fa2867cfb6809aebf46",
+  "b3_blind_visdrone.py": "58d9406cfeb4e3477c1a938e5a15f2ba8a695d19a270e4c4c768cb93beea21a9",
+  "ae_task_d1_r05.pt": "8be0340ddbaed6f17d6d4dc2c21fdba73a4b99124f1aef5fcff1e2e3d0181320",
+  "ae_task_d1_r05_norm_stats.pt": "c8a9deb7566a2e7a1f6e14f731fe82442b4c928593d680f265364e1e5eecb27c",
+  "run.py": "9c4c5039fc0d7d1da7d353fdb2464e1d21502ac0c7e932d7b31e63a62fccf36f",
+  "device": "NVIDIA GeForce RTX 2050",
+  "versions": {
+    "torch": "2.6.0+cu124",
+    "numpy": "2.5.4",
+    "opencv-python": "5.1.0.95",
+    "pycocotools": "2.0.11",
+    "scipy": "1.18.1",
+    "ultralytics": "8.4.236",
+    "zstandard": "0.26.0"
+  }
+}

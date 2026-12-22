@@ -1,0 +1,882 @@
+{
+  "B": 2000,
+  "N": 1610,
+  "seed": 20261222,
+  "max_COCOeval_error": {
+    "base": 1.4432899320127035e-15,
+    "s6": 1.6653345369377348e-15,
+    "s4": 1.5543122344752192e-15,
+    "ae": 1.5543122344752192e-15
+  },
+  "metrics": [
+    "AP50",
+    "AP50_95",
+    "AP_small",
+    "AP_medium",
+    "AP_large"
+  ],
+  "observed": {
+    "base": [
+      0.22480731608278087,
+      0.1277486887139507,
+      0.04506267529232304,
+      0.20166708545011452,
+      0.3482169231082365
+    ],
+    "s6": [
+      0.22432714335998352,
+      0.1273048712032435,
+      0.04489391594087591,
+      0.2013674331391718,
+      0.35090766699142323
+    ],
+    "s4": [
+      0.22438943485231225,
+      0.12749646478260457,
+      0.04451238215643311,
+      0.2014729488625012,
+      0.35818459618988885
+    ],
+    "ae": [
+      0.1962460554802708,
+      0.10993732998821981,
+      0.03800550523468729,
+      0.1763108578607976,
+      0.30781413479642034
+    ]
+  },
+  "wire": [
+    {
+      "dataset": "vd",
+      "path": "s6",
+      "n": 1610,
+      "mean_KiB": 258.2918799737966,
+      "sd_KiB": 21.764537019837917,
+      "median_KiB": 250.3193359375,
+      "p95_KiB": 309.94057617187497,
+      "uncoded_mean_KiB": 329.7615489130435,
+      "mean_rate_Mbps_at_1fps": 2.1159270807453416
+    },
+    {
+      "dataset": "vd",
+      "path": "s4",
+      "n": 1610,
+      "mean_KiB": 168.15988329774845,
+      "sd_KiB": 14.696932580932293,
+      "median_KiB": 163.9404296875,
+      "p95_KiB": 203.975830078125,
+      "uncoded_mean_KiB": 220.29415760869566,
+      "mean_rate_Mbps_at_1fps": 1.3775657639751553
+    },
+    {
+      "dataset": "vd",
+      "path": "ae",
+      "n": 1610,
+      "mean_KiB": 175.00483186141304,
+      "sd_KiB": 14.62985734311271,
+      "median_KiB": 169.90673828125,
+      "p95_KiB": 208.970703125,
+      "uncoded_mean_KiB": 218.99044667119566,
+      "mean_rate_Mbps_at_1fps": 1.4336395826086956
+    },
+    {
+      "dataset": "coco",
+      "path": "s6",
+      "n": 5000,
+      "mean_KiB": 298.9619005859375,
+      "sd_KiB": 34.02626877838055,
+      "median_KiB": 296.0810546875,
+      "p95_KiB": 370.29609375,
+      "uncoded_mean_KiB": 386.719875,
+      "mean_rate_Mbps_at_1fps": 2.4490958895999997
+    },
+    {
+      "dataset": "coco",
+      "path": "s4",
+      "n": 5000,
+      "mean_KiB": 191.24045859375,
+      "sd_KiB": 24.1245284211539,
+      "median_KiB": 190.76904296875,
+      "p95_KiB": 235.10810546875,
+      "uncoded_mean_KiB": 258.266375,
+      "mean_rate_Mbps_at_1fps": 1.5666418368
+    },
+    {
+      "dataset": "coco",
+      "path": "ae",
+      "n": 5000,
+      "mean_KiB": 203.3015759765625,
+      "sd_KiB": 23.41552154808675,
+      "median_KiB": 201.63525390625,
+      "p95_KiB": 252.9713378906251,
+      "uncoded_mean_KiB": 256.9626640625,
+      "mean_rate_Mbps_at_1fps": 1.6654465104
+    }
+  ],
+  "agreement": [
+    {
+      "path": "s6",
+      "n": 1610,
+      "tp": 44067.0,
+      "fp": 544.0,
+      "fn": 433.0,
+      "precision": 0.9878056981461971,
+      "recall": 0.9902696629213483,
+      "F1": 0.9890361459303565,
+      "Fsym": 0.9803922574566466
+    },
+    {
+      "path": "s4",
+      "n": 1610,
+      "tp": 42943.0,
+      "fp": 1528.0,
+      "fn": 1557.0,
+      "precision": 0.9656405297834544,
+      "recall": 0.9650112359550562,
+      "F1": 0.9653257803104383,
+      "Fsym": 0.9474611148726124
+    },
+    {
+      "path": "ae",
+      "n": 1610,
+      "tp": 28983.0,
+      "fp": 3199.0,
+      "fn": 15517.0,
+      "precision": 0.9005966067988317,
+      "recall": 0.6513033707865169,
+      "F1": 0.7559270754544744,
+      "Fsym": 0.6050167357453188
+    }
+  ],
+  "differences": [
+    {
+      "dataset": "vd",
+      "path": "s6-ae",
+      "n": 1610.0,
+      "mean_difference_KiB": 83.28704811238354,
+      "relative_pct": 47.59128489568726,
+      "smaller": 0.0,
+      "tied": 0.0,
+      "larger": 1610.0
+    },
+    {
+      "dataset": "vd",
+      "path": "s4-ae",
+      "n": 1610.0,
+      "mean_difference_KiB": -6.844948563664596,
+      "relative_pct": -3.9112911859971593,
+      "smaller": 1545.0,
+      "tied": 0.0,
+      "larger": 65.0
+    },
+    {
+      "dataset": "coco",
+      "path": "s6-ae",
+      "n": 5000.0,
+      "mean_difference_KiB": 95.660324609375,
+      "relative_pct": 47.05341026003809,
+      "smaller": 0.0,
+      "tied": 0.0,
+      "larger": 5000.0
+    },
+    {
+      "dataset": "coco",
+      "path": "s4-ae",
+      "n": 5000.0,
+      "mean_difference_KiB": -12.0611173828125,
+      "relative_pct": -5.932623652756611,
+      "smaller": 4704.0,
+      "tied": 2.0,
+      "larger": 294.0
+    }
+  ],
+  "intervals": [
+    {
+      "dataset": "vd",
+      "path": "s6",
+      "metric": "micro_F1",
+      "unit": "percent",
+      "estimate": 98.90361459303566,
+      "low95": 98.83431836994102,
+      "high95": 98.979803509696
+    },
+    {
+      "dataset": "vd",
+      "path": "s4",
+      "metric": "micro_F1",
+      "unit": "percent",
+      "estimate": 96.53257803104383,
+      "low95": 96.39378968466245,
+      "high95": 96.66641319120217
+    },
+    {
+      "dataset": "vd",
+      "path": "ae",
+      "metric": "micro_F1",
+      "unit": "percent",
+      "estimate": 75.59270754544744,
+      "low95": 75.01910766795935,
+      "high95": 76.16909037645308
+    },
+    {
+      "dataset": "vd",
+      "path": "s6-ae",
+      "metric": "payload",
+      "unit": "KiB",
+      "estimate": 83.28704811238354,
+      "low95": 82.89222181616363,
+      "high95": 83.71744048124515
+    },
+    {
+      "dataset": "vd",
+      "path": "s6-ae",
+      "metric": "micro_F1",
+      "unit": "pp",
+      "estimate": 23.310907047588213,
+      "low95": 22.73310726408654,
+      "high95": 23.881752518678674
+    },
+    {
+      "dataset": "vd",
+      "path": "s4-ae",
+      "metric": "payload",
+      "unit": "KiB",
+      "estimate": -6.844948563664596,
+      "low95": -7.108320752256405,
+      "high95": -6.593568228964481
+    },
+    {
+      "dataset": "vd",
+      "path": "s4-ae",
+      "metric": "micro_F1",
+      "unit": "pp",
+      "estimate": 20.93987048559639,
+      "low95": 20.369653180205624,
+      "high95": 21.4831825908318
+    },
+    {
+      "dataset": "vd",
+      "path": "s6-base",
+      "metric": "AP50",
+      "unit": "pp",
+      "estimate": -0.04801727227973507,
+      "low95": -0.0784954273070635,
+      "high95": 0.05780428853612064
+    },
+    {
+      "dataset": "vd",
+      "path": "s6-base",
+      "metric": "AP50_95",
+      "unit": "pp",
+      "estimate": -0.044381751070721176,
+      "low95": -0.05725311988154822,
+      "high95": 0.020528335197209837
+    },
+    {
+      "dataset": "vd",
+      "path": "s6-base",
+      "metric": "AP_small",
+      "unit": "pp",
+      "estimate": -0.016875935144712584,
+      "low95": -0.042907345144016555,
+      "high95": 0.035080425041603774
+    },
+    {
+      "dataset": "vd",
+      "path": "s6-base",
+      "metric": "AP_medium",
+      "unit": "pp",
+      "estimate": -0.029965231094272737,
+      "low95": -0.08024442455387297,
+      "high95": 0.05005018429279524
+    },
+    {
+      "dataset": "vd",
+      "path": "s6-base",
+      "metric": "AP_large",
+      "unit": "pp",
+      "estimate": 0.26907438831867414,
+      "low95": -0.21678269206483997,
+      "high95": 2.0830158988598835
+    },
+    {
+      "dataset": "vd",
+      "path": "s4-base",
+      "metric": "AP50",
+      "unit": "pp",
+      "estimate": -0.041788123046862524,
+      "low95": -0.11492809546395776,
+      "high95": 0.08131131277502503
+    },
+    {
+      "dataset": "vd",
+      "path": "s4-base",
+      "metric": "AP50_95",
+      "unit": "pp",
+      "estimate": -0.025222393134613497,
+      "low95": -0.07439729821853927,
+      "high95": 0.03856751704052869
+    },
+    {
+      "dataset": "vd",
+      "path": "s4-base",
+      "metric": "AP_small",
+      "unit": "pp",
+      "estimate": -0.05502931358899246,
+      "low95": -0.09521558122183195,
+      "high95": 0.009348425044889537
+    },
+    {
+      "dataset": "vd",
+      "path": "s4-base",
+      "metric": "AP_medium",
+      "unit": "pp",
+      "estimate": -0.019413658761333052,
+      "low95": -0.13712111150050546,
+      "high95": 0.0911939956933818
+    },
+    {
+      "dataset": "vd",
+      "path": "s4-base",
+      "metric": "AP_large",
+      "unit": "pp",
+      "estimate": 0.9967673081652362,
+      "low95": -0.2840727207459551,
+      "high95": 2.7138283499523244
+    },
+    {
+      "dataset": "vd",
+      "path": "ae-base",
+      "metric": "AP50",
+      "unit": "pp",
+      "estimate": -2.8561260602510075,
+      "low95": -3.2337196762338767,
+      "high95": -2.468998380400363
+    },
+    {
+      "dataset": "vd",
+      "path": "ae-base",
+      "metric": "AP50_95",
+      "unit": "pp",
+      "estimate": -1.7811358725730893,
+      "low95": -2.016578368087655,
+      "high95": -1.554345967666427
+    },
+    {
+      "dataset": "vd",
+      "path": "ae-base",
+      "metric": "AP_small",
+      "unit": "pp",
+      "estimate": -0.7057170057635744,
+      "low95": -0.9522007630484546,
+      "high95": -0.5443441959578518
+    },
+    {
+      "dataset": "vd",
+      "path": "ae-base",
+      "metric": "AP_medium",
+      "unit": "pp",
+      "estimate": -2.5356227589316935,
+      "low95": -3.006680214302295,
+      "high95": -2.129937179924253
+    },
+    {
+      "dataset": "vd",
+      "path": "ae-base",
+      "metric": "AP_large",
+      "unit": "pp",
+      "estimate": -4.040278831181615,
+      "low95": -8.653229037753572,
+      "high95": -0.16586390206440646
+    },
+    {
+      "dataset": "vd",
+      "path": "s6-ae",
+      "metric": "AP50",
+      "unit": "pp",
+      "estimate": 2.8081087879712725,
+      "low95": 2.4521049359047415,
+      "high95": 3.2347162355288552
+    },
+    {
+      "dataset": "vd",
+      "path": "s6-ae",
+      "metric": "AP50_95",
+      "unit": "pp",
+      "estimate": 1.736754121502368,
+      "low95": 1.5493872917843388,
+      "high95": 2.0034895674196873
+    },
+    {
+      "dataset": "vd",
+      "path": "s6-ae",
+      "metric": "AP_small",
+      "unit": "pp",
+      "estimate": 0.6888410706188619,
+      "low95": 0.5456934398033456,
+      "high95": 0.9459129904164879
+    },
+    {
+      "dataset": "vd",
+      "path": "s6-ae",
+      "metric": "AP_medium",
+      "unit": "pp",
+      "estimate": 2.505657527837421,
+      "low95": 2.1047080076599882,
+      "high95": 3.0033859469979056
+    },
+    {
+      "dataset": "vd",
+      "path": "s6-ae",
+      "metric": "AP_large",
+      "unit": "pp",
+      "estimate": 4.30935321950029,
+      "low95": 0.5499816839829814,
+      "high95": 9.369471571965624
+    },
+    {
+      "dataset": "vd",
+      "path": "s4-ae",
+      "metric": "AP50",
+      "unit": "pp",
+      "estimate": 2.814337937204145,
+      "low95": 2.45812030000225,
+      "high95": 3.2054548138138337
+    },
+    {
+      "dataset": "vd",
+      "path": "s4-ae",
+      "metric": "AP50_95",
+      "unit": "pp",
+      "estimate": 1.7559134794384756,
+      "low95": 1.5322871272333172,
+      "high95": 2.0045252355677614
+    },
+    {
+      "dataset": "vd",
+      "path": "s4-ae",
+      "metric": "AP_small",
+      "unit": "pp",
+      "estimate": 0.650687692174582,
+      "low95": 0.5004934676957496,
+      "high95": 0.9210874581064249
+    },
+    {
+      "dataset": "vd",
+      "path": "s4-ae",
+      "metric": "AP_medium",
+      "unit": "pp",
+      "estimate": 2.516209100170361,
+      "low95": 2.082674662410384,
+      "high95": 2.9861260893501256
+    },
+    {
+      "dataset": "vd",
+      "path": "s4-ae",
+      "metric": "AP_large",
+      "unit": "pp",
+      "estimate": 5.0370461393468515,
+      "low95": 1.0132042563064625,
+      "high95": 9.673902858934682
+    },
+    {
+      "dataset": "coco",
+      "path": "s6-ae",
+      "metric": "payload",
+      "unit": "KiB",
+      "estimate": 95.660324609375,
+      "low95": 95.34156103515625,
+      "high95": 95.99845973144531
+    },
+    {
+      "dataset": "coco",
+      "path": "s4-ae",
+      "metric": "payload",
+      "unit": "KiB",
+      "estimate": -12.0611173828125,
+      "low95": -12.286875961914062,
+      "high95": -11.801986000976564
+    }
+  ],
+  "checks": [
+    {
+      "key": "s6_vd_F1",
+      "current": 0.9890361459303565,
+      "archive": 0.9890361459303565,
+      "round_match": "True"
+    },
+    {
+      "key": "s6_vd_every5_KiB",
+      "current": 258.02670989421586,
+      "archive": 258.0,
+      "round_match": "True"
+    },
+    {
+      "key": "s4_vd_F1",
+      "current": 0.9653257803104383,
+      "archive": 0.9653257803104383,
+      "round_match": "True"
+    },
+    {
+      "key": "s4_vd_every5_KiB",
+      "current": 167.9880901834239,
+      "archive": 168.0,
+      "round_match": "True"
+    },
+    {
+      "key": "AE_first300_F1_pct",
+      "current": 78.59167404782994,
+      "archive": 78.59,
+      "round_match": "True"
+    },
+    {
+      "key": "base_map50",
+      "current": 0.22480731608278087,
+      "archive": 0.2248,
+      "round_match": "True"
+    },
+    {
+      "key": "base_map5095",
+      "current": 0.1277486887139507,
+      "archive": 0.1277,
+      "round_match": "True"
+    },
+    {
+      "key": "base_ap_s",
+      "current": 0.04506267529232304,
+      "archive": 0.0451,
+      "round_match": "True"
+    },
+    {
+      "key": "base_ap_m",
+      "current": 0.20166708545011452,
+      "archive": 0.2017,
+      "round_match": "True"
+    },
+    {
+      "key": "base_ap_l",
+      "current": 0.3482169231082365,
+      "archive": 0.3482,
+      "round_match": "True"
+    },
+    {
+      "key": "s6_map50",
+      "current": 0.22432714335998352,
+      "archive": 0.2243,
+      "round_match": "True"
+    },
+    {
+      "key": "s6_map5095",
+      "current": 0.1273048712032435,
+      "archive": 0.1273,
+      "round_match": "True"
+    },
+    {
+      "key": "s6_ap_s",
+      "current": 0.04489391594087591,
+      "archive": 0.0449,
+      "round_match": "True"
+    },
+    {
+      "key": "s6_ap_m",
+      "current": 0.2013674331391718,
+      "archive": 0.2014,
+      "round_match": "True"
+    },
+    {
+      "key": "s6_ap_l",
+      "current": 0.35090766699142323,
+      "archive": 0.3509,
+      "round_match": "True"
+    },
+    {
+      "key": "s4_map50",
+      "current": 0.22438943485231225,
+      "archive": 0.2244,
+      "round_match": "True"
+    },
+    {
+      "key": "s4_map5095",
+      "current": 0.12749646478260457,
+      "archive": 0.1275,
+      "round_match": "True"
+    },
+    {
+      "key": "s4_ap_s",
+      "current": 0.04451238215643311,
+      "archive": 0.0445,
+      "round_match": "True"
+    },
+    {
+      "key": "s4_ap_m",
+      "current": 0.2014729488625012,
+      "archive": 0.2015,
+      "round_match": "True"
+    },
+    {
+      "key": "s4_ap_l",
+      "current": 0.35818459618988885,
+      "archive": 0.3582,
+      "round_match": "True"
+    },
+    {
+      "key": "s6_coco_every10_KiB",
+      "current": 298.16417578125,
+      "archive": 298.16,
+      "round_match": "True"
+    },
+    {
+      "key": "s4_coco_every10_KiB",
+      "current": 190.772720703125,
+      "archive": 190.77,
+      "round_match": "True"
+    },
+    {
+      "key": "ae_coco_first200_KiB",
+      "current": 204.8328955078125,
+      "archive": 204.83,
+      "round_match": "True"
+    }
+  ],
+  "class_AP50": [
+    {
+      "category": "pedestrian",
+      "base": 0.18849574564253516,
+      "s6": 0.18855203757961903,
+      "s4": 0.18717558434881823,
+      "ae": 0.16484426376803246
+    },
+    {
+      "category": "people",
+      "base": 0.08396583763122795,
+      "s6": 0.08316726497808102,
+      "s4": 0.08292283797254285,
+      "ae": 0.062363936573474714
+    },
+    {
+      "category": "bicycle",
+      "base": 0.032913433044428876,
+      "s6": 0.027757017966861326,
+      "s4": 0.03301476706316165,
+      "ae": 0.025029403111186167
+    },
+    {
+      "category": "car",
+      "base": 0.6216931969126182,
+      "s6": 0.6218862256530028,
+      "s4": 0.6210535223912144,
+      "ae": 0.5930277825971116
+    },
+    {
+      "category": "van",
+      "base": 0.1841320173457849,
+      "s6": 0.1836406788388233,
+      "s4": 0.18378753967828781,
+      "ae": 0.17515978430506882
+    },
+    {
+      "category": "truck",
+      "base": 0.2991219872875933,
+      "s6": 0.29916341752771697,
+      "s4": 0.2985188701236822,
+      "ae": 0.2718345071977627
+    },
+    {
+      "category": "tricycle",
+      "base": 0.10977977930833475,
+      "s6": 0.10990494958176279,
+      "s4": 0.10957871766895093,
+      "ae": 0.08633006582118238
+    },
+    {
+      "category": "awning-tricycle",
+      "base": 0.09107148939306214,
+      "s6": 0.0941653683677374,
+      "s4": 0.09220610868688835,
+      "ae": 0.07629182163542331
+    },
+    {
+      "category": "bus",
+      "base": 0.45050894112115736,
+      "s6": 0.4490000962556862,
+      "s4": 0.45131975455163464,
+      "ae": 0.3637174495410259
+    },
+    {
+      "category": "motor",
+      "base": 0.18639073314106627,
+      "s6": 0.18603437685054452,
+      "s4": 0.18431664603794143,
+      "ae": 0.14386154025244016
+    }
+  ],
+  "COCO_intervals": [
+    {
+      "contrast": "sfp-base",
+      "metric": "AP50",
+      "unit": "percentage points",
+      "observed": -0.007180736902712148,
+      "lower": -0.054022807741177514,
+      "upper": 0.048965845937132234
+    },
+    {
+      "contrast": "sfp-base",
+      "metric": "AP50_95",
+      "unit": "percentage points",
+      "observed": -0.006183599488884806,
+      "lower": -0.04565082604897491,
+      "upper": 0.026957464248290854
+    },
+    {
+      "contrast": "sfp-base",
+      "metric": "AP_small",
+      "unit": "percentage points",
+      "observed": -0.14408746064028533,
+      "lower": -0.39659647602380227,
+      "upper": 0.020501969001401065
+    },
+    {
+      "contrast": "sfp-base",
+      "metric": "AP_medium",
+      "unit": "percentage points",
+      "observed": 0.01769403582397855,
+      "lower": -0.08548526722263083,
+      "upper": 0.10719660837083034
+    },
+    {
+      "contrast": "sfp-base",
+      "metric": "AP_large",
+      "unit": "percentage points",
+      "observed": -0.023687606504929626,
+      "lower": -0.09815487585942612,
+      "upper": 0.0702280687350173
+    },
+    {
+      "contrast": "ae-base",
+      "metric": "AP50",
+      "unit": "percentage points",
+      "observed": -1.235954242719195,
+      "lower": -1.5481752626411491,
+      "upper": -0.9366205309659791
+    },
+    {
+      "contrast": "ae-base",
+      "metric": "AP50_95",
+      "unit": "percentage points",
+      "observed": -0.892839754197311,
+      "lower": -1.1659758825766189,
+      "upper": -0.6734725374331898
+    },
+    {
+      "contrast": "ae-base",
+      "metric": "AP_small",
+      "unit": "percentage points",
+      "observed": -0.9429074889002492,
+      "lower": -1.9029740773434958,
+      "upper": -0.21738391796063838
+    },
+    {
+      "contrast": "ae-base",
+      "metric": "AP_medium",
+      "unit": "percentage points",
+      "observed": -0.7609006468573654,
+      "lower": -1.20976809585891,
+      "upper": -0.3780822589500602
+    },
+    {
+      "contrast": "ae-base",
+      "metric": "AP_large",
+      "unit": "percentage points",
+      "observed": -1.0363687491655615,
+      "lower": -1.8887314697772706,
+      "upper": -0.28884797499871884
+    },
+    {
+      "contrast": "sfp-ae",
+      "metric": "AP50",
+      "unit": "percentage points",
+      "observed": 1.2287735058164828,
+      "lower": 0.9288653439064049,
+      "upper": 1.544984611381232
+    },
+    {
+      "contrast": "sfp-ae",
+      "metric": "AP50_95",
+      "unit": "percentage points",
+      "observed": 0.8866561547084262,
+      "lower": 0.662059869480881,
+      "upper": 1.160605572201318
+    },
+    {
+      "contrast": "sfp-ae",
+      "metric": "AP_small",
+      "unit": "percentage points",
+      "observed": 0.7988200282599639,
+      "lower": 0.07679786190395986,
+      "upper": 1.7362131503680478
+    },
+    {
+      "contrast": "sfp-ae",
+      "metric": "AP_medium",
+      "unit": "percentage points",
+      "observed": 0.7785946826813439,
+      "lower": 0.3883682077291935,
+      "upper": 1.2409505373178564
+    },
+    {
+      "contrast": "sfp-ae",
+      "metric": "AP_large",
+      "unit": "percentage points",
+      "observed": 1.012681142660632,
+      "lower": 0.26856657029606906,
+      "upper": 1.8702299221475196
+    },
+    {
+      "contrast": "sfp_vs_FP32",
+      "metric": "micro_F1",
+      "unit": "fraction",
+      "observed": 0.9905352048816428,
+      "lower": 0.9896722093437024,
+      "upper": 0.9913865931387371
+    },
+    {
+      "contrast": "ae_vs_FP32",
+      "metric": "micro_F1",
+      "unit": "fraction",
+      "observed": 0.8964124864109334,
+      "lower": 0.8934504427510073,
+      "upper": 0.8994435649619769
+    },
+    {
+      "contrast": "sfp-ae",
+      "metric": "micro_F1",
+      "unit": "fraction",
+      "observed": 0.09412271847070941,
+      "lower": 0.09115408352556546,
+      "upper": 0.09699083940704929
+    }
+  ],
+  "sources": {
+    "yolov8n.pt": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+    "visdrone_yolov8n.pt": "d8dd1525dc9cac9888bf920b76382a201fb78f9b88576a0423dee69607459500",
+    "instances_val2017.json": "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f",
+    "eval_core.py": "350d26510edf12eadc18b03284fcaff389b1c69ea2c2a53ff625c60f42050c48",
+    "eval_multi_arch_e2e.py": "f51f5fb63c924d472a0e6feebe316a962ebabe22ed1cfb77a7d1179ea5734c67",
+    "sfp_autoencoder.py": "92cf19de55aa0a76e23d143758cf4eb11f5a08af132d9fa2867cfb6809aebf46",
+    "b3_blind_visdrone.py": "58d9406cfeb4e3477c1a938e5a15f2ba8a695d19a270e4c4c768cb93beea21a9",
+    "ae_task_d1_r05.pt": "8be0340ddbaed6f17d6d4dc2c21fdba73a4b99124f1aef5fcff1e2e3d0181320",
+    "ae_task_d1_r05_norm_stats.pt": "c8a9deb7566a2e7a1f6e14f731fe82442b4c928593d680f265364e1e5eecb27c",
+    "run.py": "9c4c5039fc0d7d1da7d353fdb2464e1d21502ac0c7e932d7b31e63a62fccf36f",
+    "device": "NVIDIA GeForce RTX 2050",
+    "versions": {
+      "torch": "2.6.0+cu124",
+      "numpy": "2.5.4",
+      "opencv-python": "5.1.0.95",
+      "pycocotools": "2.0.11",
+      "scipy": "1.18.1",
+      "ultralytics": "8.4.236",
+      "zstandard": "0.26.0"
+    }
+  },
+  "note": "Matched YOLOv8n only. N refers to VisDrone. COCO wire N=5000. COCO accuracy intervals from paired analysis, seed 20261221. No transport overhead."
+}
