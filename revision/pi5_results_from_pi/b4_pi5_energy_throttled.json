@@ -1,0 +1,200 @@
+{
+  "profile": "throttled",
+  "benchmark_image": "bus.jpg",
+  "geometry": "Matched 640x640 canonical square",
+  "idle_power_w": 1.585,
+  "temp_start_c": 41.1,
+  "full_yolov8n": {
+    "trials": [
+      {
+        "trial": 1,
+        "frames": 60,
+        "duration_s": 30.946,
+        "mean_ms": 515.77,
+        "mean_power_w": 2.7,
+        "dyn_j_per_frame": 0.5749
+      },
+      {
+        "trial": 2,
+        "frames": 60,
+        "duration_s": 30.93,
+        "mean_ms": 515.5,
+        "mean_power_w": 2.907,
+        "dyn_j_per_frame": 0.6813
+      },
+      {
+        "trial": 3,
+        "frames": 60,
+        "duration_s": 30.901,
+        "mean_ms": 515.02,
+        "mean_power_w": 2.711,
+        "dyn_j_per_frame": 0.5799
+      }
+    ],
+    "mean_ms": 515.43,
+    "mean_power_w": 2.773,
+    "mean_dyn_j": 0.612,
+    "sd_dyn_j": 0.06
+  },
+  "sfp_dense_int8": {
+    "trials": [
+      {
+        "trial": 1,
+        "frames": 60,
+        "duration_s": 15.61,
+        "mean_ms": 260.17,
+        "mean_power_w": 2.853,
+        "dyn_j_per_frame": 0.3299
+      },
+      {
+        "trial": 2,
+        "frames": 60,
+        "duration_s": 15.722,
+        "mean_ms": 262.03,
+        "mean_power_w": 2.535,
+        "dyn_j_per_frame": 0.2489
+      },
+      {
+        "trial": 3,
+        "frames": 60,
+        "duration_s": 15.713,
+        "mean_ms": 261.89,
+        "mean_power_w": 2.664,
+        "dyn_j_per_frame": 0.2825
+      }
+    ],
+    "mean_ms": 261.36,
+    "mean_power_w": 2.684,
+    "mean_dyn_j": 0.2871,
+    "sd_dyn_j": 0.0407
+  },
+  "sfp_6bpc_zstd": {
+    "trials": [
+      {
+        "trial": 1,
+        "frames": 60,
+        "duration_s": 17.205,
+        "mean_ms": 286.75,
+        "mean_power_w": 2.669,
+        "dyn_j_per_frame": 0.3108
+      },
+      {
+        "trial": 2,
+        "frames": 60,
+        "duration_s": 17.248,
+        "mean_ms": 287.47,
+        "mean_power_w": 2.506,
+        "dyn_j_per_frame": 0.2646
+      },
+      {
+        "trial": 3,
+        "frames": 60,
+        "duration_s": 17.195,
+        "mean_ms": 286.58,
+        "mean_power_w": 2.752,
+        "dyn_j_per_frame": 0.3342
+      }
+    ],
+    "mean_ms": 286.93,
+    "mean_power_w": 2.642,
+    "mean_dyn_j": 0.3032,
+    "sd_dyn_j": 0.0354
+  },
+  "sfp_4bpc_zstd": {
+    "trials": [
+      {
+        "trial": 1,
+        "frames": 60,
+        "duration_s": 16.976,
+        "mean_ms": 282.94,
+        "mean_power_w": 2.872,
+        "dyn_j_per_frame": 0.3641
+      },
+      {
+        "trial": 2,
+        "frames": 60,
+        "duration_s": 16.989,
+        "mean_ms": 283.15,
+        "mean_power_w": 2.669,
+        "dyn_j_per_frame": 0.3069
+      },
+      {
+        "trial": 3,
+        "frames": 60,
+        "duration_s": 16.976,
+        "mean_ms": 282.94,
+        "mean_power_w": 2.767,
+        "dyn_j_per_frame": 0.3344
+      }
+    ],
+    "mean_ms": 283.01,
+    "mean_power_w": 2.769,
+    "mean_dyn_j": 0.3351,
+    "sd_dyn_j": 0.0286
+  },
+  "learned_ae_d1": {
+    "trials": [
+      {
+        "trial": 1,
+        "frames": 60,
+        "duration_s": 16.815,
+        "mean_ms": 280.25,
+        "mean_power_w": 2.854,
+        "dyn_j_per_frame": 0.3556
+      },
+      {
+        "trial": 2,
+        "frames": 60,
+        "duration_s": 16.816,
+        "mean_ms": 280.26,
+        "mean_power_w": 2.682,
+        "dyn_j_per_frame": 0.3074
+      },
+      {
+        "trial": 3,
+        "frames": 60,
+        "duration_s": 16.784,
+        "mean_ms": 279.74,
+        "mean_power_w": 2.884,
+        "dyn_j_per_frame": 0.3631
+      }
+    ],
+    "mean_ms": 280.08,
+    "mean_power_w": 2.807,
+    "mean_dyn_j": 0.342,
+    "sd_dyn_j": 0.0302
+  },
+  "jpeg_q75": {
+    "trials": [
+      {
+        "trial": 1,
+        "frames": 60,
+        "duration_s": 0.238,
+        "mean_ms": 3.97,
+        "mean_power_w": 1.993,
+        "dyn_j_per_frame": 0.0016
+      },
+      {
+        "trial": 2,
+        "frames": 60,
+        "duration_s": 0.24,
+        "mean_ms": 4.0,
+        "mean_power_w": 2.101,
+        "dyn_j_per_frame": 0.0021
+      },
+      {
+        "trial": 3,
+        "frames": 60,
+        "duration_s": 0.239,
+        "mean_ms": 3.98,
+        "mean_power_w": 1.764,
+        "dyn_j_per_frame": 0.0007
+      }
+    ],
+    "mean_ms": 3.98,
+    "mean_power_w": 1.953,
+    "mean_dyn_j": 0.0015,
+    "sd_dyn_j": 0.0007
+  },
+  "temp_end_c": 45.0
+}

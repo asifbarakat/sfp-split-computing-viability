@@ -1,0 +1,22 @@
+{
+  "pipeline": "eval_core.py batch-1 SFP-6bPC-zstd (N=5,000 COCO val2017, Hungarian matching, conf>=0.25, exact parity with e2e_coco_yolov8n.json)",
+  "n_images": 5000,
+  "direct_check": {
+    "fidelity_mean": 0.9858410747085836,
+    "fidelity_sym_mean": 0.9836766976395397
+  },
+  "schemes": {
+    "40_40_20": {
+      "fidelity_mean_pct": 98.58,
+      "fidelity_sym_mean_pct": 98.37
+    },
+    "33_33_33": {
+      "fidelity_mean_pct": 98.21,
+      "fidelity_sym_mean_pct": 98.03
+    },
+    "50_50_0": {
+      "fidelity_mean_pct": 99.15,
+      "fidelity_sym_mean_pct": 98.88
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "tag": "synthetic_blackout",
+  "blackout_s": 3.0,
+  "fifo_bufferbloat": {
+    "policy": "fifo_bufferbloat",
+    "frames_delivered": 100,
+    "frames_dropped_stale": 0,
+    "age_mean_ms": 657.9,
+    "age_p95_ms": 2710.3,
+    "age_max_ms": 3219.6,
+    "post_blackout_last10_mean_ms": 164.3
+  },
+  "lifo_fresh": {
+    "policy": "lifo_fresh",
+    "frames_delivered": 88,
+    "frames_dropped_stale": 12,
+    "age_mean_ms": 175.7,
+    "age_p95_ms": 246.9,
+    "age_max_ms": 285.9,
+    "post_blackout_last10_mean_ms": 176.6
+  }
+}

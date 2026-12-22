@@ -1,0 +1,1238 @@
+{
+  "probe_image": "test_image.jpg",
+  "probe_image_hw": [
+    1080,
+    810
+  ],
+  "models": [
+    {
+      "name": "YOLOv8n",
+      "family": "YOLO (Ultralytics)",
+      "weights": "yolov8n.pt",
+      "split_layers": [
+        4,
+        6,
+        9
+      ],
+      "split_layer_types": {
+        "4": "C2f",
+        "6": "C2f",
+        "9": "SPPF"
+      },
+      "backbone_last": 9,
+      "end2end": false,
+      "edge_params": 1272656,
+      "server_params": 1884544,
+      "total_params": 3157200,
+      "edge_param_pct": 40.31,
+      "canonical_640": {
+        "input_hw": [
+          640,
+          640
+        ],
+        "tensors": [
+          {
+            "layer_id": 4,
+            "shape": [
+              64,
+              80,
+              80
+            ],
+            "stride_h": 8.0,
+            "stride_w": 8.0,
+            "dense_kib": 400.0
+          },
+          {
+            "layer_id": 6,
+            "shape": [
+              128,
+              40,
+              40
+            ],
+            "stride_h": 16.0,
+            "stride_w": 16.0,
+            "dense_kib": 200.0
+          },
+          {
+            "layer_id": 9,
+            "shape": [
+              256,
+              20,
+              20
+            ],
+            "stride_h": 32.0,
+            "stride_w": 32.0,
+            "dense_kib": 100.0
+          }
+        ],
+        "dense_raw_elems": 716800,
+        "analytic_int8_kib": 700.0,
+        "sfp_dense_int8_wire_kib": 700.06,
+        "sfp_6bpc_zstd_wire_kib": 372.0,
+        "sfp_6bpc_pack_wire_kib": 526.36,
+        "sfp_6bpc_lzma_wire_kib": 333.04,
+        "sfp_6bpc_hdr_meta_bytes": 1392,
+        "sparsity_tau005_pct": 7.06,
+        "sanity_base_dets": 5,
+        "sanity_sfp6b_dets": 5,
+        "sanity_sfp6b_fsym_pct": 99.84
+      },
+      "letterbox_auto": {
+        "input_hw": [
+          640,
+          480
+        ],
+        "tensors": [
+          {
+            "layer_id": 4,
+            "shape": [
+              64,
+              80,
+              60
+            ],
+            "stride_h": 8.0,
+            "stride_w": 8.0,
+            "dense_kib": 300.0
+          },
+          {
+            "layer_id": 6,
+            "shape": [
+              128,
+              40,
+              30
+            ],
+            "stride_h": 16.0,
+            "stride_w": 16.0,
+            "dense_kib": 150.0
+          },
+          {
+            "layer_id": 9,
+            "shape": [
+              256,
+              20,
+              15
+            ],
+            "stride_h": 32.0,
+            "stride_w": 32.0,
+            "dense_kib": 75.0
+          }
+        ],
+        "dense_raw_elems": 537600,
+        "analytic_int8_kib": 525.0,
+        "sfp_dense_int8_wire_kib": 525.06,
+        "sfp_6bpc_zstd_wire_kib": 308.16,
+        "sfp_6bpc_pack_wire_kib": 395.11,
+        "sfp_6bpc_lzma_wire_kib": 284.96,
+        "sfp_6bpc_hdr_meta_bytes": 1392,
+        "sparsity_tau005_pct": 6.97
+      }
+    },
+    {
+      "name": "YOLOv5nu (pre-Upsample [4,6,10])",
+      "family": "YOLO (Ultralytics)",
+      "weights": "yolov5nu.pt",
+      "split_layers": [
+        4,
+        6,
+        10
+      ],
+      "split_layer_types": {
+        "4": "C3",
+        "6": "C3",
+        "10": "Conv"
+      },
+      "backbone_last": 10,
+      "end2end": false,
+      "edge_params": 1079392,
+      "server_params": 1575424,
+      "total_params": 2654816,
+      "edge_param_pct": 40.66,
+      "canonical_640": {
+        "input_hw": [
+          640,
+          640
+        ],
+        "tensors": [
+          {
+            "layer_id": 4,
+            "shape": [
+              64,
+              80,
+              80
+            ],
+            "stride_h": 8.0,
+            "stride_w": 8.0,
+            "dense_kib": 400.0
+          },
+          {
+            "layer_id": 6,
+            "shape": [
+              128,
+              40,
+              40
+            ],
+            "stride_h": 16.0,
+            "stride_w": 16.0,
+            "dense_kib": 200.0
+          },
+          {
+            "layer_id": 10,
+            "shape": [
+              128,
+              20,
+              20
+            ],
+            "stride_h": 32.0,
+            "stride_w": 32.0,
+            "dense_kib": 50.0
+          }
+        ],
+        "dense_raw_elems": 665600,
+        "analytic_int8_kib": 650.0,
+        "sfp_dense_int8_wire_kib": 650.06,
+        "sfp_6bpc_zstd_wire_kib": 336.23,
+        "sfp_6bpc_pack_wire_kib": 488.48,
+        "sfp_6bpc_lzma_wire_kib": 300.57,
+        "sfp_6bpc_hdr_meta_bytes": 1008,
+        "sparsity_tau005_pct": 7.19,
+        "sanity_base_dets": 4,
+        "sanity_sfp6b_dets": 4,
+        "sanity_sfp6b_fsym_pct": 99.86
+      },
+      "letterbox_auto": {
+        "input_hw": [
+          640,
+          480
+        ],
+        "tensors": [
+          {
+            "layer_id": 4,
+            "shape": [
+              64,
+              80,
+              60
+            ],
+            "stride_h": 8.0,
+            "stride_w": 8.0,
+            "dense_kib": 300.0
+          },
+          {
+            "layer_id": 6,
+            "shape": [
+              128,
+              40,
+              30
+            ],
+            "stride_h": 16.0,
+            "stride_w": 16.0,
+            "dense_kib": 150.0
+          },
+          {
+            "layer_id": 10,
+            "shape": [
+              128,
+              20,
+              15
+            ],
+            "stride_h": 32.0,
+            "stride_w": 32.0,
+            "dense_kib": 37.5
+          }
+        ],
+        "dense_raw_elems": 499200,
+        "analytic_int8_kib": 487.5,
+        "sfp_dense_int8_wire_kib": 487.56,
+        "sfp_6bpc_zstd_wire_kib": 284.43,
+        "sfp_6bpc_pack_wire_kib": 366.61,
+        "sfp_6bpc_lzma_wire_kib": 262.45,
+        "sfp_6bpc_hdr_meta_bytes": 1008,
+        "sparsity_tau005_pct": 6.62
+      }
+    },
+    {
+      "name": "YOLOv5nu (post-SPPF [4,6,9])",
+      "family": "YOLO (Ultralytics)",
+      "weights": "yolov5nu.pt",
+      "split_layers": [
+        4,
+        6,
+        9
+      ],
+      "split_layer_types": {
+        "4": "C3",
+        "6": "C3",
+        "9": "SPPF"
+      },
+      "backbone_last": 9,
+      "end2end": false,
+      "edge_params": 1046368,
+      "server_params": 1608448,
+      "total_params": 2654816,
+      "edge_param_pct": 39.41,
+      "canonical_640": {
+        "input_hw": [
+          640,
+          640
+        ],
+        "tensors": [
+          {
+            "layer_id": 4,
+            "shape": [
+              64,
+              80,
+              80
+            ],
+            "stride_h": 8.0,
+            "stride_w": 8.0,
+            "dense_kib": 400.0
+          },
+          {
+            "layer_id": 6,
+            "shape": [
+              128,
+              40,
+              40
+            ],
+            "stride_h": 16.0,
+            "stride_w": 16.0,
+            "dense_kib": 200.0
+          },
+          {
+            "layer_id": 9,
+            "shape": [
+              256,
+              20,
+              20
+            ],
+            "stride_h": 32.0,
+            "stride_w": 32.0,
+            "dense_kib": 100.0
+          }
+        ],
+        "dense_raw_elems": 716800,
+        "analytic_int8_kib": 700.0,
+        "sfp_dense_int8_wire_kib": 700.06,
+        "sfp_6bpc_zstd_wire_kib": 363.73,
+        "sfp_6bpc_pack_wire_kib": 526.36,
+        "sfp_6bpc_lzma_wire_kib": 326.82,
+        "sfp_6bpc_hdr_meta_bytes": 1392,
+        "sparsity_tau005_pct": 6.83,
+        "sanity_base_dets": 4,
+        "sanity_sfp6b_dets": 4,
+        "sanity_sfp6b_fsym_pct": 99.79
+      },
+      "letterbox_auto": {
+        "input_hw": [
+          640,
+          480
+        ],
+        "tensors": [
+          {
+            "layer_id": 4,
+            "shape": [
+              64,
+              80,
+              60
+            ],
+            "stride_h": 8.0,
+            "stride_w": 8.0,
+            "dense_kib": 300.0
+          },
+          {
+            "layer_id": 6,
+            "shape": [
+              128,
+              40,
+              30
+            ],
+            "stride_h": 16.0,
+            "stride_w": 16.0,
+            "dense_kib": 150.0
+          },
+          {
+            "layer_id": 9,
+            "shape": [
+              256,
+              20,
+              15
+            ],
+            "stride_h": 32.0,
+            "stride_w": 32.0,
+            "dense_kib": 75.0
+          }
+        ],
+        "dense_raw_elems": 537600,
+        "analytic_int8_kib": 525.0,
+        "sfp_dense_int8_wire_kib": 525.06,
+        "sfp_6bpc_zstd_wire_kib": 306.34,
+        "sfp_6bpc_pack_wire_kib": 395.11,
+        "sfp_6bpc_lzma_wire_kib": 283.36,
+        "sfp_6bpc_hdr_meta_bytes": 1392,
+        "sparsity_tau005_pct": 6.43
+      }
+    },
+    {
+      "name": "YOLO11n",
+      "family": "YOLO (Ultralytics)",
+      "weights": "yolo11n.pt",
+      "split_layers": [
+        4,
+        6,
+        10
+      ],
+      "split_layer_types": {
+        "4": "C3k2",
+        "6": "C3k2",
+        "10": "C2PSA"
+      },
+      "backbone_last": 10,
+      "end2end": false,
+      "edge_params": 1365472,
+      "server_params": 1258608,
+      "total_params": 2624080,
+      "edge_param_pct": 52.04,
+      "canonical_640": {
+        "input_hw": [
+          640,
+          640
+        ],
+        "tensors": [
+          {
+            "layer_id": 4,
+            "shape": [
+              128,
+              80,
+              80
+            ],
+            "stride_h": 8.0,
+            "stride_w": 8.0,
+            "dense_kib": 800.0
+          },
+          {
+            "layer_id": 6,
+            "shape": [
+              128,
+              40,
+              40
+            ],
+            "stride_h": 16.0,
+            "stride_w": 16.0,
+            "dense_kib": 200.0
+          },
+          {
+            "layer_id": 10,
+            "shape": [
+              256,
+              20,
+              20
+            ],
+            "stride_h": 32.0,
+            "stride_w": 32.0,
+            "dense_kib": 100.0
+          }
+        ],
+        "dense_raw_elems": 1126400,
+        "analytic_int8_kib": 1100.0,
+        "sfp_dense_int8_wire_kib": 1100.06,
+        "sfp_6bpc_zstd_wire_kib": 519.87,
+        "sfp_6bpc_pack_wire_kib": 826.55,
+        "sfp_6bpc_lzma_wire_kib": 448.88,
+        "sfp_6bpc_hdr_meta_bytes": 1584,
+        "sparsity_tau005_pct": 6.25,
+        "sanity_base_dets": 5,
+        "sanity_sfp6b_dets": 5,
+        "sanity_sfp6b_fsym_pct": 99.79
+      },
+      "letterbox_auto": {
+        "input_hw": [
+          640,
+          480
+        ],
+        "tensors": [
+          {
+            "layer_id": 4,
+            "shape": [
+              128,
+              80,
+              60
+            ],
+            "stride_h": 8.0,
+            "stride_w": 8.0,
+            "dense_kib": 600.0
+          },
+          {
+            "layer_id": 6,
+            "shape": [
+              128,
+              40,
+              30
+            ],
+            "stride_h": 16.0,
+            "stride_w": 16.0,
+            "dense_kib": 150.0
+          },
+          {
+            "layer_id": 10,
+            "shape": [
+              256,
+              20,
+              15
+            ],
+            "stride_h": 32.0,
+            "stride_w": 32.0,
+            "dense_kib": 75.0
+          }
+        ],
+        "dense_raw_elems": 844800,
+        "analytic_int8_kib": 825.0,
+        "sfp_dense_int8_wire_kib": 825.06,
+        "sfp_6bpc_zstd_wire_kib": 439.81,
+        "sfp_6bpc_pack_wire_kib": 620.3,
+        "sfp_6bpc_lzma_wire_kib": 395.58,
+        "sfp_6bpc_hdr_meta_bytes": 1584,
+        "sparsity_tau005_pct": 6.61
+      }
+    },
+    {
+      "name": "YOLO26n",
+      "family": "YOLO (Ultralytics)",
+      "weights": "yolo26n.pt",
+      "split_layers": [
+        4,
+        6,
+        10
+      ],
+      "split_layer_types": {
+        "4": "C3k2",
+        "6": "C3k2",
+        "10": "C2PSA"
+      },
+      "backbone_last": 10,
+      "end2end": false,
+      "edge_params": 1365472,
+      "server_params": 1206808,
+      "total_params": 2572280,
+      "edge_param_pct": 53.08,
+      "canonical_640": {
+        "input_hw": [
+          640,
+          640
+        ],
+        "tensors": [
+          {
+            "layer_id": 4,
+            "shape": [
+              128,
+              80,
+              80
+            ],
+            "stride_h": 8.0,
+            "stride_w": 8.0,
+            "dense_kib": 800.0
+          },
+          {
+            "layer_id": 6,
+            "shape": [
+              128,
+              40,
+              40
+            ],
+            "stride_h": 16.0,
+            "stride_w": 16.0,
+            "dense_kib": 200.0
+          },
+          {
+            "layer_id": 10,
+            "shape": [
+              256,
+              20,
+              20
+            ],
+            "stride_h": 32.0,
+            "stride_w": 32.0,
+            "dense_kib": 100.0
+          }
+        ],
+        "dense_raw_elems": 1126400,
+        "analytic_int8_kib": 1100.0,
+        "sfp_dense_int8_wire_kib": 1100.06,
+        "sfp_6bpc_zstd_wire_kib": 523.3,
+        "sfp_6bpc_pack_wire_kib": 826.55,
+        "sfp_6bpc_lzma_wire_kib": 452.57,
+        "sfp_6bpc_hdr_meta_bytes": 1584,
+        "sparsity_tau005_pct": 6.13,
+        "sanity_base_dets": 5,
+        "sanity_sfp6b_dets": 5,
+        "sanity_sfp6b_fsym_pct": 99.78
+      },
+      "letterbox_auto": {
+        "input_hw": [
+          640,
+          480
+        ],
+        "tensors": [
+          {
+            "layer_id": 4,
+            "shape": [
+              128,
+              80,
+              60
+            ],
+            "stride_h": 8.0,
+            "stride_w": 8.0,
+            "dense_kib": 600.0
+          },
+          {
+            "layer_id": 6,
+            "shape": [
+              128,
+              40,
+              30
+            ],
+            "stride_h": 16.0,
+            "stride_w": 16.0,
+            "dense_kib": 150.0
+          },
+          {
+            "layer_id": 10,
+            "shape": [
+              256,
+              20,
+              15
+            ],
+            "stride_h": 32.0,
+            "stride_w": 32.0,
+            "dense_kib": 75.0
+          }
+        ],
+        "dense_raw_elems": 844800,
+        "analytic_int8_kib": 825.0,
+        "sfp_dense_int8_wire_kib": 825.06,
+        "sfp_6bpc_zstd_wire_kib": 442.29,
+        "sfp_6bpc_pack_wire_kib": 620.3,
+        "sfp_6bpc_lzma_wire_kib": 399.42,
+        "sfp_6bpc_hdr_meta_bytes": 1584,
+        "sparsity_tau005_pct": 6.58
+      }
+    },
+    {
+      "name": "EfficientDet-D0",
+      "family": "EfficientNet-B0 + BiFPN (effdet)",
+      "split_layers": [
+        "P3(s8)",
+        "P4(s16)",
+        "P5(s32)"
+      ],
+      "edge_params": 3595388,
+      "server_params": 284679,
+      "total_params": 3880067,
+      "edge_param_pct": 92.66,
+      "native_512": {
+        "status": "ok",
+        "input_hw": [
+          512,
+          512
+        ],
+        "backbone_feature_channels": [
+          40,
+          112,
+          320
+        ],
+        "tensors": [
+          {
+            "layer_id": 0,
+            "shape": [
+              40,
+              64,
+              64
+            ],
+            "stride_h": 8.0,
+            "stride_w": 8.0,
+            "dense_kib": 160.0
+          },
+          {
+            "layer_id": 1,
+            "shape": [
+              112,
+              32,
+              32
+            ],
+            "stride_h": 16.0,
+            "stride_w": 16.0,
+            "dense_kib": 112.0
+          },
+          {
+            "layer_id": 2,
+            "shape": [
+              320,
+              16,
+              16
+            ],
+            "stride_h": 32.0,
+            "stride_w": 32.0,
+            "dense_kib": 80.0
+          }
+        ],
+        "dense_raw_elems": 360448,
+        "analytic_int8_kib": 352.0,
+        "sfp_dense_int8_wire_kib": 352.06,
+        "sfp_6bpc_zstd_wire_kib": 222.94,
+        "sfp_6bpc_pack_wire_kib": 265.43,
+        "sfp_6bpc_lzma_wire_kib": 206.88,
+        "sfp_6bpc_hdr_meta_bytes": 1464,
+        "sparsity_tau005_pct": 0.87,
+        "sanity_base_dets": 6,
+        "sanity_sfp6b_dets": 6,
+        "sanity_sfp6b_fsym_pct": 99.72
+      },
+      "controlled_640": {
+        "status": "ok",
+        "input_hw": [
+          640,
+          640
+        ],
+        "backbone_feature_channels": [
+          40,
+          112,
+          320
+        ],
+        "tensors": [
+          {
+            "layer_id": 0,
+            "shape": [
+              40,
+              80,
+              80
+            ],
+            "stride_h": 8.0,
+            "stride_w": 8.0,
+            "dense_kib": 250.0
+          },
+          {
+            "layer_id": 1,
+            "shape": [
+              112,
+              40,
+              40
+            ],
+            "stride_h": 16.0,
+            "stride_w": 16.0,
+            "dense_kib": 175.0
+          },
+          {
+            "layer_id": 2,
+            "shape": [
+              320,
+              20,
+              20
+            ],
+            "stride_h": 32.0,
+            "stride_w": 32.0,
+            "dense_kib": 125.0
+          }
+        ],
+        "dense_raw_elems": 563200,
+        "analytic_int8_kib": 550.0,
+        "sfp_dense_int8_wire_kib": 550.06,
+        "sfp_6bpc_zstd_wire_kib": 339.66,
+        "sfp_6bpc_pack_wire_kib": 413.93,
+        "sfp_6bpc_lzma_wire_kib": 311.2,
+        "sfp_6bpc_hdr_meta_bytes": 1464,
+        "sparsity_tau005_pct": 0.89,
+        "sanity_base_dets": 8,
+        "sanity_sfp6b_dets": 8,
+        "sanity_sfp6b_fsym_pct": 99.83
+      }
+    },
+    {
+      "name": "Faster R-CNN-MobileNetV3-Large-FPN",
+      "family": "Torchvision FPN",
+      "ctor": "fasterrcnn_mobilenet_v3_large_fpn",
+      "backbone_return_layers": {
+        "13": "0",
+        "16": "1"
+      },
+      "n_split_levels": 2,
+      "default_min_size": [
+        800
+      ],
+      "default_max_size": 1333,
+      "edge_params": 2947552,
+      "server_params": 16438802,
+      "total_params": 19386354,
+      "edge_param_pct": 15.2,
+      "native_transform": {
+        "transform_min_size": [
+          800
+        ],
+        "transform_max_size": 1333,
+        "actual_transformed_hw": [
+          1088,
+          800
+        ],
+        "backbone_return_keys": [
+          "0",
+          "1"
+        ],
+        "tensors": [
+          {
+            "layer_id": 0,
+            "shape": [
+              160,
+              34,
+              25
+            ],
+            "stride_h": 32.0,
+            "stride_w": 32.0,
+            "dense_kib": 132.81
+          },
+          {
+            "layer_id": 1,
+            "shape": [
+              960,
+              34,
+              25
+            ],
+            "stride_h": 32.0,
+            "stride_w": 32.0,
+            "dense_kib": 796.88
+          }
+        ],
+        "dense_raw_elems": 952000,
+        "analytic_int8_kib": 929.69,
+        "sfp_dense_int8_wire_kib": 929.73,
+        "sfp_6bpc_zstd_wire_kib": 450.75,
+        "sfp_6bpc_pack_wire_kib": 700.59,
+        "sfp_6bpc_lzma_wire_kib": 403.31,
+        "sfp_6bpc_hdr_meta_bytes": 3400,
+        "sparsity_tau005_pct": 32.3,
+        "sanity_base_dets": 6,
+        "sanity_sfp6b_dets": 6,
+        "sanity_sfp6b_fsym_pct": 99.76
+      },
+      "controlled_640_square": {
+        "transform_min_size": [
+          640
+        ],
+        "transform_max_size": 640,
+        "actual_transformed_hw": [
+          640,
+          640
+        ],
+        "backbone_return_keys": [
+          "0",
+          "1"
+        ],
+        "tensors": [
+          {
+            "layer_id": 0,
+            "shape": [
+              160,
+              20,
+              20
+            ],
+            "stride_h": 32.0,
+            "stride_w": 32.0,
+            "dense_kib": 62.5
+          },
+          {
+            "layer_id": 1,
+            "shape": [
+              960,
+              20,
+              20
+            ],
+            "stride_h": 32.0,
+            "stride_w": 32.0,
+            "dense_kib": 375.0
+          }
+        ],
+        "dense_raw_elems": 448000,
+        "analytic_int8_kib": 437.5,
+        "sfp_dense_int8_wire_kib": 437.54,
+        "sfp_6bpc_zstd_wire_kib": 230.92,
+        "sfp_6bpc_pack_wire_kib": 331.45,
+        "sfp_6bpc_lzma_wire_kib": 201.55,
+        "sfp_6bpc_hdr_meta_bytes": 3400,
+        "sparsity_tau005_pct": 33.13,
+        "sanity_base_dets": 7,
+        "sanity_sfp6b_dets": 7,
+        "sanity_sfp6b_fsym_pct": 99.88
+      }
+    },
+    {
+      "name": "Faster R-CNN-MobileNetV3-Large-320-FPN",
+      "family": "Torchvision FPN",
+      "ctor": "fasterrcnn_mobilenet_v3_large_320_fpn",
+      "backbone_return_layers": {
+        "13": "0",
+        "16": "1"
+      },
+      "n_split_levels": 2,
+      "default_min_size": [
+        320
+      ],
+      "default_max_size": 640,
+      "edge_params": 2947552,
+      "server_params": 16438802,
+      "total_params": 19386354,
+      "edge_param_pct": 15.2,
+      "native_transform": {
+        "transform_min_size": [
+          320
+        ],
+        "transform_max_size": 640,
+        "actual_transformed_hw": [
+          448,
+          320
+        ],
+        "backbone_return_keys": [
+          "0",
+          "1"
+        ],
+        "tensors": [
+          {
+            "layer_id": 0,
+            "shape": [
+              160,
+              14,
+              10
+            ],
+            "stride_h": 32.0,
+            "stride_w": 32.0,
+            "dense_kib": 21.88
+          },
+          {
+            "layer_id": 1,
+            "shape": [
+              960,
+              14,
+              10
+            ],
+            "stride_h": 32.0,
+            "stride_w": 32.0,
+            "dense_kib": 131.25
+          }
+        ],
+        "dense_raw_elems": 156800,
+        "analytic_int8_kib": 153.12,
+        "sfp_dense_int8_wire_kib": 153.17,
+        "sfp_6bpc_zstd_wire_kib": 92.17,
+        "sfp_6bpc_pack_wire_kib": 118.16,
+        "sfp_6bpc_lzma_wire_kib": 81.22,
+        "sfp_6bpc_hdr_meta_bytes": 3400,
+        "sparsity_tau005_pct": 29.93,
+        "sanity_base_dets": 6,
+        "sanity_sfp6b_dets": 6,
+        "sanity_sfp6b_fsym_pct": 99.9
+      }
+    },
+    {
+      "name": "RetinaNet-R50-FPN",
+      "family": "Torchvision FPN",
+      "ctor": "retinanet_resnet50_fpn",
+      "backbone_return_layers": {
+        "layer2": "0",
+        "layer3": "1",
+        "layer4": "2"
+      },
+      "n_split_levels": 3,
+      "default_min_size": [
+        800
+      ],
+      "default_max_size": 1333,
+      "edge_params": 23454912,
+      "server_params": 10560087,
+      "total_params": 34014999,
+      "edge_param_pct": 68.95,
+      "native_transform": {
+        "transform_min_size": [
+          800
+        ],
+        "transform_max_size": 1333,
+        "actual_transformed_hw": [
+          1088,
+          800
+        ],
+        "backbone_return_keys": [
+          "0",
+          "1",
+          "2"
+        ],
+        "tensors": [
+          {
+            "layer_id": 0,
+            "shape": [
+              512,
+              136,
+              100
+            ],
+            "stride_h": 8.0,
+            "stride_w": 8.0,
+            "dense_kib": 6800.0
+          },
+          {
+            "layer_id": 1,
+            "shape": [
+              1024,
+              68,
+              50
+            ],
+            "stride_h": 16.0,
+            "stride_w": 16.0,
+            "dense_kib": 3400.0
+          },
+          {
+            "layer_id": 2,
+            "shape": [
+              2048,
+              34,
+              25
+            ],
+            "stride_h": 32.0,
+            "stride_w": 32.0,
+            "dense_kib": 1700.0
+          }
+        ],
+        "dense_raw_elems": 12185600,
+        "analytic_int8_kib": 11900.0,
+        "sfp_dense_int8_wire_kib": 11900.06,
+        "sfp_6bpc_zstd_wire_kib": 3896.92,
+        "sfp_6bpc_pack_wire_kib": 8935.55,
+        "sfp_6bpc_lzma_wire_kib": 3316.64,
+        "sfp_6bpc_hdr_meta_bytes": 10800,
+        "sparsity_tau005_pct": 70.29,
+        "sanity_base_dets": 11,
+        "sanity_sfp6b_dets": 11,
+        "sanity_sfp6b_fsym_pct": 99.78
+      },
+      "controlled_640_square": {
+        "transform_min_size": [
+          640
+        ],
+        "transform_max_size": 640,
+        "actual_transformed_hw": [
+          640,
+          640
+        ],
+        "backbone_return_keys": [
+          "0",
+          "1",
+          "2"
+        ],
+        "tensors": [
+          {
+            "layer_id": 0,
+            "shape": [
+              512,
+              80,
+              80
+            ],
+            "stride_h": 8.0,
+            "stride_w": 8.0,
+            "dense_kib": 3200.0
+          },
+          {
+            "layer_id": 1,
+            "shape": [
+              1024,
+              40,
+              40
+            ],
+            "stride_h": 16.0,
+            "stride_w": 16.0,
+            "dense_kib": 1600.0
+          },
+          {
+            "layer_id": 2,
+            "shape": [
+              2048,
+              20,
+              20
+            ],
+            "stride_h": 32.0,
+            "stride_w": 32.0,
+            "dense_kib": 800.0
+          }
+        ],
+        "dense_raw_elems": 5734400,
+        "analytic_int8_kib": 5600.0,
+        "sfp_dense_int8_wire_kib": 5600.06,
+        "sfp_6bpc_zstd_wire_kib": 1695.89,
+        "sfp_6bpc_pack_wire_kib": 4210.55,
+        "sfp_6bpc_lzma_wire_kib": 1399.36,
+        "sfp_6bpc_hdr_meta_bytes": 10800,
+        "sparsity_tau005_pct": 71.57,
+        "sanity_base_dets": 7,
+        "sanity_sfp6b_dets": 7,
+        "sanity_sfp6b_fsym_pct": 99.85
+      }
+    },
+    {
+      "name": "Faster R-CNN-R50-FPN",
+      "family": "Torchvision FPN",
+      "ctor": "fasterrcnn_resnet50_fpn",
+      "backbone_return_layers": {
+        "layer1": "0",
+        "layer2": "1",
+        "layer3": "2",
+        "layer4": "3"
+      },
+      "n_split_levels": 4,
+      "default_min_size": [
+        800
+      ],
+      "default_max_size": 1333,
+      "edge_params": 23454912,
+      "server_params": 18300374,
+      "total_params": 41755286,
+      "edge_param_pct": 56.17,
+      "native_transform": {
+        "transform_min_size": [
+          800
+        ],
+        "transform_max_size": 1333,
+        "actual_transformed_hw": [
+          1088,
+          800
+        ],
+        "backbone_return_keys": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "tensors": [
+          {
+            "layer_id": 0,
+            "shape": [
+              256,
+              272,
+              200
+            ],
+            "stride_h": 4.0,
+            "stride_w": 4.0,
+            "dense_kib": 13600.0
+          },
+          {
+            "layer_id": 1,
+            "shape": [
+              512,
+              136,
+              100
+            ],
+            "stride_h": 8.0,
+            "stride_w": 8.0,
+            "dense_kib": 6800.0
+          },
+          {
+            "layer_id": 2,
+            "shape": [
+              1024,
+              68,
+              50
+            ],
+            "stride_h": 16.0,
+            "stride_w": 16.0,
+            "dense_kib": 3400.0
+          },
+          {
+            "layer_id": 3,
+            "shape": [
+              2048,
+              34,
+              25
+            ],
+            "stride_h": 32.0,
+            "stride_w": 32.0,
+            "dense_kib": 1700.0
+          }
+        ],
+        "dense_raw_elems": 26112000,
+        "analytic_int8_kib": 25500.0,
+        "sfp_dense_int8_wire_kib": 25500.07,
+        "sfp_6bpc_zstd_wire_kib": 10260.64,
+        "sfp_6bpc_pack_wire_kib": 19136.3,
+        "sfp_6bpc_lzma_wire_kib": 9104.98,
+        "sfp_6bpc_hdr_meta_bytes": 11576,
+        "sparsity_tau005_pct": 53.26,
+        "sanity_base_dets": 7,
+        "sanity_sfp6b_dets": 7,
+        "sanity_sfp6b_fsym_pct": 99.97
+      },
+      "controlled_640_square": {
+        "transform_min_size": [
+          640
+        ],
+        "transform_max_size": 640,
+        "actual_transformed_hw": [
+          640,
+          640
+        ],
+        "backbone_return_keys": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "tensors": [
+          {
+            "layer_id": 0,
+            "shape": [
+              256,
+              160,
+              160
+            ],
+            "stride_h": 4.0,
+            "stride_w": 4.0,
+            "dense_kib": 6400.0
+          },
+          {
+            "layer_id": 1,
+            "shape": [
+              512,
+              80,
+              80
+            ],
+            "stride_h": 8.0,
+            "stride_w": 8.0,
+            "dense_kib": 3200.0
+          },
+          {
+            "layer_id": 2,
+            "shape": [
+              1024,
+              40,
+              40
+            ],
+            "stride_h": 16.0,
+            "stride_w": 16.0,
+            "dense_kib": 1600.0
+          },
+          {
+            "layer_id": 3,
+            "shape": [
+              2048,
+              20,
+              20
+            ],
+            "stride_h": 32.0,
+            "stride_w": 32.0,
+            "dense_kib": 800.0
+          }
+        ],
+        "dense_raw_elems": 12288000,
+        "analytic_int8_kib": 12000.0,
+        "sfp_dense_int8_wire_kib": 12000.07,
+        "sfp_6bpc_zstd_wire_kib": 4288.55,
+        "sfp_6bpc_pack_wire_kib": 9011.3,
+        "sfp_6bpc_lzma_wire_kib": 3681.09,
+        "sfp_6bpc_hdr_meta_bytes": 11576,
+        "sparsity_tau005_pct": 53.28,
+        "sanity_base_dets": 11,
+        "sanity_sfp6b_dets": 11,
+        "sanity_sfp6b_fsym_pct": 96.75
+      }
+    }
+  ]
+}

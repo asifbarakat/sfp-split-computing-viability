@@ -1,0 +1,39 @@
+{
+  "tag": "lan_tls",
+  "tls13": true,
+  "tls_handshake_ms": 30.52,
+  "paths": {
+    "full_edge_json": {
+      "bytes": 140,
+      "kib": 0.14,
+      "tx_plus_srv_mean_ms": 14.16,
+      "tx_plus_srv_p95_ms": 18.28,
+      "srv_mean_ms": 0.11,
+      "net_tx_mean_ms": 14.05
+    },
+    "jpeg_q75": {
+      "bytes": 81734,
+      "kib": 79.82,
+      "tx_plus_srv_mean_ms": 120.83,
+      "tx_plus_srv_p95_ms": 149.12,
+      "srv_mean_ms": 78.5,
+      "net_tx_mean_ms": 42.34
+    },
+    "sfp_6bpc_zstd": {
+      "bytes": 380927,
+      "kib": 372.0,
+      "tx_plus_srv_mean_ms": 151.02,
+      "tx_plus_srv_p95_ms": 253.96,
+      "srv_mean_ms": 36.79,
+      "net_tx_mean_ms": 114.23
+    },
+    "sfp_dense_int8": {
+      "bytes": 716857,
+      "kib": 700.06,
+      "tx_plus_srv_mean_ms": 274.22,
+      "tx_plus_srv_p95_ms": 596.27,
+      "srv_mean_ms": 32.5,
+      "net_tx_mean_ms": 241.72
+    }
+  }
+}

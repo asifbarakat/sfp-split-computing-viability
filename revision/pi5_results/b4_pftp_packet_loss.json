@@ -1,0 +1,473 @@
+{
+  "n_images": 150,
+  "trials_per_point": 3,
+  "max_datagram_bytes": 1228,
+  "mean_datagrams_per_frame": 413.9,
+  "reordering_invariance": {
+    "0%": {
+      "micro_f1_pct": 98.79,
+      "fidelity_sym_pct": 97.87
+    },
+    "10%": {
+      "micro_f1_pct": 98.79,
+      "fidelity_sym_pct": 97.87
+    },
+    "25%": {
+      "micro_f1_pct": 98.79,
+      "fidelity_sym_pct": 97.87
+    }
+  },
+  "gilbert_elliott_burst_grid_zero_fill": {
+    "1": [
+      {
+        "loss_pct": 0.0,
+        "mean_burst": 1,
+        "actual_rx_frac_pct": 100.0,
+        "micro_precision_pct": 99.61,
+        "micro_recall_pct": 98.35,
+        "micro_f1_pct": 98.98,
+        "fidelity_pct": 98.29,
+        "fidelity_sym_pct": 98.37
+      },
+      {
+        "loss_pct": 2.0,
+        "mean_burst": 1,
+        "actual_rx_frac_pct": 98.0,
+        "micro_precision_pct": 96.02,
+        "micro_recall_pct": 92.89,
+        "micro_f1_pct": 94.43,
+        "fidelity_pct": 90.9,
+        "fidelity_sym_pct": 90.45
+      },
+      {
+        "loss_pct": 5.0,
+        "mean_burst": 1,
+        "actual_rx_frac_pct": 94.96,
+        "micro_precision_pct": 94.33,
+        "micro_recall_pct": 86.59,
+        "micro_f1_pct": 90.3,
+        "fidelity_pct": 83.17,
+        "fidelity_sym_pct": 83.09
+      },
+      {
+        "loss_pct": 10.0,
+        "mean_burst": 1,
+        "actual_rx_frac_pct": 90.04,
+        "micro_precision_pct": 92.13,
+        "micro_recall_pct": 79.23,
+        "micro_f1_pct": 85.19,
+        "fidelity_pct": 74.98,
+        "fidelity_sym_pct": 74.86
+      },
+      {
+        "loss_pct": 15.0,
+        "mean_burst": 1,
+        "actual_rx_frac_pct": 85.05,
+        "micro_precision_pct": 92.26,
+        "micro_recall_pct": 69.12,
+        "micro_f1_pct": 79.03,
+        "fidelity_pct": 68.7,
+        "fidelity_sym_pct": 69.55
+      },
+      {
+        "loss_pct": 20.0,
+        "mean_burst": 1,
+        "actual_rx_frac_pct": 80.09,
+        "micro_precision_pct": 90.68,
+        "micro_recall_pct": 62.99,
+        "micro_f1_pct": 74.34,
+        "fidelity_pct": 61.94,
+        "fidelity_sym_pct": 63.09
+      },
+      {
+        "loss_pct": 30.0,
+        "mean_burst": 1,
+        "actual_rx_frac_pct": 70.05,
+        "micro_precision_pct": 89.47,
+        "micro_recall_pct": 44.92,
+        "micro_f1_pct": 59.81,
+        "fidelity_pct": 48.7,
+        "fidelity_sym_pct": 51.28
+      }
+    ],
+    "3": [
+      {
+        "loss_pct": 0.0,
+        "mean_burst": 3,
+        "actual_rx_frac_pct": 100.0,
+        "micro_precision_pct": 99.61,
+        "micro_recall_pct": 98.35,
+        "micro_f1_pct": 98.98,
+        "fidelity_pct": 98.29,
+        "fidelity_sym_pct": 98.37
+      },
+      {
+        "loss_pct": 2.0,
+        "mean_burst": 3,
+        "actual_rx_frac_pct": 98.02,
+        "micro_precision_pct": 96.2,
+        "micro_recall_pct": 92.22,
+        "micro_f1_pct": 94.17,
+        "fidelity_pct": 91.41,
+        "fidelity_sym_pct": 91.27
+      },
+      {
+        "loss_pct": 5.0,
+        "mean_burst": 3,
+        "actual_rx_frac_pct": 95.17,
+        "micro_precision_pct": 94.11,
+        "micro_recall_pct": 87.9,
+        "micro_f1_pct": 90.9,
+        "fidelity_pct": 84.8,
+        "fidelity_sym_pct": 84.2
+      },
+      {
+        "loss_pct": 10.0,
+        "mean_burst": 3,
+        "actual_rx_frac_pct": 90.02,
+        "micro_precision_pct": 92.62,
+        "micro_recall_pct": 77.54,
+        "micro_f1_pct": 84.41,
+        "fidelity_pct": 75.19,
+        "fidelity_sym_pct": 75.46
+      },
+      {
+        "loss_pct": 15.0,
+        "mean_burst": 3,
+        "actual_rx_frac_pct": 85.05,
+        "micro_precision_pct": 90.01,
+        "micro_recall_pct": 69.37,
+        "micro_f1_pct": 78.36,
+        "fidelity_pct": 68.46,
+        "fidelity_sym_pct": 69.08
+      },
+      {
+        "loss_pct": 20.0,
+        "mean_burst": 3,
+        "actual_rx_frac_pct": 80.06,
+        "micro_precision_pct": 89.98,
+        "micro_recall_pct": 60.41,
+        "micro_f1_pct": 72.29,
+        "fidelity_pct": 60.12,
+        "fidelity_sym_pct": 61.55
+      },
+      {
+        "loss_pct": 30.0,
+        "mean_burst": 3,
+        "actual_rx_frac_pct": 70.09,
+        "micro_precision_pct": 91.08,
+        "micro_recall_pct": 45.77,
+        "micro_f1_pct": 60.92,
+        "fidelity_pct": 48.6,
+        "fidelity_sym_pct": 50.78
+      }
+    ],
+    "5": [
+      {
+        "loss_pct": 0.0,
+        "mean_burst": 5,
+        "actual_rx_frac_pct": 100.0,
+        "micro_precision_pct": 99.61,
+        "micro_recall_pct": 98.35,
+        "micro_f1_pct": 98.98,
+        "fidelity_pct": 98.29,
+        "fidelity_sym_pct": 98.37
+      },
+      {
+        "loss_pct": 2.0,
+        "mean_burst": 5,
+        "actual_rx_frac_pct": 97.98,
+        "micro_precision_pct": 96.73,
+        "micro_recall_pct": 93.91,
+        "micro_f1_pct": 95.3,
+        "fidelity_pct": 92.41,
+        "fidelity_sym_pct": 92.09
+      },
+      {
+        "loss_pct": 5.0,
+        "mean_burst": 5,
+        "actual_rx_frac_pct": 95.26,
+        "micro_precision_pct": 94.56,
+        "micro_recall_pct": 88.2,
+        "micro_f1_pct": 91.27,
+        "fidelity_pct": 86.5,
+        "fidelity_sym_pct": 85.79
+      },
+      {
+        "loss_pct": 10.0,
+        "mean_burst": 5,
+        "actual_rx_frac_pct": 90.05,
+        "micro_precision_pct": 92.66,
+        "micro_recall_pct": 79.02,
+        "micro_f1_pct": 85.3,
+        "fidelity_pct": 77.32,
+        "fidelity_sym_pct": 77.42
+      },
+      {
+        "loss_pct": 15.0,
+        "mean_burst": 5,
+        "actual_rx_frac_pct": 85.02,
+        "micro_precision_pct": 91.75,
+        "micro_recall_pct": 66.84,
+        "micro_f1_pct": 77.34,
+        "fidelity_pct": 67.53,
+        "fidelity_sym_pct": 68.39
+      },
+      {
+        "loss_pct": 20.0,
+        "mean_burst": 5,
+        "actual_rx_frac_pct": 80.15,
+        "micro_precision_pct": 91.21,
+        "micro_recall_pct": 60.58,
+        "micro_f1_pct": 72.8,
+        "fidelity_pct": 60.66,
+        "fidelity_sym_pct": 62.28
+      },
+      {
+        "loss_pct": 30.0,
+        "mean_burst": 5,
+        "actual_rx_frac_pct": 69.97,
+        "micro_precision_pct": 92.13,
+        "micro_recall_pct": 44.08,
+        "micro_f1_pct": 59.63,
+        "fidelity_pct": 46.25,
+        "fidelity_sym_pct": 48.85
+      }
+    ],
+    "10": [
+      {
+        "loss_pct": 0.0,
+        "mean_burst": 10,
+        "actual_rx_frac_pct": 100.0,
+        "micro_precision_pct": 99.61,
+        "micro_recall_pct": 98.35,
+        "micro_f1_pct": 98.98,
+        "fidelity_pct": 98.29,
+        "fidelity_sym_pct": 98.37
+      },
+      {
+        "loss_pct": 2.0,
+        "mean_burst": 10,
+        "actual_rx_frac_pct": 97.78,
+        "micro_precision_pct": 97.18,
+        "micro_recall_pct": 92.01,
+        "micro_f1_pct": 94.52,
+        "fidelity_pct": 91.93,
+        "fidelity_sym_pct": 91.71
+      },
+      {
+        "loss_pct": 5.0,
+        "mean_burst": 10,
+        "actual_rx_frac_pct": 95.14,
+        "micro_precision_pct": 94.84,
+        "micro_recall_pct": 87.1,
+        "micro_f1_pct": 90.8,
+        "fidelity_pct": 85.46,
+        "fidelity_sym_pct": 85.35
+      },
+      {
+        "loss_pct": 10.0,
+        "mean_burst": 10,
+        "actual_rx_frac_pct": 89.44,
+        "micro_precision_pct": 93.0,
+        "micro_recall_pct": 77.03,
+        "micro_f1_pct": 84.27,
+        "fidelity_pct": 74.88,
+        "fidelity_sym_pct": 75.45
+      },
+      {
+        "loss_pct": 15.0,
+        "mean_burst": 10,
+        "actual_rx_frac_pct": 84.66,
+        "micro_precision_pct": 92.36,
+        "micro_recall_pct": 67.98,
+        "micro_f1_pct": 78.31,
+        "fidelity_pct": 67.01,
+        "fidelity_sym_pct": 67.93
+      },
+      {
+        "loss_pct": 20.0,
+        "mean_burst": 10,
+        "actual_rx_frac_pct": 80.48,
+        "micro_precision_pct": 92.25,
+        "micro_recall_pct": 61.42,
+        "micro_f1_pct": 73.74,
+        "fidelity_pct": 62.29,
+        "fidelity_sym_pct": 63.55
+      },
+      {
+        "loss_pct": 30.0,
+        "mean_burst": 10,
+        "actual_rx_frac_pct": 70.46,
+        "micro_precision_pct": 91.65,
+        "micro_recall_pct": 42.72,
+        "micro_f1_pct": 58.28,
+        "fidelity_pct": 46.32,
+        "fidelity_sym_pct": 48.55
+      }
+    ]
+  },
+  "concealment_comparison_lb5": {
+    "zero": [
+      {
+        "loss_pct": 0.0,
+        "mean_burst": 5,
+        "actual_rx_frac_pct": 100.0,
+        "micro_precision_pct": 99.61,
+        "micro_recall_pct": 98.35,
+        "micro_f1_pct": 98.98,
+        "fidelity_pct": 98.29,
+        "fidelity_sym_pct": 98.37
+      },
+      {
+        "loss_pct": 2.0,
+        "mean_burst": 5,
+        "actual_rx_frac_pct": 97.98,
+        "micro_precision_pct": 96.73,
+        "micro_recall_pct": 93.91,
+        "micro_f1_pct": 95.3,
+        "fidelity_pct": 92.41,
+        "fidelity_sym_pct": 92.09
+      },
+      {
+        "loss_pct": 5.0,
+        "mean_burst": 5,
+        "actual_rx_frac_pct": 95.26,
+        "micro_precision_pct": 94.56,
+        "micro_recall_pct": 88.2,
+        "micro_f1_pct": 91.27,
+        "fidelity_pct": 86.5,
+        "fidelity_sym_pct": 85.79
+      },
+      {
+        "loss_pct": 10.0,
+        "mean_burst": 5,
+        "actual_rx_frac_pct": 90.05,
+        "micro_precision_pct": 92.66,
+        "micro_recall_pct": 79.02,
+        "micro_f1_pct": 85.3,
+        "fidelity_pct": 77.32,
+        "fidelity_sym_pct": 77.42
+      },
+      {
+        "loss_pct": 15.0,
+        "mean_burst": 5,
+        "actual_rx_frac_pct": 85.02,
+        "micro_precision_pct": 91.75,
+        "micro_recall_pct": 66.84,
+        "micro_f1_pct": 77.34,
+        "fidelity_pct": 67.53,
+        "fidelity_sym_pct": 68.39
+      },
+      {
+        "loss_pct": 20.0,
+        "mean_burst": 5,
+        "actual_rx_frac_pct": 80.15,
+        "micro_precision_pct": 91.21,
+        "micro_recall_pct": 60.58,
+        "micro_f1_pct": 72.8,
+        "fidelity_pct": 60.66,
+        "fidelity_sym_pct": 62.28
+      },
+      {
+        "loss_pct": 30.0,
+        "mean_burst": 5,
+        "actual_rx_frac_pct": 69.97,
+        "micro_precision_pct": 92.13,
+        "micro_recall_pct": 44.08,
+        "micro_f1_pct": 59.63,
+        "fidelity_pct": 46.25,
+        "fidelity_sym_pct": 48.85
+      }
+    ],
+    "spatial": [
+      {
+        "loss_pct": 0.0,
+        "concealment": "spatial",
+        "micro_f1_pct": 98.98,
+        "fidelity_sym_pct": 98.37
+      },
+      {
+        "loss_pct": 2.0,
+        "concealment": "spatial",
+        "micro_f1_pct": 95.37,
+        "fidelity_sym_pct": 92.12
+      },
+      {
+        "loss_pct": 5.0,
+        "concealment": "spatial",
+        "micro_f1_pct": 91.67,
+        "fidelity_sym_pct": 85.96
+      },
+      {
+        "loss_pct": 10.0,
+        "concealment": "spatial",
+        "micro_f1_pct": 85.5,
+        "fidelity_sym_pct": 77.4
+      },
+      {
+        "loss_pct": 15.0,
+        "concealment": "spatial",
+        "micro_f1_pct": 78.63,
+        "fidelity_sym_pct": 68.98
+      },
+      {
+        "loss_pct": 20.0,
+        "concealment": "spatial",
+        "micro_f1_pct": 72.75,
+        "fidelity_sym_pct": 62.5
+      },
+      {
+        "loss_pct": 30.0,
+        "concealment": "spatial",
+        "micro_f1_pct": 59.91,
+        "fidelity_sym_pct": 48.61
+      }
+    ],
+    "temporal": [
+      {
+        "loss_pct": 0.0,
+        "concealment": "temporal",
+        "micro_f1_pct": 98.98,
+        "fidelity_sym_pct": 98.37
+      },
+      {
+        "loss_pct": 2.0,
+        "concealment": "temporal",
+        "micro_f1_pct": 98.28,
+        "fidelity_sym_pct": 97.24
+      },
+      {
+        "loss_pct": 5.0,
+        "concealment": "temporal",
+        "micro_f1_pct": 97.54,
+        "fidelity_sym_pct": 96.02
+      },
+      {
+        "loss_pct": 10.0,
+        "concealment": "temporal",
+        "micro_f1_pct": 96.07,
+        "fidelity_sym_pct": 94.29
+      },
+      {
+        "loss_pct": 15.0,
+        "concealment": "temporal",
+        "micro_f1_pct": 95.75,
+        "fidelity_sym_pct": 92.88
+      },
+      {
+        "loss_pct": 20.0,
+        "concealment": "temporal",
+        "micro_f1_pct": 94.98,
+        "fidelity_sym_pct": 91.22
+      },
+      {
+        "loss_pct": 30.0,
+        "concealment": "temporal",
+        "micro_f1_pct": 93.36,
+        "fidelity_sym_pct": 89.25
+      }
+    ]
+  },
+  "elapsed_seconds": 600.1
+}

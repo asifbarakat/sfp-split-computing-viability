@@ -1,0 +1,2129 @@
+{
+  "detector_key": "mnv3_320",
+  "family": "Torchvision FPN",
+  "ctor": "fasterrcnn_mobilenet_v3_large_320_fpn",
+  "backbone_return_layers": {
+    "13": "0",
+    "16": "1"
+  },
+  "edge_params": 2947552,
+  "server_params": 16438802,
+  "total_params": 19386354,
+  "input_geometry": "Native transform min=(320,), max=640",
+  "n_images": 5000,
+  "device": "cuda",
+  "elapsed_seconds": 472.4,
+  "baseline_fp32": {
+    "map5095": 0.2277,
+    "map50": 0.3796,
+    "map75": 0.2324,
+    "ap_s": 0.0261,
+    "ap_m": 0.2189,
+    "ap_l": 0.4444
+  },
+  "baseline_all_80_classes": {
+    "person": {
+      "category_id": 1,
+      "map50": 0.519,
+      "map5095": 0.2975
+    },
+    "bicycle": {
+      "category_id": 2,
+      "map50": 0.2936,
+      "map5095": 0.1479
+    },
+    "car": {
+      "category_id": 3,
+      "map50": 0.2705,
+      "map5095": 0.1362
+    },
+    "motorcycle": {
+      "category_id": 4,
+      "map50": 0.5421,
+      "map5095": 0.2807
+    },
+    "airplane": {
+      "category_id": 5,
+      "map50": 0.7272,
+      "map5095": 0.4626
+    },
+    "bus": {
+      "category_id": 6,
+      "map50": 0.6151,
+      "map5095": 0.4647
+    },
+    "train": {
+      "category_id": 7,
+      "map50": 0.7746,
+      "map5095": 0.5391
+    },
+    "truck": {
+      "category_id": 8,
+      "map50": 0.3062,
+      "map5095": 0.1759
+    },
+    "boat": {
+      "category_id": 9,
+      "map50": 0.2102,
+      "map5095": 0.0966
+    },
+    "traffic light": {
+      "category_id": 10,
+      "map50": 0.1397,
+      "map5095": 0.0557
+    },
+    "fire hydrant": {
+      "category_id": 11,
+      "map50": 0.6052,
+      "map5095": 0.4193
+    },
+    "stop sign": {
+      "category_id": 13,
+      "map50": 0.5467,
+      "map5095": 0.4468
+    },
+    "parking meter": {
+      "category_id": 14,
+      "map50": 0.4032,
+      "map5095": 0.2613
+    },
+    "bench": {
+      "category_id": 15,
+      "map50": 0.2137,
+      "map5095": 0.1189
+    },
+    "bird": {
+      "category_id": 16,
+      "map50": 0.2524,
+      "map5095": 0.1508
+    },
+    "cat": {
+      "category_id": 17,
+      "map50": 0.8395,
+      "map5095": 0.579
+    },
+    "dog": {
+      "category_id": 18,
+      "map50": 0.6886,
+      "map5095": 0.467
+    },
+    "horse": {
+      "category_id": 19,
+      "map50": 0.621,
+      "map5095": 0.3933
+    },
+    "sheep": {
+      "category_id": 20,
+      "map50": 0.4236,
+      "map5095": 0.2343
+    },
+    "cow": {
+      "category_id": 21,
+      "map50": 0.452,
+      "map5095": 0.2614
+    },
+    "elephant": {
+      "category_id": 22,
+      "map50": 0.6952,
+      "map5095": 0.4219
+    },
+    "bear": {
+      "category_id": 23,
+      "map50": 0.7992,
+      "map5095": 0.599
+    },
+    "zebra": {
+      "category_id": 24,
+      "map50": 0.7652,
+      "map5095": 0.4937
+    },
+    "giraffe": {
+      "category_id": 25,
+      "map50": 0.7782,
+      "map5095": 0.5059
+    },
+    "backpack": {
+      "category_id": 27,
+      "map50": 0.0733,
+      "map5095": 0.0311
+    },
+    "umbrella": {
+      "category_id": 28,
+      "map50": 0.3806,
+      "map5095": 0.2107
+    },
+    "handbag": {
+      "category_id": 31,
+      "map50": 0.0441,
+      "map5095": 0.0173
+    },
+    "tie": {
+      "category_id": 32,
+      "map50": 0.225,
+      "map5095": 0.1269
+    },
+    "suitcase": {
+      "category_id": 33,
+      "map50": 0.324,
+      "map5095": 0.1793
+    },
+    "frisbee": {
+      "category_id": 34,
+      "map50": 0.4401,
+      "map5095": 0.2415
+    },
+    "skis": {
+      "category_id": 35,
+      "map50": 0.216,
+      "map5095": 0.087
+    },
+    "snowboard": {
+      "category_id": 36,
+      "map50": 0.3156,
+      "map5095": 0.159
+    },
+    "sports ball": {
+      "category_id": 37,
+      "map50": 0.2001,
+      "map5095": 0.1
+    },
+    "kite": {
+      "category_id": 38,
+      "map50": 0.3323,
+      "map5095": 0.1639
+    },
+    "baseball bat": {
+      "category_id": 39,
+      "map50": 0.3019,
+      "map5095": 0.1109
+    },
+    "baseball glove": {
+      "category_id": 40,
+      "map50": 0.2303,
+      "map5095": 0.0991
+    },
+    "skateboard": {
+      "category_id": 41,
+      "map50": 0.4965,
+      "map5095": 0.2346
+    },
+    "surfboard": {
+      "category_id": 42,
+      "map50": 0.393,
+      "map5095": 0.1929
+    },
+    "tennis racket": {
+      "category_id": 43,
+      "map50": 0.4769,
+      "map5095": 0.2289
+    },
+    "bottle": {
+      "category_id": 44,
+      "map50": 0.1637,
+      "map5095": 0.0847
+    },
+    "wine glass": {
+      "category_id": 46,
+      "map50": 0.1768,
+      "map5095": 0.0942
+    },
+    "cup": {
+      "category_id": 47,
+      "map50": 0.2346,
+      "map5095": 0.1379
+    },
+    "fork": {
+      "category_id": 48,
+      "map50": 0.2168,
+      "map5095": 0.1054
+    },
+    "knife": {
+      "category_id": 49,
+      "map50": 0.0536,
+      "map5095": 0.0253
+    },
+    "spoon": {
+      "category_id": 50,
+      "map50": 0.0626,
+      "map5095": 0.0292
+    },
+    "bowl": {
+      "category_id": 51,
+      "map50": 0.3351,
+      "map5095": 0.2099
+    },
+    "banana": {
+      "category_id": 52,
+      "map50": 0.2616,
+      "map5095": 0.1204
+    },
+    "apple": {
+      "category_id": 53,
+      "map50": 0.1306,
+      "map5095": 0.083
+    },
+    "sandwich": {
+      "category_id": 54,
+      "map50": 0.3971,
+      "map5095": 0.2467
+    },
+    "orange": {
+      "category_id": 55,
+      "map50": 0.258,
+      "map5095": 0.1649
+    },
+    "broccoli": {
+      "category_id": 56,
+      "map50": 0.2877,
+      "map5095": 0.1179
+    },
+    "carrot": {
+      "category_id": 57,
+      "map50": 0.171,
+      "map5095": 0.0731
+    },
+    "hot dog": {
+      "category_id": 58,
+      "map50": 0.3575,
+      "map5095": 0.2053
+    },
+    "pizza": {
+      "category_id": 59,
+      "map50": 0.5354,
+      "map5095": 0.3753
+    },
+    "donut": {
+      "category_id": 60,
+      "map50": 0.3082,
+      "map5095": 0.2012
+    },
+    "cake": {
+      "category_id": 61,
+      "map50": 0.3201,
+      "map5095": 0.1842
+    },
+    "chair": {
+      "category_id": 62,
+      "map50": 0.2227,
+      "map5095": 0.105
+    },
+    "couch": {
+      "category_id": 63,
+      "map50": 0.5705,
+      "map5095": 0.3516
+    },
+    "potted plant": {
+      "category_id": 64,
+      "map50": 0.2365,
+      "map5095": 0.1045
+    },
+    "bed": {
+      "category_id": 65,
+      "map50": 0.6057,
+      "map5095": 0.3972
+    },
+    "dining table": {
+      "category_id": 67,
+      "map50": 0.3734,
+      "map5095": 0.2328
+    },
+    "toilet": {
+      "category_id": 70,
+      "map50": 0.7396,
+      "map5095": 0.4963
+    },
+    "tv": {
+      "category_id": 72,
+      "map50": 0.6182,
+      "map5095": 0.4047
+    },
+    "laptop": {
+      "category_id": 73,
+      "map50": 0.5919,
+      "map5095": 0.4153
+    },
+    "mouse": {
+      "category_id": 74,
+      "map50": 0.4257,
+      "map5095": 0.2332
+    },
+    "remote": {
+      "category_id": 75,
+      "map50": 0.0995,
+      "map5095": 0.0499
+    },
+    "keyboard": {
+      "category_id": 76,
+      "map50": 0.5198,
+      "map5095": 0.3125
+    },
+    "cell phone": {
+      "category_id": 77,
+      "map50": 0.2495,
+      "map5095": 0.1356
+    },
+    "microwave": {
+      "category_id": 78,
+      "map50": 0.4416,
+      "map5095": 0.2991
+    },
+    "oven": {
+      "category_id": 79,
+      "map50": 0.4544,
+      "map5095": 0.2591
+    },
+    "toaster": {
+      "category_id": 80,
+      "map50": 0.1914,
+      "map5095": 0.1241
+    },
+    "sink": {
+      "category_id": 81,
+      "map50": 0.4046,
+      "map5095": 0.2248
+    },
+    "refrigerator": {
+      "category_id": 82,
+      "map50": 0.5793,
+      "map5095": 0.3912
+    },
+    "book": {
+      "category_id": 84,
+      "map50": 0.0699,
+      "map5095": 0.0229
+    },
+    "clock": {
+      "category_id": 85,
+      "map50": 0.4902,
+      "map5095": 0.2591
+    },
+    "vase": {
+      "category_id": 86,
+      "map50": 0.2539,
+      "map5095": 0.1488
+    },
+    "scissors": {
+      "category_id": 87,
+      "map50": 0.3271,
+      "map5095": 0.2027
+    },
+    "teddy bear": {
+      "category_id": 88,
+      "map50": 0.5431,
+      "map5095": 0.3212
+    },
+    "hair drier": {
+      "category_id": 89,
+      "map50": 0.0,
+      "map5095": 0.0
+    },
+    "toothbrush": {
+      "category_id": 90,
+      "map50": 0.1597,
+      "map5095": 0.0697
+    }
+  },
+  "modes": {
+    "sfp_dense_int8": {
+      "label": "SFP-Dense-INT8 (tau=0.05)",
+      "mean_wire_kib": 159.47,
+      "std_wire_kib": 14.74,
+      "mean_sparsity_pct": 30.6,
+      "coco_gt": {
+        "map5095": 0.2275,
+        "map50": 0.3798,
+        "map75": 0.2324,
+        "ap_s": 0.026,
+        "ap_m": 0.2184,
+        "ap_l": 0.4446
+      },
+      "delta_map50": 0.0002,
+      "delta_map5095": -0.0002,
+      "delta_ap_s": -0.0001,
+      "delta_ap_m": -0.0005,
+      "delta_ap_l": 0.0002,
+      "agreement_map_n500": {
+        "agreement_map50": 0.9946,
+        "agreement_map5095": 0.9871
+      },
+      "operational_conf025": {
+        "n_images": 5000,
+        "total_base_dets": 27836,
+        "total_comp_dets": 27856,
+        "total_tp": 27714,
+        "total_fp": 142,
+        "total_fn": 122,
+        "micro_precision": 0.994902354968409,
+        "micro_recall": 0.9956171863773531,
+        "micro_f1": 0.9952596423184659,
+        "fidelity": {
+          "mean": 0.9942680617311546,
+          "sd": 0.0218015828489989,
+          "ci95": 0.0006043090452665961,
+          "median": 0.9977091470590005
+        },
+        "fidelity_sym": {
+          "mean": 0.9922649765750575,
+          "sd": 0.02654116845457301,
+          "ci95": 0.0007356836556378477,
+          "median": 0.9976628962017242
+        },
+        "mean_matched_iou": {
+          "mean": 0.9958931215456618,
+          "sd": 0.01092558168727448,
+          "ci95": 0.0003028416736595904,
+          "median": 0.9981747993401119
+        },
+        "mean_conf_delta": {
+          "mean": 0.001569713899127928,
+          "sd": 0.0034823107431806916,
+          "ci95": 9.652472919551185e-05,
+          "median": 0.0011296520630518594
+        },
+        "high_fidelity_ge90_frac": 0.9894,
+        "high_fidelity_sym_ge90_frac": 0.9812
+      },
+      "class_breakdown": {
+        "surveillance_6": {
+          "person": {
+            "class": "person",
+            "base_map50": 0.519,
+            "comp_map50": 0.5188,
+            "delta_map50": -0.0002,
+            "base_map5095": 0.2975,
+            "comp_map5095": 0.2979,
+            "delta_map5095": 0.0004
+          },
+          "bicycle": {
+            "class": "bicycle",
+            "base_map50": 0.2936,
+            "comp_map50": 0.2928,
+            "delta_map50": -0.0008,
+            "base_map5095": 0.1479,
+            "comp_map5095": 0.1481,
+            "delta_map5095": 0.0002
+          },
+          "car": {
+            "class": "car",
+            "base_map50": 0.2705,
+            "comp_map50": 0.2703,
+            "delta_map50": -0.0002,
+            "base_map5095": 0.1362,
+            "comp_map5095": 0.1359,
+            "delta_map5095": -0.0003
+          },
+          "motorcycle": {
+            "class": "motorcycle",
+            "base_map50": 0.5421,
+            "comp_map50": 0.5412,
+            "delta_map50": -0.0009,
+            "base_map5095": 0.2807,
+            "comp_map5095": 0.2792,
+            "delta_map5095": -0.0015
+          },
+          "bus": {
+            "class": "bus",
+            "base_map50": 0.6151,
+            "comp_map50": 0.6151,
+            "delta_map50": 0.0,
+            "base_map5095": 0.4647,
+            "comp_map5095": 0.4638,
+            "delta_map5095": -0.0009
+          },
+          "truck": {
+            "class": "truck",
+            "base_map50": 0.3062,
+            "comp_map50": 0.3061,
+            "delta_map50": -0.0001,
+            "base_map5095": 0.1759,
+            "comp_map5095": 0.1758,
+            "delta_map5095": -0.0001
+          }
+        },
+        "worst_5_of_80_by_map50_delta": [
+          {
+            "class": "fork",
+            "base_map50": 0.2168,
+            "comp_map50": 0.2115,
+            "delta_map50": -0.0053,
+            "base_map5095": 0.1054,
+            "comp_map5095": 0.1048,
+            "delta_map5095": -0.0006
+          },
+          {
+            "class": "toilet",
+            "base_map50": 0.7396,
+            "comp_map50": 0.735,
+            "delta_map50": -0.0046,
+            "base_map5095": 0.4963,
+            "comp_map5095": 0.4958,
+            "delta_map5095": -0.0005
+          },
+          {
+            "class": "baseball glove",
+            "base_map50": 0.2303,
+            "comp_map50": 0.2264,
+            "delta_map50": -0.0039,
+            "base_map5095": 0.0991,
+            "comp_map5095": 0.0975,
+            "delta_map5095": -0.0016
+          },
+          {
+            "class": "sheep",
+            "base_map50": 0.4236,
+            "comp_map50": 0.4203,
+            "delta_map50": -0.0033,
+            "base_map5095": 0.2343,
+            "comp_map5095": 0.2345,
+            "delta_map5095": 0.0002
+          },
+          {
+            "class": "donut",
+            "base_map50": 0.3082,
+            "comp_map50": 0.306,
+            "delta_map50": -0.0022,
+            "base_map5095": 0.2012,
+            "comp_map5095": 0.2012,
+            "delta_map5095": 0.0
+          }
+        ]
+      },
+      "all_80_classes": {
+        "person": {
+          "category_id": 1,
+          "map50": 0.5188,
+          "map5095": 0.2979
+        },
+        "bicycle": {
+          "category_id": 2,
+          "map50": 0.2928,
+          "map5095": 0.1481
+        },
+        "car": {
+          "category_id": 3,
+          "map50": 0.2703,
+          "map5095": 0.1359
+        },
+        "motorcycle": {
+          "category_id": 4,
+          "map50": 0.5412,
+          "map5095": 0.2792
+        },
+        "airplane": {
+          "category_id": 5,
+          "map50": 0.7277,
+          "map5095": 0.4604
+        },
+        "bus": {
+          "category_id": 6,
+          "map50": 0.6151,
+          "map5095": 0.4638
+        },
+        "train": {
+          "category_id": 7,
+          "map50": 0.7745,
+          "map5095": 0.5398
+        },
+        "truck": {
+          "category_id": 8,
+          "map50": 0.3061,
+          "map5095": 0.1758
+        },
+        "boat": {
+          "category_id": 9,
+          "map50": 0.2106,
+          "map5095": 0.0974
+        },
+        "traffic light": {
+          "category_id": 10,
+          "map50": 0.1418,
+          "map5095": 0.0562
+        },
+        "fire hydrant": {
+          "category_id": 11,
+          "map50": 0.6049,
+          "map5095": 0.4192
+        },
+        "stop sign": {
+          "category_id": 13,
+          "map50": 0.5468,
+          "map5095": 0.4487
+        },
+        "parking meter": {
+          "category_id": 14,
+          "map50": 0.4025,
+          "map5095": 0.261
+        },
+        "bench": {
+          "category_id": 15,
+          "map50": 0.2119,
+          "map5095": 0.1187
+        },
+        "bird": {
+          "category_id": 16,
+          "map50": 0.2522,
+          "map5095": 0.1515
+        },
+        "cat": {
+          "category_id": 17,
+          "map50": 0.8395,
+          "map5095": 0.5776
+        },
+        "dog": {
+          "category_id": 18,
+          "map50": 0.6883,
+          "map5095": 0.4654
+        },
+        "horse": {
+          "category_id": 19,
+          "map50": 0.6213,
+          "map5095": 0.3926
+        },
+        "sheep": {
+          "category_id": 20,
+          "map50": 0.4203,
+          "map5095": 0.2345
+        },
+        "cow": {
+          "category_id": 21,
+          "map50": 0.4523,
+          "map5095": 0.2611
+        },
+        "elephant": {
+          "category_id": 22,
+          "map50": 0.7007,
+          "map5095": 0.425
+        },
+        "bear": {
+          "category_id": 23,
+          "map50": 0.7992,
+          "map5095": 0.5979
+        },
+        "zebra": {
+          "category_id": 24,
+          "map50": 0.7652,
+          "map5095": 0.4932
+        },
+        "giraffe": {
+          "category_id": 25,
+          "map50": 0.7782,
+          "map5095": 0.5063
+        },
+        "backpack": {
+          "category_id": 27,
+          "map50": 0.0734,
+          "map5095": 0.031
+        },
+        "umbrella": {
+          "category_id": 28,
+          "map50": 0.3806,
+          "map5095": 0.2107
+        },
+        "handbag": {
+          "category_id": 31,
+          "map50": 0.0438,
+          "map5095": 0.0174
+        },
+        "tie": {
+          "category_id": 32,
+          "map50": 0.2252,
+          "map5095": 0.1272
+        },
+        "suitcase": {
+          "category_id": 33,
+          "map50": 0.3232,
+          "map5095": 0.1796
+        },
+        "frisbee": {
+          "category_id": 34,
+          "map50": 0.4405,
+          "map5095": 0.2411
+        },
+        "skis": {
+          "category_id": 35,
+          "map50": 0.2163,
+          "map5095": 0.0874
+        },
+        "snowboard": {
+          "category_id": 36,
+          "map50": 0.3223,
+          "map5095": 0.1607
+        },
+        "sports ball": {
+          "category_id": 37,
+          "map50": 0.203,
+          "map5095": 0.0984
+        },
+        "kite": {
+          "category_id": 38,
+          "map50": 0.3358,
+          "map5095": 0.1638
+        },
+        "baseball bat": {
+          "category_id": 39,
+          "map50": 0.3015,
+          "map5095": 0.1104
+        },
+        "baseball glove": {
+          "category_id": 40,
+          "map50": 0.2264,
+          "map5095": 0.0975
+        },
+        "skateboard": {
+          "category_id": 41,
+          "map50": 0.5031,
+          "map5095": 0.2372
+        },
+        "surfboard": {
+          "category_id": 42,
+          "map50": 0.3926,
+          "map5095": 0.1927
+        },
+        "tennis racket": {
+          "category_id": 43,
+          "map50": 0.4765,
+          "map5095": 0.2274
+        },
+        "bottle": {
+          "category_id": 44,
+          "map50": 0.163,
+          "map5095": 0.085
+        },
+        "wine glass": {
+          "category_id": 46,
+          "map50": 0.1764,
+          "map5095": 0.0939
+        },
+        "cup": {
+          "category_id": 47,
+          "map50": 0.2344,
+          "map5095": 0.1375
+        },
+        "fork": {
+          "category_id": 48,
+          "map50": 0.2115,
+          "map5095": 0.1048
+        },
+        "knife": {
+          "category_id": 49,
+          "map50": 0.0537,
+          "map5095": 0.0255
+        },
+        "spoon": {
+          "category_id": 50,
+          "map50": 0.0622,
+          "map5095": 0.029
+        },
+        "bowl": {
+          "category_id": 51,
+          "map50": 0.3357,
+          "map5095": 0.2103
+        },
+        "banana": {
+          "category_id": 52,
+          "map50": 0.2619,
+          "map5095": 0.1194
+        },
+        "apple": {
+          "category_id": 53,
+          "map50": 0.1309,
+          "map5095": 0.0831
+        },
+        "sandwich": {
+          "category_id": 54,
+          "map50": 0.3973,
+          "map5095": 0.2469
+        },
+        "orange": {
+          "category_id": 55,
+          "map50": 0.2582,
+          "map5095": 0.1652
+        },
+        "broccoli": {
+          "category_id": 56,
+          "map50": 0.2877,
+          "map5095": 0.1181
+        },
+        "carrot": {
+          "category_id": 57,
+          "map50": 0.1719,
+          "map5095": 0.0732
+        },
+        "hot dog": {
+          "category_id": 58,
+          "map50": 0.3581,
+          "map5095": 0.2057
+        },
+        "pizza": {
+          "category_id": 59,
+          "map50": 0.5352,
+          "map5095": 0.3751
+        },
+        "donut": {
+          "category_id": 60,
+          "map50": 0.306,
+          "map5095": 0.2012
+        },
+        "cake": {
+          "category_id": 61,
+          "map50": 0.3201,
+          "map5095": 0.1846
+        },
+        "chair": {
+          "category_id": 62,
+          "map50": 0.2222,
+          "map5095": 0.1051
+        },
+        "couch": {
+          "category_id": 63,
+          "map50": 0.5702,
+          "map5095": 0.3513
+        },
+        "potted plant": {
+          "category_id": 64,
+          "map50": 0.2369,
+          "map5095": 0.1042
+        },
+        "bed": {
+          "category_id": 65,
+          "map50": 0.6046,
+          "map5095": 0.3982
+        },
+        "dining table": {
+          "category_id": 67,
+          "map50": 0.3745,
+          "map5095": 0.233
+        },
+        "toilet": {
+          "category_id": 70,
+          "map50": 0.735,
+          "map5095": 0.4958
+        },
+        "tv": {
+          "category_id": 72,
+          "map50": 0.6183,
+          "map5095": 0.4038
+        },
+        "laptop": {
+          "category_id": 73,
+          "map50": 0.5957,
+          "map5095": 0.4166
+        },
+        "mouse": {
+          "category_id": 74,
+          "map50": 0.4261,
+          "map5095": 0.2327
+        },
+        "remote": {
+          "category_id": 75,
+          "map50": 0.0989,
+          "map5095": 0.0497
+        },
+        "keyboard": {
+          "category_id": 76,
+          "map50": 0.52,
+          "map5095": 0.3124
+        },
+        "cell phone": {
+          "category_id": 77,
+          "map50": 0.2522,
+          "map5095": 0.1367
+        },
+        "microwave": {
+          "category_id": 78,
+          "map50": 0.4422,
+          "map5095": 0.2936
+        },
+        "oven": {
+          "category_id": 79,
+          "map50": 0.4533,
+          "map5095": 0.2596
+        },
+        "toaster": {
+          "category_id": 80,
+          "map50": 0.1914,
+          "map5095": 0.1168
+        },
+        "sink": {
+          "category_id": 81,
+          "map50": 0.4045,
+          "map5095": 0.2253
+        },
+        "refrigerator": {
+          "category_id": 82,
+          "map50": 0.5794,
+          "map5095": 0.3905
+        },
+        "book": {
+          "category_id": 84,
+          "map50": 0.0679,
+          "map5095": 0.0222
+        },
+        "clock": {
+          "category_id": 85,
+          "map50": 0.4902,
+          "map5095": 0.2595
+        },
+        "vase": {
+          "category_id": 86,
+          "map50": 0.2542,
+          "map5095": 0.1494
+        },
+        "scissors": {
+          "category_id": 87,
+          "map50": 0.3272,
+          "map5095": 0.2044
+        },
+        "teddy bear": {
+          "category_id": 88,
+          "map50": 0.5419,
+          "map5095": 0.3214
+        },
+        "hair drier": {
+          "category_id": 89,
+          "map50": 0.0,
+          "map5095": 0.0
+        },
+        "toothbrush": {
+          "category_id": 90,
+          "map50": 0.1634,
+          "map5095": 0.0714
+        }
+      }
+    },
+    "sfp_6bpc_zstd": {
+      "label": "SFP-6bPC-zstd (tau=0.05)",
+      "mean_wire_kib": 96.28,
+      "std_wire_kib": 8.66,
+      "mean_sparsity_pct": 30.6,
+      "coco_gt": {
+        "map5095": 0.2277,
+        "map50": 0.3795,
+        "map75": 0.2322,
+        "ap_s": 0.026,
+        "ap_m": 0.2191,
+        "ap_l": 0.4445
+      },
+      "delta_map50": -0.0001,
+      "delta_map5095": 0.0,
+      "delta_ap_s": -0.0001,
+      "delta_ap_m": 0.0002,
+      "delta_ap_l": 0.0001,
+      "agreement_map_n500": {
+        "agreement_map50": 0.9951,
+        "agreement_map5095": 0.9891
+      },
+      "operational_conf025": {
+        "n_images": 5000,
+        "total_base_dets": 27836,
+        "total_comp_dets": 27859,
+        "total_tp": 27688,
+        "total_fp": 171,
+        "total_fn": 148,
+        "micro_precision": 0.9938619476650274,
+        "micro_recall": 0.9946831441299038,
+        "micro_f1": 0.9942723763353981,
+        "fidelity": {
+          "mean": 0.9930924807326447,
+          "sd": 0.025644372962685957,
+          "ci95": 0.0007108257528307341,
+          "median": 0.9968662609656652
+        },
+        "fidelity_sym": {
+          "mean": 0.9909432232730436,
+          "sd": 0.029552334945547723,
+          "ci95": 0.0008191489324438046,
+          "median": 0.9968044397078062
+        },
+        "mean_matched_iou": {
+          "mean": 0.9946421459123241,
+          "sd": 0.018032714586741636,
+          "ci95": 0.000499841346885474,
+          "median": 0.9974395185709
+        },
+        "mean_conf_delta": {
+          "mean": 0.0019448435467334293,
+          "sd": 0.0033610098923220924,
+          "ci95": 9.316244115064397e-05,
+          "median": 0.0015430524945259094
+        },
+        "high_fidelity_ge90_frac": 0.9882,
+        "high_fidelity_sym_ge90_frac": 0.982
+      },
+      "class_breakdown": {
+        "surveillance_6": {
+          "person": {
+            "class": "person",
+            "base_map50": 0.519,
+            "comp_map50": 0.5193,
+            "delta_map50": 0.0003,
+            "base_map5095": 0.2975,
+            "comp_map5095": 0.2981,
+            "delta_map5095": 0.0006
+          },
+          "bicycle": {
+            "class": "bicycle",
+            "base_map50": 0.2936,
+            "comp_map50": 0.2938,
+            "delta_map50": 0.0002,
+            "base_map5095": 0.1479,
+            "comp_map5095": 0.1484,
+            "delta_map5095": 0.0005
+          },
+          "car": {
+            "class": "car",
+            "base_map50": 0.2705,
+            "comp_map50": 0.2705,
+            "delta_map50": 0.0,
+            "base_map5095": 0.1362,
+            "comp_map5095": 0.1367,
+            "delta_map5095": 0.0005
+          },
+          "motorcycle": {
+            "class": "motorcycle",
+            "base_map50": 0.5421,
+            "comp_map50": 0.5419,
+            "delta_map50": -0.0002,
+            "base_map5095": 0.2807,
+            "comp_map5095": 0.281,
+            "delta_map5095": 0.0003
+          },
+          "bus": {
+            "class": "bus",
+            "base_map50": 0.6151,
+            "comp_map50": 0.6148,
+            "delta_map50": -0.0003,
+            "base_map5095": 0.4647,
+            "comp_map5095": 0.4652,
+            "delta_map5095": 0.0005
+          },
+          "truck": {
+            "class": "truck",
+            "base_map50": 0.3062,
+            "comp_map50": 0.3063,
+            "delta_map50": 0.0001,
+            "base_map5095": 0.1759,
+            "comp_map5095": 0.1758,
+            "delta_map5095": -0.0001
+          }
+        },
+        "worst_5_of_80_by_map50_delta": [
+          {
+            "class": "cat",
+            "base_map50": 0.8395,
+            "comp_map50": 0.8329,
+            "delta_map50": -0.0066,
+            "base_map5095": 0.579,
+            "comp_map5095": 0.5757,
+            "delta_map5095": -0.0033
+          },
+          {
+            "class": "giraffe",
+            "base_map50": 0.7782,
+            "comp_map50": 0.772,
+            "delta_map50": -0.0062,
+            "base_map5095": 0.5059,
+            "comp_map5095": 0.5054,
+            "delta_map5095": -0.0005
+          },
+          {
+            "class": "sheep",
+            "base_map50": 0.4236,
+            "comp_map50": 0.4186,
+            "delta_map50": -0.005,
+            "base_map5095": 0.2343,
+            "comp_map5095": 0.2346,
+            "delta_map5095": 0.0003
+          },
+          {
+            "class": "oven",
+            "base_map50": 0.4544,
+            "comp_map50": 0.4501,
+            "delta_map50": -0.0043,
+            "base_map5095": 0.2591,
+            "comp_map5095": 0.2587,
+            "delta_map5095": -0.0004
+          },
+          {
+            "class": "orange",
+            "base_map50": 0.258,
+            "comp_map50": 0.2544,
+            "delta_map50": -0.0036,
+            "base_map5095": 0.1649,
+            "comp_map5095": 0.1655,
+            "delta_map5095": 0.0006
+          }
+        ]
+      },
+      "all_80_classes": {
+        "person": {
+          "category_id": 1,
+          "map50": 0.5193,
+          "map5095": 0.2981
+        },
+        "bicycle": {
+          "category_id": 2,
+          "map50": 0.2938,
+          "map5095": 0.1484
+        },
+        "car": {
+          "category_id": 3,
+          "map50": 0.2705,
+          "map5095": 0.1367
+        },
+        "motorcycle": {
+          "category_id": 4,
+          "map50": 0.5419,
+          "map5095": 0.281
+        },
+        "airplane": {
+          "category_id": 5,
+          "map50": 0.7275,
+          "map5095": 0.4623
+        },
+        "bus": {
+          "category_id": 6,
+          "map50": 0.6148,
+          "map5095": 0.4652
+        },
+        "train": {
+          "category_id": 7,
+          "map50": 0.7747,
+          "map5095": 0.539
+        },
+        "truck": {
+          "category_id": 8,
+          "map50": 0.3063,
+          "map5095": 0.1758
+        },
+        "boat": {
+          "category_id": 9,
+          "map50": 0.2109,
+          "map5095": 0.0965
+        },
+        "traffic light": {
+          "category_id": 10,
+          "map50": 0.141,
+          "map5095": 0.0568
+        },
+        "fire hydrant": {
+          "category_id": 11,
+          "map50": 0.6051,
+          "map5095": 0.4194
+        },
+        "stop sign": {
+          "category_id": 13,
+          "map50": 0.5466,
+          "map5095": 0.447
+        },
+        "parking meter": {
+          "category_id": 14,
+          "map50": 0.4034,
+          "map5095": 0.2578
+        },
+        "bench": {
+          "category_id": 15,
+          "map50": 0.2139,
+          "map5095": 0.119
+        },
+        "bird": {
+          "category_id": 16,
+          "map50": 0.2518,
+          "map5095": 0.152
+        },
+        "cat": {
+          "category_id": 17,
+          "map50": 0.8329,
+          "map5095": 0.5757
+        },
+        "dog": {
+          "category_id": 18,
+          "map50": 0.6886,
+          "map5095": 0.467
+        },
+        "horse": {
+          "category_id": 19,
+          "map50": 0.6211,
+          "map5095": 0.3929
+        },
+        "sheep": {
+          "category_id": 20,
+          "map50": 0.4186,
+          "map5095": 0.2346
+        },
+        "cow": {
+          "category_id": 21,
+          "map50": 0.452,
+          "map5095": 0.262
+        },
+        "elephant": {
+          "category_id": 22,
+          "map50": 0.7005,
+          "map5095": 0.4235
+        },
+        "bear": {
+          "category_id": 23,
+          "map50": 0.7994,
+          "map5095": 0.6003
+        },
+        "zebra": {
+          "category_id": 24,
+          "map50": 0.7636,
+          "map5095": 0.495
+        },
+        "giraffe": {
+          "category_id": 25,
+          "map50": 0.772,
+          "map5095": 0.5054
+        },
+        "backpack": {
+          "category_id": 27,
+          "map50": 0.0732,
+          "map5095": 0.0309
+        },
+        "umbrella": {
+          "category_id": 28,
+          "map50": 0.3784,
+          "map5095": 0.2107
+        },
+        "handbag": {
+          "category_id": 31,
+          "map50": 0.0441,
+          "map5095": 0.0173
+        },
+        "tie": {
+          "category_id": 32,
+          "map50": 0.2246,
+          "map5095": 0.1271
+        },
+        "suitcase": {
+          "category_id": 33,
+          "map50": 0.3248,
+          "map5095": 0.1816
+        },
+        "frisbee": {
+          "category_id": 34,
+          "map50": 0.4404,
+          "map5095": 0.2417
+        },
+        "skis": {
+          "category_id": 35,
+          "map50": 0.2145,
+          "map5095": 0.0888
+        },
+        "snowboard": {
+          "category_id": 36,
+          "map50": 0.3149,
+          "map5095": 0.1584
+        },
+        "sports ball": {
+          "category_id": 37,
+          "map50": 0.2049,
+          "map5095": 0.1003
+        },
+        "kite": {
+          "category_id": 38,
+          "map50": 0.3357,
+          "map5095": 0.1638
+        },
+        "baseball bat": {
+          "category_id": 39,
+          "map50": 0.3022,
+          "map5095": 0.11
+        },
+        "baseball glove": {
+          "category_id": 40,
+          "map50": 0.2313,
+          "map5095": 0.0984
+        },
+        "skateboard": {
+          "category_id": 41,
+          "map50": 0.4946,
+          "map5095": 0.2348
+        },
+        "surfboard": {
+          "category_id": 42,
+          "map50": 0.3927,
+          "map5095": 0.1922
+        },
+        "tennis racket": {
+          "category_id": 43,
+          "map50": 0.4767,
+          "map5095": 0.2273
+        },
+        "bottle": {
+          "category_id": 44,
+          "map50": 0.1627,
+          "map5095": 0.0846
+        },
+        "wine glass": {
+          "category_id": 46,
+          "map50": 0.1764,
+          "map5095": 0.0937
+        },
+        "cup": {
+          "category_id": 47,
+          "map50": 0.2345,
+          "map5095": 0.1386
+        },
+        "fork": {
+          "category_id": 48,
+          "map50": 0.2165,
+          "map5095": 0.106
+        },
+        "knife": {
+          "category_id": 49,
+          "map50": 0.0538,
+          "map5095": 0.0254
+        },
+        "spoon": {
+          "category_id": 50,
+          "map50": 0.0627,
+          "map5095": 0.0289
+        },
+        "bowl": {
+          "category_id": 51,
+          "map50": 0.3354,
+          "map5095": 0.2105
+        },
+        "banana": {
+          "category_id": 52,
+          "map50": 0.2672,
+          "map5095": 0.1202
+        },
+        "apple": {
+          "category_id": 53,
+          "map50": 0.1325,
+          "map5095": 0.0833
+        },
+        "sandwich": {
+          "category_id": 54,
+          "map50": 0.3974,
+          "map5095": 0.2456
+        },
+        "orange": {
+          "category_id": 55,
+          "map50": 0.2544,
+          "map5095": 0.1655
+        },
+        "broccoli": {
+          "category_id": 56,
+          "map50": 0.2902,
+          "map5095": 0.1187
+        },
+        "carrot": {
+          "category_id": 57,
+          "map50": 0.1706,
+          "map5095": 0.0733
+        },
+        "hot dog": {
+          "category_id": 58,
+          "map50": 0.3579,
+          "map5095": 0.2037
+        },
+        "pizza": {
+          "category_id": 59,
+          "map50": 0.5356,
+          "map5095": 0.3751
+        },
+        "donut": {
+          "category_id": 60,
+          "map50": 0.3084,
+          "map5095": 0.2015
+        },
+        "cake": {
+          "category_id": 61,
+          "map50": 0.3188,
+          "map5095": 0.1843
+        },
+        "chair": {
+          "category_id": 62,
+          "map50": 0.2218,
+          "map5095": 0.1055
+        },
+        "couch": {
+          "category_id": 63,
+          "map50": 0.572,
+          "map5095": 0.3516
+        },
+        "potted plant": {
+          "category_id": 64,
+          "map50": 0.2363,
+          "map5095": 0.1055
+        },
+        "bed": {
+          "category_id": 65,
+          "map50": 0.6049,
+          "map5095": 0.3962
+        },
+        "dining table": {
+          "category_id": 67,
+          "map50": 0.3738,
+          "map5095": 0.2325
+        },
+        "toilet": {
+          "category_id": 70,
+          "map50": 0.7394,
+          "map5095": 0.4961
+        },
+        "tv": {
+          "category_id": 72,
+          "map50": 0.6183,
+          "map5095": 0.4027
+        },
+        "laptop": {
+          "category_id": 73,
+          "map50": 0.5918,
+          "map5095": 0.4158
+        },
+        "mouse": {
+          "category_id": 74,
+          "map50": 0.4262,
+          "map5095": 0.2335
+        },
+        "remote": {
+          "category_id": 75,
+          "map50": 0.1006,
+          "map5095": 0.0502
+        },
+        "keyboard": {
+          "category_id": 76,
+          "map50": 0.5192,
+          "map5095": 0.3117
+        },
+        "cell phone": {
+          "category_id": 77,
+          "map50": 0.2504,
+          "map5095": 0.1362
+        },
+        "microwave": {
+          "category_id": 78,
+          "map50": 0.4419,
+          "map5095": 0.2994
+        },
+        "oven": {
+          "category_id": 79,
+          "map50": 0.4501,
+          "map5095": 0.2587
+        },
+        "toaster": {
+          "category_id": 80,
+          "map50": 0.1914,
+          "map5095": 0.1241
+        },
+        "sink": {
+          "category_id": 81,
+          "map50": 0.4015,
+          "map5095": 0.2243
+        },
+        "refrigerator": {
+          "category_id": 82,
+          "map50": 0.5791,
+          "map5095": 0.391
+        },
+        "book": {
+          "category_id": 84,
+          "map50": 0.0692,
+          "map5095": 0.023
+        },
+        "clock": {
+          "category_id": 85,
+          "map50": 0.4904,
+          "map5095": 0.2594
+        },
+        "vase": {
+          "category_id": 86,
+          "map50": 0.2543,
+          "map5095": 0.1493
+        },
+        "scissors": {
+          "category_id": 87,
+          "map50": 0.3269,
+          "map5095": 0.2053
+        },
+        "teddy bear": {
+          "category_id": 88,
+          "map50": 0.5435,
+          "map5095": 0.3224
+        },
+        "hair drier": {
+          "category_id": 89,
+          "map50": 0.0,
+          "map5095": 0.0
+        },
+        "toothbrush": {
+          "category_id": 90,
+          "map50": 0.1614,
+          "map5095": 0.0698
+        }
+      }
+    },
+    "sfp_6bpc_p7": {
+      "label": "SFP-6bPC-zstd (adaptive P7)",
+      "mean_wire_kib": 97.2,
+      "std_wire_kib": 8.68,
+      "mean_sparsity_pct": 27.69,
+      "coco_gt": {
+        "map5095": 0.2276,
+        "map50": 0.3796,
+        "map75": 0.2325,
+        "ap_s": 0.026,
+        "ap_m": 0.219,
+        "ap_l": 0.4445
+      },
+      "delta_map50": 0.0,
+      "delta_map5095": -0.0001,
+      "delta_ap_s": -0.0001,
+      "delta_ap_m": 0.0001,
+      "delta_ap_l": 0.0001,
+      "agreement_map_n500": {
+        "agreement_map50": 0.9954,
+        "agreement_map5095": 0.992
+      },
+      "operational_conf025": {
+        "n_images": 5000,
+        "total_base_dets": 27836,
+        "total_comp_dets": 27868,
+        "total_tp": 27681,
+        "total_fp": 187,
+        "total_fn": 155,
+        "micro_precision": 0.9932897947466628,
+        "micro_recall": 0.9944316712171289,
+        "micro_f1": 0.9938604049978458,
+        "fidelity": {
+          "mean": 0.9927376785735343,
+          "sd": 0.027568884418058402,
+          "ci95": 0.0007641704887728838,
+          "median": 0.9968673040469488
+        },
+        "fidelity_sym": {
+          "mean": 0.9903830891302962,
+          "sd": 0.03116098704705077,
+          "ci95": 0.0008637384937778823,
+          "median": 0.9967843718826771
+        },
+        "mean_matched_iou": {
+          "mean": 0.9946132194101978,
+          "sd": 0.01805881343554675,
+          "ci95": 0.0005005647700659473,
+          "median": 0.9974553922812144
+        },
+        "mean_conf_delta": {
+          "mean": 0.0019512784948166279,
+          "sd": 0.0034824848826977995,
+          "ci95": 9.65295560966619e-05,
+          "median": 0.001531390981240706
+        },
+        "high_fidelity_ge90_frac": 0.9864,
+        "high_fidelity_sym_ge90_frac": 0.9804
+      },
+      "class_breakdown": {
+        "surveillance_6": {
+          "person": {
+            "class": "person",
+            "base_map50": 0.519,
+            "comp_map50": 0.5189,
+            "delta_map50": -0.0001,
+            "base_map5095": 0.2975,
+            "comp_map5095": 0.298,
+            "delta_map5095": 0.0005
+          },
+          "bicycle": {
+            "class": "bicycle",
+            "base_map50": 0.2936,
+            "comp_map50": 0.2933,
+            "delta_map50": -0.0003,
+            "base_map5095": 0.1479,
+            "comp_map5095": 0.1479,
+            "delta_map5095": 0.0
+          },
+          "car": {
+            "class": "car",
+            "base_map50": 0.2705,
+            "comp_map50": 0.2705,
+            "delta_map50": 0.0,
+            "base_map5095": 0.1362,
+            "comp_map5095": 0.1366,
+            "delta_map5095": 0.0004
+          },
+          "motorcycle": {
+            "class": "motorcycle",
+            "base_map50": 0.5421,
+            "comp_map50": 0.5405,
+            "delta_map50": -0.0016,
+            "base_map5095": 0.2807,
+            "comp_map5095": 0.2805,
+            "delta_map5095": -0.0002
+          },
+          "bus": {
+            "class": "bus",
+            "base_map50": 0.6151,
+            "comp_map50": 0.6147,
+            "delta_map50": -0.0004,
+            "base_map5095": 0.4647,
+            "comp_map5095": 0.4652,
+            "delta_map5095": 0.0005
+          },
+          "truck": {
+            "class": "truck",
+            "base_map50": 0.3062,
+            "comp_map50": 0.3065,
+            "delta_map50": 0.0003,
+            "base_map5095": 0.1759,
+            "comp_map5095": 0.1756,
+            "delta_map5095": -0.0003
+          }
+        },
+        "worst_5_of_80_by_map50_delta": [
+          {
+            "class": "cat",
+            "base_map50": 0.8395,
+            "comp_map50": 0.8328,
+            "delta_map50": -0.0067,
+            "base_map5095": 0.579,
+            "comp_map5095": 0.5757,
+            "delta_map5095": -0.0033
+          },
+          {
+            "class": "giraffe",
+            "base_map50": 0.7782,
+            "comp_map50": 0.7729,
+            "delta_map50": -0.0053,
+            "base_map5095": 0.5059,
+            "comp_map5095": 0.5054,
+            "delta_map5095": -0.0005
+          },
+          {
+            "class": "oven",
+            "base_map50": 0.4544,
+            "comp_map50": 0.45,
+            "delta_map50": -0.0044,
+            "base_map5095": 0.2591,
+            "comp_map5095": 0.2579,
+            "delta_map5095": -0.0012
+          },
+          {
+            "class": "orange",
+            "base_map50": 0.258,
+            "comp_map50": 0.2544,
+            "delta_map50": -0.0036,
+            "base_map5095": 0.1649,
+            "comp_map5095": 0.1655,
+            "delta_map5095": 0.0006
+          },
+          {
+            "class": "cow",
+            "base_map50": 0.452,
+            "comp_map50": 0.449,
+            "delta_map50": -0.003,
+            "base_map5095": 0.2614,
+            "comp_map5095": 0.2614,
+            "delta_map5095": 0.0
+          }
+        ]
+      },
+      "all_80_classes": {
+        "person": {
+          "category_id": 1,
+          "map50": 0.5189,
+          "map5095": 0.298
+        },
+        "bicycle": {
+          "category_id": 2,
+          "map50": 0.2933,
+          "map5095": 0.1479
+        },
+        "car": {
+          "category_id": 3,
+          "map50": 0.2705,
+          "map5095": 0.1366
+        },
+        "motorcycle": {
+          "category_id": 4,
+          "map50": 0.5405,
+          "map5095": 0.2805
+        },
+        "airplane": {
+          "category_id": 5,
+          "map50": 0.7279,
+          "map5095": 0.4625
+        },
+        "bus": {
+          "category_id": 6,
+          "map50": 0.6147,
+          "map5095": 0.4652
+        },
+        "train": {
+          "category_id": 7,
+          "map50": 0.7807,
+          "map5095": 0.5396
+        },
+        "truck": {
+          "category_id": 8,
+          "map50": 0.3065,
+          "map5095": 0.1756
+        },
+        "boat": {
+          "category_id": 9,
+          "map50": 0.2112,
+          "map5095": 0.0957
+        },
+        "traffic light": {
+          "category_id": 10,
+          "map50": 0.1401,
+          "map5095": 0.0567
+        },
+        "fire hydrant": {
+          "category_id": 11,
+          "map50": 0.6049,
+          "map5095": 0.4208
+        },
+        "stop sign": {
+          "category_id": 13,
+          "map50": 0.5464,
+          "map5095": 0.4468
+        },
+        "parking meter": {
+          "category_id": 14,
+          "map50": 0.4032,
+          "map5095": 0.2577
+        },
+        "bench": {
+          "category_id": 15,
+          "map50": 0.214,
+          "map5095": 0.1189
+        },
+        "bird": {
+          "category_id": 16,
+          "map50": 0.2551,
+          "map5095": 0.1528
+        },
+        "cat": {
+          "category_id": 17,
+          "map50": 0.8328,
+          "map5095": 0.5757
+        },
+        "dog": {
+          "category_id": 18,
+          "map50": 0.6879,
+          "map5095": 0.4666
+        },
+        "horse": {
+          "category_id": 19,
+          "map50": 0.6212,
+          "map5095": 0.3935
+        },
+        "sheep": {
+          "category_id": 20,
+          "map50": 0.4211,
+          "map5095": 0.2343
+        },
+        "cow": {
+          "category_id": 21,
+          "map50": 0.449,
+          "map5095": 0.2614
+        },
+        "elephant": {
+          "category_id": 22,
+          "map50": 0.6956,
+          "map5095": 0.4224
+        },
+        "bear": {
+          "category_id": 23,
+          "map50": 0.7994,
+          "map5095": 0.5986
+        },
+        "zebra": {
+          "category_id": 24,
+          "map50": 0.7653,
+          "map5095": 0.4957
+        },
+        "giraffe": {
+          "category_id": 25,
+          "map50": 0.7729,
+          "map5095": 0.5054
+        },
+        "backpack": {
+          "category_id": 27,
+          "map50": 0.0732,
+          "map5095": 0.0312
+        },
+        "umbrella": {
+          "category_id": 28,
+          "map50": 0.3787,
+          "map5095": 0.2107
+        },
+        "handbag": {
+          "category_id": 31,
+          "map50": 0.044,
+          "map5095": 0.0173
+        },
+        "tie": {
+          "category_id": 32,
+          "map50": 0.2243,
+          "map5095": 0.1269
+        },
+        "suitcase": {
+          "category_id": 33,
+          "map50": 0.3261,
+          "map5095": 0.1823
+        },
+        "frisbee": {
+          "category_id": 34,
+          "map50": 0.4401,
+          "map5095": 0.2418
+        },
+        "skis": {
+          "category_id": 35,
+          "map50": 0.2148,
+          "map5095": 0.0876
+        },
+        "snowboard": {
+          "category_id": 36,
+          "map50": 0.314,
+          "map5095": 0.1583
+        },
+        "sports ball": {
+          "category_id": 37,
+          "map50": 0.2047,
+          "map5095": 0.1003
+        },
+        "kite": {
+          "category_id": 38,
+          "map50": 0.3354,
+          "map5095": 0.1637
+        },
+        "baseball bat": {
+          "category_id": 39,
+          "map50": 0.3022,
+          "map5095": 0.1093
+        },
+        "baseball glove": {
+          "category_id": 40,
+          "map50": 0.2311,
+          "map5095": 0.0985
+        },
+        "skateboard": {
+          "category_id": 41,
+          "map50": 0.4952,
+          "map5095": 0.2349
+        },
+        "surfboard": {
+          "category_id": 42,
+          "map50": 0.3936,
+          "map5095": 0.1923
+        },
+        "tennis racket": {
+          "category_id": 43,
+          "map50": 0.4768,
+          "map5095": 0.2279
+        },
+        "bottle": {
+          "category_id": 44,
+          "map50": 0.1628,
+          "map5095": 0.0847
+        },
+        "wine glass": {
+          "category_id": 46,
+          "map50": 0.1761,
+          "map5095": 0.0936
+        },
+        "cup": {
+          "category_id": 47,
+          "map50": 0.2344,
+          "map5095": 0.1382
+        },
+        "fork": {
+          "category_id": 48,
+          "map50": 0.2149,
+          "map5095": 0.1057
+        },
+        "knife": {
+          "category_id": 49,
+          "map50": 0.0536,
+          "map5095": 0.0252
+        },
+        "spoon": {
+          "category_id": 50,
+          "map50": 0.0626,
+          "map5095": 0.0292
+        },
+        "bowl": {
+          "category_id": 51,
+          "map50": 0.3352,
+          "map5095": 0.2106
+        },
+        "banana": {
+          "category_id": 52,
+          "map50": 0.267,
+          "map5095": 0.121
+        },
+        "apple": {
+          "category_id": 53,
+          "map50": 0.1326,
+          "map5095": 0.0832
+        },
+        "sandwich": {
+          "category_id": 54,
+          "map50": 0.3974,
+          "map5095": 0.2456
+        },
+        "orange": {
+          "category_id": 55,
+          "map50": 0.2544,
+          "map5095": 0.1655
+        },
+        "broccoli": {
+          "category_id": 56,
+          "map50": 0.2901,
+          "map5095": 0.1179
+        },
+        "carrot": {
+          "category_id": 57,
+          "map50": 0.1708,
+          "map5095": 0.073
+        },
+        "hot dog": {
+          "category_id": 58,
+          "map50": 0.3578,
+          "map5095": 0.2044
+        },
+        "pizza": {
+          "category_id": 59,
+          "map50": 0.5356,
+          "map5095": 0.3754
+        },
+        "donut": {
+          "category_id": 60,
+          "map50": 0.3095,
+          "map5095": 0.2018
+        },
+        "cake": {
+          "category_id": 61,
+          "map50": 0.319,
+          "map5095": 0.1846
+        },
+        "chair": {
+          "category_id": 62,
+          "map50": 0.2221,
+          "map5095": 0.1051
+        },
+        "couch": {
+          "category_id": 63,
+          "map50": 0.5715,
+          "map5095": 0.3509
+        },
+        "potted plant": {
+          "category_id": 64,
+          "map50": 0.236,
+          "map5095": 0.1048
+        },
+        "bed": {
+          "category_id": 65,
+          "map50": 0.6046,
+          "map5095": 0.3968
+        },
+        "dining table": {
+          "category_id": 67,
+          "map50": 0.3734,
+          "map5095": 0.2319
+        },
+        "toilet": {
+          "category_id": 70,
+          "map50": 0.7395,
+          "map5095": 0.4956
+        },
+        "tv": {
+          "category_id": 72,
+          "map50": 0.6182,
+          "map5095": 0.4027
+        },
+        "laptop": {
+          "category_id": 73,
+          "map50": 0.5921,
+          "map5095": 0.4155
+        },
+        "mouse": {
+          "category_id": 74,
+          "map50": 0.4262,
+          "map5095": 0.2336
+        },
+        "remote": {
+          "category_id": 75,
+          "map50": 0.1005,
+          "map5095": 0.0502
+        },
+        "keyboard": {
+          "category_id": 76,
+          "map50": 0.519,
+          "map5095": 0.3117
+        },
+        "cell phone": {
+          "category_id": 77,
+          "map50": 0.2509,
+          "map5095": 0.1363
+        },
+        "microwave": {
+          "category_id": 78,
+          "map50": 0.4414,
+          "map5095": 0.2993
+        },
+        "oven": {
+          "category_id": 79,
+          "map50": 0.45,
+          "map5095": 0.2579
+        },
+        "toaster": {
+          "category_id": 80,
+          "map50": 0.1914,
+          "map5095": 0.1241
+        },
+        "sink": {
+          "category_id": 81,
+          "map50": 0.4018,
+          "map5095": 0.2234
+        },
+        "refrigerator": {
+          "category_id": 82,
+          "map50": 0.579,
+          "map5095": 0.391
+        },
+        "book": {
+          "category_id": 84,
+          "map50": 0.0693,
+          "map5095": 0.023
+        },
+        "clock": {
+          "category_id": 85,
+          "map50": 0.4899,
+          "map5095": 0.2595
+        },
+        "vase": {
+          "category_id": 86,
+          "map50": 0.2541,
+          "map5095": 0.1487
+        },
+        "scissors": {
+          "category_id": 87,
+          "map50": 0.3273,
+          "map5095": 0.2054
+        },
+        "teddy bear": {
+          "category_id": 88,
+          "map50": 0.5437,
+          "map5095": 0.3225
+        },
+        "hair drier": {
+          "category_id": 89,
+          "map50": 0.0,
+          "map5095": 0.0
+        },
+        "toothbrush": {
+          "category_id": 90,
+          "map50": 0.1614,
+          "map5095": 0.0698
+        }
+      }
+    }
+  }
+}

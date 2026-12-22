@@ -1,0 +1,116 @@
+{
+  "profile": "stock",
+  "benchmark_image": "bus.jpg",
+  "geometry": "Matched 640x640 canonical square",
+  "ae_trained_checkpoint": "weights/ae_v3/ae_task_d1_r05.pt",
+  "ae_norm_stats": "weights/ae_v3/ae_task_d1_r05_norm_stats.pt",
+  "ae_pkt_kib": 256.18,
+  "idle_power_w": 1.659,
+  "temp_start_c": 41.7,
+  "sfp_6bpc_zstd_anchor": {
+    "trials": [
+      {
+        "trial": 1,
+        "frames": 168,
+        "samples": 173,
+        "duration_s": 30.146,
+        "mean_ms": 179.44,
+        "mean_power_w": 4.312,
+        "dyn_j_per_frame": 0.476
+      },
+      {
+        "trial": 2,
+        "frames": 167,
+        "samples": 172,
+        "duration_s": 30.038,
+        "mean_ms": 179.87,
+        "mean_power_w": 4.539,
+        "dyn_j_per_frame": 0.518
+      },
+      {
+        "trial": 3,
+        "frames": 167,
+        "samples": 172,
+        "duration_s": 30.003,
+        "mean_ms": 179.66,
+        "mean_power_w": 4.47,
+        "dyn_j_per_frame": 0.5049
+      }
+    ],
+    "mean_ms": 179.66,
+    "mean_power_w": 4.44,
+    "mean_dyn_j": 0.4996,
+    "sd_dyn_j": 0.0215
+  },
+  "learned_ae_d1_trained": {
+    "trials": [
+      {
+        "trial": 1,
+        "frames": 178,
+        "samples": 173,
+        "duration_s": 30.128,
+        "mean_ms": 169.26,
+        "mean_power_w": 4.733,
+        "dyn_j_per_frame": 0.5203
+      },
+      {
+        "trial": 2,
+        "frames": 178,
+        "samples": 173,
+        "duration_s": 30.151,
+        "mean_ms": 169.39,
+        "mean_power_w": 4.647,
+        "dyn_j_per_frame": 0.506
+      },
+      {
+        "trial": 3,
+        "frames": 178,
+        "samples": 173,
+        "duration_s": 30.159,
+        "mean_ms": 169.43,
+        "mean_power_w": 4.579,
+        "dyn_j_per_frame": 0.4946
+      }
+    ],
+    "mean_ms": 169.36,
+    "mean_power_w": 4.653,
+    "mean_dyn_j": 0.507,
+    "sd_dyn_j": 0.0129
+  },
+  "jpeg_q85": {
+    "trials": [
+      {
+        "trial": 1,
+        "frames": 11469,
+        "samples": 173,
+        "duration_s": 30.0,
+        "mean_ms": 2.62,
+        "mean_power_w": 3.183,
+        "dyn_j_per_frame": 0.004
+      },
+      {
+        "trial": 2,
+        "frames": 11469,
+        "samples": 173,
+        "duration_s": 30.001,
+        "mean_ms": 2.62,
+        "mean_power_w": 3.185,
+        "dyn_j_per_frame": 0.004
+      },
+      {
+        "trial": 3,
+        "frames": 11471,
+        "samples": 173,
+        "duration_s": 30.0,
+        "mean_ms": 2.62,
+        "mean_power_w": 3.187,
+        "dyn_j_per_frame": 0.004
+      }
+    ],
+    "mean_ms": 2.62,
+    "mean_power_w": 3.185,
+    "mean_dyn_j": 0.004,
+    "sd_dyn_j": 0.0
+  },
+  "temp_end_c": 48.3
+}

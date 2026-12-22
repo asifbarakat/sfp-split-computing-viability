@@ -1,0 +1,7 @@
+profile,method,old_ms,new_ms,old_J,new_J,sd_J,samples_min,idle_W
+stock,sfp_6bpc_zstd_anchor,173.48,179.66,0.5198,0.4996,0.0215,172,1.659
+stock,learned_ae_d1_trained,165.29,169.36,0.5371,0.507,0.0129,173,1.659
+stock,jpeg_q85,,2.62,,0.004,0.0,173,1.659
+throttled,sfp_6bpc_zstd_anchor,286.93,291.77,0.3032,0.311,0.0214,171,1.68
+throttled,learned_ae_d1_trained,280.08,283.19,0.342,0.3124,0.0244,170,1.68
+throttled,jpeg_q85,,4.2,,0.0019,0.0,171,1.68

@@ -1,0 +1,39 @@
+{
+  "tag": "iot_1mbit_loss2",
+  "tls13": false,
+  "tls_handshake_ms": 0.0,
+  "paths": {
+    "full_edge_json": {
+      "bytes": 140,
+      "kib": 0.14,
+      "tx_plus_srv_mean_ms": 85.03,
+      "tx_plus_srv_p95_ms": 94.24,
+      "srv_mean_ms": 0.15,
+      "net_tx_mean_ms": 84.87
+    },
+    "jpeg_q75": {
+      "bytes": 81734,
+      "kib": 79.82,
+      "tx_plus_srv_mean_ms": 886.02,
+      "tx_plus_srv_p95_ms": 982.29,
+      "srv_mean_ms": 55.38,
+      "net_tx_mean_ms": 830.63
+    },
+    "sfp_6bpc_zstd": {
+      "bytes": 380927,
+      "kib": 372.0,
+      "tx_plus_srv_mean_ms": 3727.3,
+      "tx_plus_srv_p95_ms": 4476.51,
+      "srv_mean_ms": 33.87,
+      "net_tx_mean_ms": 3693.43
+    },
+    "sfp_dense_int8": {
+      "bytes": 716857,
+      "kib": 700.06,
+      "tx_plus_srv_mean_ms": 7196.51,
+      "tx_plus_srv_p95_ms": 8765.9,
+      "srv_mean_ms": 32.68,
+      "net_tx_mean_ms": 7163.82
+    }
+  }
+}

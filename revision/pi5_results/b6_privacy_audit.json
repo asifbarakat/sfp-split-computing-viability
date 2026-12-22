@@ -1,0 +1,288 @@
+{
+  "device": "cuda",
+  "img_sz": 320,
+  "n_train": 5000,
+  "n_eval_coco": 200,
+  "n_eval_visdrone": 100,
+  "face_backend": "facenet_mtcnn_vggface2",
+  "coco_val2017": {
+    "fp32": {
+      "atk1_l1": {
+        "psnr_db": 22.08,
+        "ssim": 0.7048,
+        "vgg_perceptual_l1": 0.9081,
+        "yolov8m_object_f1_pct": 53.48,
+        "face_detect_recovery_pct": 14.7,
+        "face_n_total": 68,
+        "face_cos_large_gt64": 0.402,
+        "face_cos_med_32_64": 0.169,
+        "face_cos_small_lt32": 0.256
+      },
+      "atk2_vgg_ssim": {
+        "psnr_db": 23.37,
+        "ssim": 0.7605,
+        "vgg_perceptual_l1": 0.6271,
+        "yolov8m_object_f1_pct": 77.03,
+        "face_detect_recovery_pct": 39.7,
+        "face_n_total": 68,
+        "face_cos_large_gt64": 0.701,
+        "face_cos_med_32_64": 0.417,
+        "face_cos_small_lt32": 0.312
+      },
+      "atk3_wb_tv": {
+        "psnr_db": 22.75,
+        "ssim": 0.6322,
+        "vgg_perceptual_l1": 0.733,
+        "yolov8m_object_f1_pct": 78.74,
+        "face_detect_recovery_pct": 47.1,
+        "face_n_total": 68,
+        "face_cos_large_gt64": 0.792,
+        "face_cos_med_32_64": 0.478,
+        "face_cos_small_lt32": 0.333
+      }
+    },
+    "dense_int8": {
+      "atk1_l1": {
+        "psnr_db": 22.08,
+        "ssim": 0.7047,
+        "vgg_perceptual_l1": 0.9082,
+        "yolov8m_object_f1_pct": 54.31,
+        "face_detect_recovery_pct": 17.6,
+        "face_n_total": 68,
+        "face_cos_large_gt64": 0.401,
+        "face_cos_med_32_64": 0.169,
+        "face_cos_small_lt32": 0.256
+      },
+      "atk2_vgg_ssim": {
+        "psnr_db": 23.37,
+        "ssim": 0.7604,
+        "vgg_perceptual_l1": 0.6272,
+        "yolov8m_object_f1_pct": 77.24,
+        "face_detect_recovery_pct": 38.2,
+        "face_n_total": 68,
+        "face_cos_large_gt64": 0.705,
+        "face_cos_med_32_64": 0.419,
+        "face_cos_small_lt32": 0.311
+      },
+      "atk3_wb_tv": {
+        "psnr_db": 22.73,
+        "ssim": 0.6313,
+        "vgg_perceptual_l1": 0.7352,
+        "yolov8m_object_f1_pct": 79.23,
+        "face_detect_recovery_pct": 47.1,
+        "face_n_total": 68,
+        "face_cos_large_gt64": 0.805,
+        "face_cos_med_32_64": 0.478,
+        "face_cos_small_lt32": 0.349
+      }
+    },
+    "6bpc": {
+      "atk1_l1": {
+        "psnr_db": 22.08,
+        "ssim": 0.7046,
+        "vgg_perceptual_l1": 0.9085,
+        "yolov8m_object_f1_pct": 54.25,
+        "face_detect_recovery_pct": 19.1,
+        "face_n_total": 68,
+        "face_cos_large_gt64": 0.395,
+        "face_cos_med_32_64": 0.168,
+        "face_cos_small_lt32": 0.256
+      },
+      "atk2_vgg_ssim": {
+        "psnr_db": 23.36,
+        "ssim": 0.7603,
+        "vgg_perceptual_l1": 0.6274,
+        "yolov8m_object_f1_pct": 77.14,
+        "face_detect_recovery_pct": 39.7,
+        "face_n_total": 68,
+        "face_cos_large_gt64": 0.698,
+        "face_cos_med_32_64": 0.421,
+        "face_cos_small_lt32": 0.308
+      },
+      "atk3_wb_tv": {
+        "psnr_db": 22.71,
+        "ssim": 0.6286,
+        "vgg_perceptual_l1": 0.7383,
+        "yolov8m_object_f1_pct": 78.99,
+        "face_detect_recovery_pct": 51.5,
+        "face_n_total": 68,
+        "face_cos_large_gt64": 0.784,
+        "face_cos_med_32_64": 0.465,
+        "face_cos_small_lt32": 0.359
+      }
+    }
+  },
+  "visdrone_test_dev": {
+    "fp32": {
+      "atk1_l1": {
+        "psnr_db": 22.62,
+        "ssim": 0.7347,
+        "vgg_perceptual_l1": 0.818,
+        "yolov8m_object_f1_pct": 10.13,
+        "face_detect_recovery_pct": 0.0,
+        "face_n_total": 4,
+        "face_cos_large_gt64": 0.674,
+        "face_cos_med_32_64": 0.311,
+        "face_cos_small_lt32": 0.193
+      },
+      "atk2_vgg_ssim": {
+        "psnr_db": 23.57,
+        "ssim": 0.7754,
+        "vgg_perceptual_l1": 0.5959,
+        "yolov8m_object_f1_pct": 45.44,
+        "face_detect_recovery_pct": 0.0,
+        "face_n_total": 4,
+        "face_cos_large_gt64": 0.953,
+        "face_cos_med_32_64": 0.583,
+        "face_cos_small_lt32": 0.782
+      },
+      "atk3_wb_tv": {
+        "psnr_db": 22.46,
+        "ssim": 0.5389,
+        "vgg_perceptual_l1": 0.7748,
+        "yolov8m_object_f1_pct": 50.59,
+        "face_detect_recovery_pct": 0.0,
+        "face_n_total": 4,
+        "face_cos_large_gt64": 0.676,
+        "face_cos_med_32_64": 0.692,
+        "face_cos_small_lt32": 0.812
+      }
+    },
+    "dense_int8": {
+      "atk1_l1": {
+        "psnr_db": 22.62,
+        "ssim": 0.7346,
+        "vgg_perceptual_l1": 0.818,
+        "yolov8m_object_f1_pct": 9.89,
+        "face_detect_recovery_pct": 0.0,
+        "face_n_total": 4,
+        "face_cos_large_gt64": 0.673,
+        "face_cos_med_32_64": 0.321,
+        "face_cos_small_lt32": 0.192
+      },
+      "atk2_vgg_ssim": {
+        "psnr_db": 23.57,
+        "ssim": 0.7753,
+        "vgg_perceptual_l1": 0.596,
+        "yolov8m_object_f1_pct": 45.66,
+        "face_detect_recovery_pct": 0.0,
+        "face_n_total": 4,
+        "face_cos_large_gt64": 0.953,
+        "face_cos_med_32_64": 0.584,
+        "face_cos_small_lt32": 0.772
+      },
+      "atk3_wb_tv": {
+        "psnr_db": 22.46,
+        "ssim": 0.5368,
+        "vgg_perceptual_l1": 0.7772,
+        "yolov8m_object_f1_pct": 48.23,
+        "face_detect_recovery_pct": 0.0,
+        "face_n_total": 4,
+        "face_cos_large_gt64": 0.731,
+        "face_cos_med_32_64": 0.672,
+        "face_cos_small_lt32": 0.861
+      }
+    },
+    "6bpc": {
+      "atk1_l1": {
+        "psnr_db": 22.61,
+        "ssim": 0.7346,
+        "vgg_perceptual_l1": 0.8182,
+        "yolov8m_object_f1_pct": 10.04,
+        "face_detect_recovery_pct": 0.0,
+        "face_n_total": 4,
+        "face_cos_large_gt64": 0.671,
+        "face_cos_med_32_64": 0.316,
+        "face_cos_small_lt32": 0.191
+      },
+      "atk2_vgg_ssim": {
+        "psnr_db": 23.56,
+        "ssim": 0.7752,
+        "vgg_perceptual_l1": 0.5961,
+        "yolov8m_object_f1_pct": 45.64,
+        "face_detect_recovery_pct": 0.0,
+        "face_n_total": 4,
+        "face_cos_large_gt64": 0.952,
+        "face_cos_med_32_64": 0.582,
+        "face_cos_small_lt32": 0.778
+      },
+      "atk3_wb_tv": {
+        "psnr_db": 22.43,
+        "ssim": 0.5331,
+        "vgg_perceptual_l1": 0.7802,
+        "yolov8m_object_f1_pct": 48.75,
+        "face_detect_recovery_pct": 0.0,
+        "face_n_total": 4,
+        "face_cos_large_gt64": 0.657,
+        "face_cos_med_32_64": 0.688,
+        "face_cos_small_lt32": 0.695
+      }
+    }
+  },
+  "ocr_plate_probe": {
+    "ocr_engine": "rapidocr_onnxruntime",
+    "scales": {
+      "small_14px": {
+        "fp32": {
+          "mean_plate_ssim": 0.8337,
+          "char_recovery_or_ncc": 0.0714,
+          "exact_plate_match_orig": "6/6",
+          "exact_plate_match_wb_tv": "0/6"
+        },
+        "dense_int8": {
+          "mean_plate_ssim": 0.8489,
+          "char_recovery_or_ncc": 0.0952,
+          "exact_plate_match_orig": "6/6",
+          "exact_plate_match_wb_tv": "0/6"
+        },
+        "6bpc": {
+          "mean_plate_ssim": 0.8514,
+          "char_recovery_or_ncc": 0.0714,
+          "exact_plate_match_orig": "6/6",
+          "exact_plate_match_wb_tv": "0/6"
+        }
+      },
+      "medium_26px": {
+        "fp32": {
+          "mean_plate_ssim": 0.8461,
+          "char_recovery_or_ncc": 0.881,
+          "exact_plate_match_orig": "6/6",
+          "exact_plate_match_wb_tv": "3/6"
+        },
+        "dense_int8": {
+          "mean_plate_ssim": 0.8527,
+          "char_recovery_or_ncc": 0.9048,
+          "exact_plate_match_orig": "6/6",
+          "exact_plate_match_wb_tv": "3/6"
+        },
+        "6bpc": {
+          "mean_plate_ssim": 0.8473,
+          "char_recovery_or_ncc": 0.9048,
+          "exact_plate_match_orig": "6/6",
+          "exact_plate_match_wb_tv": "3/6"
+        }
+      },
+      "large_46px": {
+        "fp32": {
+          "mean_plate_ssim": 0.8609,
+          "char_recovery_or_ncc": 0.9762,
+          "exact_plate_match_orig": "5/6",
+          "exact_plate_match_wb_tv": "5/6"
+        },
+        "dense_int8": {
+          "mean_plate_ssim": 0.864,
+          "char_recovery_or_ncc": 0.9762,
+          "exact_plate_match_orig": "5/6",
+          "exact_plate_match_wb_tv": "5/6"
+        },
+        "6bpc": {
+          "mean_plate_ssim": 0.8556,
+          "char_recovery_or_ncc": 0.9762,
+          "exact_plate_match_orig": "5/6",
+          "exact_plate_match_wb_tv": "5/6"
+        }
+      }
+    }
+  },
+  "elapsed_seconds": 3787.2
+}

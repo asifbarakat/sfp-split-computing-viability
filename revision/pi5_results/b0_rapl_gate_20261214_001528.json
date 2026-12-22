@@ -1,0 +1,94 @@
+{
+  "driver": "Microsoft PPM (EMI v2)",
+  "channels": [
+    "RAPL_Package0_PKG",
+    "RAPL_Package0_DRAM",
+    "RAPL_Package0_PP0",
+    "RAPL_Package0_PP1"
+  ],
+  "hvci_enabled": 1,
+  "power_status": {
+    "ac_online": true,
+    "ac_line_status_raw": 1,
+    "battery_pct": 96
+  },
+  "torch_version": "2.6.0+cu124",
+  "torch_num_threads": 8,
+  "gate_a": {
+    "pass": true,
+    "strict_monotonic": true,
+    "min_dE_pWh": 283734722,
+    "max_dE_pWh": 2120902222
+  },
+  "gate_b": {
+    "pass": false,
+    "total_idle_s": 60.006,
+    "mean_idle_pkg_w": 20.4097,
+    "windows_5s_w": [
+      28.7697,
+      18.7481,
+      29.2459,
+      19.2696,
+      18.5086,
+      18.7761,
+      18.2878,
+      18.3587,
+      18.1325,
+      18.9981,
+      18.1205,
+      19.7012
+    ],
+    "sd_5s_w": 4.0446,
+    "cv_5s_pct": 19.817,
+    "windows_10s_w": [
+      23.7589,
+      24.258,
+      18.6423,
+      18.3233,
+      18.5653,
+      18.9108
+    ],
+    "sd_10s_w": 2.7983,
+    "cv_10s_pct": 13.71
+  },
+  "gate_c": {
+    "pass": false,
+    "trials": [
+      {
+        "trial": 1,
+        "frames": 365,
+        "duration_s": 30.0737,
+        "latency_ms_per_frame": 82.39,
+        "mean_pkg_power_w": 31.445,
+        "mean_pp0_power_w": 23.841,
+        "total_j_per_frame": 2.5909,
+        "idle_subtracted_j_per_frame": 0.9093
+      },
+      {
+        "trial": 2,
+        "frames": 341,
+        "duration_s": 30.0477,
+        "latency_ms_per_frame": 88.12,
+        "mean_pkg_power_w": 24.784,
+        "mean_pp0_power_w": 17.242,
+        "total_j_per_frame": 2.1839,
+        "idle_subtracted_j_per_frame": 0.3855
+      },
+      {
+        "trial": 3,
+        "frames": 336,
+        "duration_s": 30.065,
+        "latency_ms_per_frame": 89.48,
+        "mean_pkg_power_w": 25.172,
+        "mean_pp0_power_w": 17.576,
+        "total_j_per_frame": 2.2524,
+        "idle_subtracted_j_per_frame": 0.4261
+      }
+    ],
+    "mean_idle_subtracted_j_per_frame": 0.5736,
+    "sd_idle_subtracted_j_per_frame": 0.2914,
+    "cv_pct": 50.8,
+    "max_abs_dev_from_mean_pct": 58.516
+  },
+  "overall_pass": false
+}

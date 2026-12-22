@@ -1,0 +1,39 @@
+{
+  "tag": "bw_1mbit",
+  "tls13": false,
+  "tls_handshake_ms": 0.0,
+  "paths": {
+    "full_edge_json": {
+      "bytes": 140,
+      "kib": 0.14,
+      "tx_plus_srv_mean_ms": 32.95,
+      "tx_plus_srv_p95_ms": 38.63,
+      "srv_mean_ms": 0.16,
+      "net_tx_mean_ms": 32.79
+    },
+    "jpeg_q75": {
+      "bytes": 81734,
+      "kib": 79.82,
+      "tx_plus_srv_mean_ms": 774.42,
+      "tx_plus_srv_p95_ms": 788.23,
+      "srv_mean_ms": 54.53,
+      "net_tx_mean_ms": 719.9
+    },
+    "sfp_6bpc_zstd": {
+      "bytes": 380927,
+      "kib": 372.0,
+      "tx_plus_srv_mean_ms": 3269.04,
+      "tx_plus_srv_p95_ms": 3347.02,
+      "srv_mean_ms": 33.53,
+      "net_tx_mean_ms": 3235.51
+    },
+    "sfp_dense_int8": {
+      "bytes": 716857,
+      "kib": 700.06,
+      "tx_plus_srv_mean_ms": 6063.66,
+      "tx_plus_srv_p95_ms": 6070.42,
+      "srv_mean_ms": 32.75,
+      "net_tx_mean_ms": 6030.91
+    }
+  }
+}

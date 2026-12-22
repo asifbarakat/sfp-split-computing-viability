@@ -1,0 +1,52 @@
+{
+  "pipeline": "eval_core.py SFP-6bPC (tau=0.05, zero oracle mask, LetterBox 640)",
+  "n_images": 5000,
+  "fp32_baseline": {
+    "map5095": 0.3669,
+    "map50": 0.5172,
+    "ap_s": 0.1785
+  },
+  "snr_curve": [
+    {
+      "snr_db": 100,
+      "channel_quality": "Noise-free (SFP-6bPC)",
+      "map50": 0.5171,
+      "map5095": 0.3668,
+      "ap_s": 0.1771,
+      "delta_map50_vs_fp32": -0.0001
+    },
+    {
+      "snr_db": 20,
+      "channel_quality": "Good Wi-Fi",
+      "map50": 0.5163,
+      "map5095": 0.3661,
+      "ap_s": 0.1785,
+      "delta_map50_vs_fp32": -0.0009
+    },
+    {
+      "snr_db": 15,
+      "channel_quality": "Degraded IoT",
+      "map50": 0.5142,
+      "map5095": 0.3645,
+      "ap_s": 0.1771,
+      "delta_map50_vs_fp32": -0.003
+    },
+    {
+      "snr_db": 10,
+      "channel_quality": "Heavy static",
+      "map50": 0.5141,
+      "map5095": 0.363,
+      "ap_s": 0.1783,
+      "delta_map50_vs_fp32": -0.0031
+    },
+    {
+      "snr_db": 5,
+      "channel_quality": "Broken network",
+      "map50": 0.4981,
+      "map5095": 0.3484,
+      "ap_s": 0.155,
+      "delta_map50_vs_fp32": -0.0191
+    }
+  ],
+  "elapsed_seconds": 2280.6
+}

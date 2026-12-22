@@ -2,7 +2,18 @@
 
 A training-free split-feasibility screen for feature transmission in CPU-only IoT surveillance
 
-## Start here for the revised evaluation
+## Verify the hardware results
+
+The [hardware guide](revision/hardware/README.md) covers the Ubuntu server and Raspberry Pi 5 campaigns, including overloads, earlier measurements, RAPL energy, PMIC energy, TLS and kernel outages. From the repository root, use Python 3.12 without optimization. These two commands need only the standard library and read saved measurements.
+
+    python revision/hardware/audit.py
+    python revision/regenerate_tables.py
+
+Browse the [trial records](revision/evidence/fleet-trials.csv), [fleet summary](revision/evidence/fleet.csv), [matched energy](revision/evidence/matched_energy.csv) and [sustained measurement log](revision/pi5_results/b5_ubuntu_multicam_fine.json). The [revision guide](revision/README.md) maps the remaining experiments and offline analyses.
+
+With eight workers and 32 streams, SFP reduced server p95 latency by 53.3% and server dynamic energy per frame by 26.0% versus JPEG Q75. Including stock Pi compute increased the combined estimate by 25.5%, excluding radio transmission. At 64 streams, SFP missed the deadline in all three sustained trials. The exact eight-worker capacity remains unresolved.
+
+## Check the matched evaluation and bootstrap
 
 Use the [revision directory](revision/) for the matched COCO and VisDrone experiments and paired bootstrap. Download the directory with its subfolders intact. From the repository root, run these commands with Python 3.12 in a fresh environment.
 
@@ -29,7 +40,7 @@ On VisDrone test-dev, 6-bit SFP exceeds the frozen autoencoder by 2.808 AP50 per
 
 ## Historical files and scope
 
-The original scripts, requirements, logs and glossary outside revision/ document the earlier implementation. They use different settings and include an experimental pickle transport. Keep that prototype offline. Use the [historical instructions](LEGACY.md) only to interpret the earlier experiments. The revised release covers matched accuracy, packet sizes and paired uncertainty. It does not include the complete revised hardware campaign or its acquisition environment.
+The original scripts, requirements, logs and glossary outside revision/ document the earlier implementation. They use different settings and include an experimental pickle transport. Keep that prototype offline. Use the [historical instructions](LEGACY.md) only to interpret the earlier experiments. The revision directory contains the measurement evidence and analysis source. Model weights, installation bundles, private session notes and datasets required for fresh inference are external to this release.
 
 ## License
 

@@ -1,0 +1,666 @@
+{
+  "device": "cuda",
+  "elapsed_seconds": 227.5,
+  "part_a_tau_sweep_train2017": {
+    "dataset": "COCO train2017 subset (n=500, seed=42, 0% val2017 overlap)",
+    "n_images": 500,
+    "rows": [
+      {
+        "tau": 0.0,
+        "avg_sparsity_pct": 0.0,
+        "layer_sparsity_pct": {
+          "4": 0.0,
+          "6": 0.0,
+          "9": 0.0
+        },
+        "mean_dets": 5.31,
+        "std_dets": 4.78,
+        "mean_conf": 0.651,
+        "micro_precision_pct": 99.66,
+        "micro_recall_pct": 99.62,
+        "micro_f1_pct": 99.64,
+        "fidelity_pct": 99.38,
+        "fidelity_sym_pct": 99.29,
+        "status": "Safe"
+      },
+      {
+        "tau": 0.01,
+        "avg_sparsity_pct": 1.42,
+        "layer_sparsity_pct": {
+          "4": 1.53,
+          "6": 1.46,
+          "9": 0.91
+        },
+        "mean_dets": 5.31,
+        "std_dets": 4.78,
+        "mean_conf": 0.651,
+        "micro_precision_pct": 99.7,
+        "micro_recall_pct": 99.66,
+        "micro_f1_pct": 99.68,
+        "fidelity_pct": 99.39,
+        "fidelity_sym_pct": 99.34,
+        "status": "Safe"
+      },
+      {
+        "tau": 0.03,
+        "avg_sparsity_pct": 4.34,
+        "layer_sparsity_pct": {
+          "4": 4.63,
+          "6": 4.41,
+          "9": 3.05
+        },
+        "mean_dets": 5.3,
+        "std_dets": 4.78,
+        "mean_conf": 0.651,
+        "micro_precision_pct": 99.66,
+        "micro_recall_pct": 99.47,
+        "micro_f1_pct": 99.57,
+        "fidelity_pct": 99.21,
+        "fidelity_sym_pct": 99.15,
+        "status": "Safe"
+      },
+      {
+        "tau": 0.05,
+        "avg_sparsity_pct": 7.38,
+        "layer_sparsity_pct": {
+          "4": 7.79,
+          "6": 7.43,
+          "9": 5.63
+        },
+        "mean_dets": 5.3,
+        "std_dets": 4.77,
+        "mean_conf": 0.65,
+        "micro_precision_pct": 99.32,
+        "micro_recall_pct": 99.1,
+        "micro_f1_pct": 99.21,
+        "fidelity_pct": 98.83,
+        "fidelity_sym_pct": 98.68,
+        "status": "Safe (deployed)"
+      },
+      {
+        "tau": 0.07,
+        "avg_sparsity_pct": 10.54,
+        "layer_sparsity_pct": {
+          "4": 11.0,
+          "6": 10.56,
+          "9": 8.68
+        },
+        "mean_dets": 5.29,
+        "std_dets": 4.78,
+        "mean_conf": 0.651,
+        "micro_precision_pct": 98.87,
+        "micro_recall_pct": 98.42,
+        "micro_f1_pct": 98.64,
+        "fidelity_pct": 98.03,
+        "fidelity_sym_pct": 97.84,
+        "status": "Safe"
+      },
+      {
+        "tau": 0.1,
+        "avg_sparsity_pct": 15.6,
+        "layer_sparsity_pct": {
+          "4": 15.99,
+          "6": 15.55,
+          "9": 14.16
+        },
+        "mean_dets": 5.25,
+        "std_dets": 4.71,
+        "mean_conf": 0.651,
+        "micro_precision_pct": 98.32,
+        "micro_recall_pct": 97.14,
+        "micro_f1_pct": 97.73,
+        "fidelity_pct": 96.48,
+        "fidelity_sym_pct": 96.22,
+        "status": "Safe"
+      },
+      {
+        "tau": 0.15,
+        "avg_sparsity_pct": 25.09,
+        "layer_sparsity_pct": {
+          "4": 24.96,
+          "6": 25.1,
+          "9": 25.6
+        },
+        "mean_dets": 5.12,
+        "std_dets": 4.63,
+        "mean_conf": 0.654,
+        "micro_precision_pct": 96.76,
+        "micro_recall_pct": 93.15,
+        "micro_f1_pct": 94.92,
+        "fidelity_pct": 91.37,
+        "fidelity_sym_pct": 91.25,
+        "status": "Marginal"
+      },
+      {
+        "tau": 0.2,
+        "avg_sparsity_pct": 36.36,
+        "layer_sparsity_pct": {
+          "4": 34.98,
+          "6": 37.18,
+          "9": 40.22
+        },
+        "mean_dets": 4.72,
+        "std_dets": 4.26,
+        "mean_conf": 0.656,
+        "micro_precision_pct": 95.3,
+        "micro_recall_pct": 84.72,
+        "micro_f1_pct": 89.7,
+        "fidelity_pct": 81.56,
+        "fidelity_sym_pct": 82.32,
+        "status": "Marginal"
+      },
+      {
+        "tau": 0.3,
+        "avg_sparsity_pct": 74.44,
+        "layer_sparsity_pct": {
+          "4": 66.02,
+          "6": 82.42,
+          "9": 92.19
+        },
+        "mean_dets": 1.4,
+        "std_dets": 1.45,
+        "mean_conf": 0.512,
+        "micro_precision_pct": 95.57,
+        "micro_recall_pct": 25.18,
+        "micro_f1_pct": 39.86,
+        "fidelity_pct": 29.1,
+        "fidelity_sym_pct": 32.03,
+        "status": "Failure"
+      },
+      {
+        "tau": 0.5,
+        "avg_sparsity_pct": 82.24,
+        "layer_sparsity_pct": {
+          "4": 75.49,
+          "6": 89.34,
+          "9": 95.08
+        },
+        "mean_dets": 1.11,
+        "std_dets": 1.27,
+        "mean_conf": 0.5,
+        "micro_precision_pct": 96.02,
+        "micro_recall_pct": 19.98,
+        "micro_f1_pct": 33.08,
+        "fidelity_pct": 23.33,
+        "fidelity_sym_pct": 25.99,
+        "status": "Failure"
+      }
+    ]
+  },
+  "part_b_int8_resilience_n50": {
+    "dataset": "COCO val2017 (n=50, seed=42)",
+    "models": [
+      {
+        "model": "YOLOv8n",
+        "n_images": 50,
+        "dense_int8": {
+          "mean_wire_kib": 521.6,
+          "micro_f1_pct": 98.77,
+          "fidelity_pct": 97.74,
+          "fidelity_sym_pct": 97.85,
+          "mean_conf_delta": 0.0028
+        },
+        "sfp_6bpc_zstd": {
+          "mean_wire_kib": 298.1,
+          "micro_f1_pct": 98.59,
+          "fidelity_pct": 97.68,
+          "fidelity_sym_pct": 97.96,
+          "mean_conf_delta": 0.0032
+        }
+      },
+      {
+        "model": "YOLOv5nu [4,6,10]",
+        "n_images": 50,
+        "dense_int8": {
+          "mean_wire_kib": 484.3,
+          "micro_f1_pct": 99.2,
+          "fidelity_pct": 99.39,
+          "fidelity_sym_pct": 99.25,
+          "mean_conf_delta": 0.0016
+        },
+        "sfp_6bpc_zstd": {
+          "mean_wire_kib": 272.7,
+          "micro_f1_pct": 98.6,
+          "fidelity_pct": 98.89,
+          "fidelity_sym_pct": 98.05,
+          "mean_conf_delta": 0.0036
+        }
+      },
+      {
+        "model": "YOLO11n",
+        "n_images": 50,
+        "dense_int8": {
+          "mean_wire_kib": 819.6,
+          "micro_f1_pct": 98.77,
+          "fidelity_pct": 98.98,
+          "fidelity_sym_pct": 98.77,
+          "mean_conf_delta": 0.0032
+        },
+        "sfp_6bpc_zstd": {
+          "mean_wire_kib": 412.0,
+          "micro_f1_pct": 98.6,
+          "fidelity_pct": 98.98,
+          "fidelity_sym_pct": 98.81,
+          "mean_conf_delta": 0.0033
+        }
+      },
+      {
+        "model": "YOLO26n",
+        "n_images": 50,
+        "dense_int8": {
+          "mean_wire_kib": 819.6,
+          "micro_f1_pct": 98.99,
+          "fidelity_pct": 99.15,
+          "fidelity_sym_pct": 99.0,
+          "mean_conf_delta": 0.0028
+        },
+        "sfp_6bpc_zstd": {
+          "mean_wire_kib": 416.2,
+          "micro_f1_pct": 98.79,
+          "fidelity_pct": 98.99,
+          "fidelity_sym_pct": 98.8,
+          "mean_conf_delta": 0.0034
+        }
+      },
+      {
+        "model": "EfficientDet-D0 (512)",
+        "n_images": 50,
+        "dense_int8": {
+          "mean_wire_kib": 352.1,
+          "micro_f1_pct": 99.84,
+          "fidelity_pct": 99.92,
+          "fidelity_sym_pct": 99.61,
+          "mean_conf_delta": 0.0004
+        },
+        "sfp_6bpc_zstd": {
+          "mean_wire_kib": 208.3,
+          "micro_f1_pct": 99.68,
+          "fidelity_pct": 99.86,
+          "fidelity_sym_pct": 99.34,
+          "mean_conf_delta": 0.0007
+        }
+      },
+      {
+        "model": "Faster R-CNN-MNv3 (nat.800)",
+        "n_images": 50,
+        "dense_int8": {
+          "mean_wire_kib": 951.9,
+          "micro_f1_pct": 99.43,
+          "fidelity_pct": 99.36,
+          "fidelity_sym_pct": 99.38,
+          "mean_conf_delta": 0.0021
+        },
+        "sfp_6bpc_zstd": {
+          "mean_wire_kib": 456.2,
+          "micro_f1_pct": 98.96,
+          "fidelity_pct": 98.61,
+          "fidelity_sym_pct": 98.77,
+          "mean_conf_delta": 0.0027
+        }
+      }
+    ]
+  },
+  "part_c_layer_ablation_n100": {
+    "dataset": "COCO val2017 (n=100, seed=42, uniform tau=0.05 + nudged INT8)",
+    "scenarios": [
+      {
+        "scenario": "All Layers (4, 6, 9)",
+        "mean_dets": 5.74,
+        "micro_precision_pct": 99.3,
+        "micro_recall_pct": 98.28,
+        "micro_f1_pct": 98.79,
+        "fidelity_sym_pct": 97.86,
+        "fidelity_sym_sd": 5.31,
+        "any_dets_pct": 98.0,
+        "status": "Baseline"
+      },
+      {
+        "scenario": "Without Layer 4",
+        "mean_dets": 2.6,
+        "micro_precision_pct": 96.54,
+        "micro_recall_pct": 43.28,
+        "micro_f1_pct": 59.76,
+        "fidelity_sym_pct": 54.6,
+        "fidelity_sym_sd": 24.38,
+        "any_dets_pct": 95.0,
+        "status": "Partial"
+      },
+      {
+        "scenario": "Without Layer 6",
+        "mean_dets": 2.2,
+        "micro_precision_pct": 90.91,
+        "micro_recall_pct": 34.48,
+        "micro_f1_pct": 50.0,
+        "fidelity_sym_pct": 45.24,
+        "fidelity_sym_sd": 25.84,
+        "any_dets_pct": 88.0,
+        "status": "Partial"
+      },
+      {
+        "scenario": "Without Layer 9",
+        "mean_dets": 0.09,
+        "micro_precision_pct": 88.89,
+        "micro_recall_pct": 1.38,
+        "micro_f1_pct": 2.72,
+        "fidelity_sym_pct": 2.97,
+        "fidelity_sym_sd": 14.54,
+        "any_dets_pct": 8.0,
+        "status": "Critical"
+      }
+    ]
+  },
+  "part_d_activation_distributions": {
+    "dataset": "COCO val2017 (n=60, 360k samples/detector)",
+    "detectors": {
+      "YOLOv8n (SiLU)": {
+        "n_samples": 360000,
+        "exact_zero_pct": 0.0,
+        "below_tau005_pct": 7.41,
+        "p7_threshold": 0.0473,
+        "median_abs": 0.2445,
+        "p95_abs": 1.0213
+      },
+      "YOLO11n (SiLU)": {
+        "n_samples": 360000,
+        "exact_zero_pct": 0.0,
+        "below_tau005_pct": 6.52,
+        "p7_threshold": 0.0535,
+        "median_abs": 0.2418,
+        "p95_abs": 0.6387
+      },
+      "EfficientDet-D0 (Swish)": {
+        "n_samples": 360000,
+        "exact_zero_pct": 0.0,
+        "below_tau005_pct": 0.99,
+        "p7_threshold": 0.345,
+        "median_abs": 2.8875,
+        "p95_abs": 13.3258
+      },
+      "MobileNetV3-FPN (Hardswish)": {
+        "n_samples": 360000,
+        "exact_zero_pct": 27.57,
+        "below_tau005_pct": 31.49,
+        "p7_threshold": 0.0,
+        "median_abs": 0.2482,
+        "p95_abs": 2.0258
+      },
+      "RetinaNet-R50-FPN (ReLU)": {
+        "n_samples": 360000,
+        "exact_zero_pct": 66.25,
+        "below_tau005_pct": 72.59,
+        "p7_threshold": 0.0,
+        "median_abs": 0.0,
+        "p95_abs": 0.59
+      }
+    }
+  },
+  "part_e_wire_and_lowbit_frontier_n500": {
+    "dataset": "COCO val2017 (n=500, seed=42, true FP32 baseline)",
+    "configs": [
+      {
+        "config": "SFP-Dense-INT8 (uncoded)",
+        "bits": 8,
+        "per_channel": false,
+        "tau": 0.05,
+        "adaptive_pct": null,
+        "codec": "none",
+        "bitpack": false,
+        "zstd_level": null,
+        "n_wire_measured": 500,
+        "mean_wire_kib": 513.2,
+        "std_wire_kib": 61.8,
+        "hdr_meta_bytes": 57,
+        "mean_serialize_ms_cpu": 0.85,
+        "micro_precision_pct": 99.1,
+        "micro_recall_pct": 98.65,
+        "micro_f1_pct": 98.87,
+        "fidelity_greedy_pct": 98.32,
+        "fidelity_hungarian_pct": 98.32,
+        "fidelity_sym_pct": 98.14,
+        "mean_conf_delta": 0.0035
+      },
+      {
+        "config": "SFP-Dense-INT8 + zstd-3",
+        "bits": 8,
+        "per_channel": false,
+        "tau": 0.05,
+        "adaptive_pct": null,
+        "codec": "zstd",
+        "bitpack": false,
+        "zstd_level": 3,
+        "n_wire_measured": 500,
+        "mean_wire_kib": 331.4,
+        "std_wire_kib": 44.9,
+        "hdr_meta_bytes": 57,
+        "mean_serialize_ms_cpu": 4.44,
+        "micro_precision_pct": 99.1,
+        "micro_recall_pct": 98.65,
+        "micro_f1_pct": 98.87,
+        "fidelity_greedy_pct": 98.32,
+        "fidelity_hungarian_pct": 98.32,
+        "fidelity_sym_pct": 98.14,
+        "mean_conf_delta": 0.0035
+      },
+      {
+        "config": "SFP-Dense-INT8 + zstd-19",
+        "bits": 8,
+        "per_channel": false,
+        "tau": 0.05,
+        "adaptive_pct": null,
+        "codec": "zstd",
+        "bitpack": false,
+        "zstd_level": 19,
+        "n_wire_measured": 100,
+        "mean_wire_kib": 333.0,
+        "std_wire_kib": 44.1,
+        "hdr_meta_bytes": 57,
+        "mean_serialize_ms_cpu": 106.22,
+        "micro_precision_pct": 99.1,
+        "micro_recall_pct": 98.65,
+        "micro_f1_pct": 98.87,
+        "fidelity_greedy_pct": 98.32,
+        "fidelity_hungarian_pct": 98.32,
+        "fidelity_sym_pct": 98.14,
+        "mean_conf_delta": 0.0035
+      },
+      {
+        "config": "SFP-Dense-INT8 + LZMA",
+        "bits": 8,
+        "per_channel": false,
+        "tau": 0.05,
+        "adaptive_pct": null,
+        "codec": "lzma",
+        "bitpack": false,
+        "zstd_level": null,
+        "n_wire_measured": 100,
+        "mean_wire_kib": 305.1,
+        "std_wire_kib": 40.5,
+        "hdr_meta_bytes": 57,
+        "mean_serialize_ms_cpu": 125.5,
+        "micro_precision_pct": 99.1,
+        "micro_recall_pct": 98.65,
+        "micro_f1_pct": 98.87,
+        "fidelity_greedy_pct": 98.32,
+        "fidelity_hungarian_pct": 98.32,
+        "fidelity_sym_pct": 98.14,
+        "mean_conf_delta": 0.0035
+      },
+      {
+        "config": "SFP-6bPT + zstd-3",
+        "bits": 6,
+        "per_channel": false,
+        "tau": 0.05,
+        "adaptive_pct": null,
+        "codec": "zstd",
+        "bitpack": false,
+        "zstd_level": 3,
+        "n_wire_measured": 500,
+        "mean_wire_kib": 223.5,
+        "std_wire_kib": 34.0,
+        "hdr_meta_bytes": 57,
+        "mean_serialize_ms_cpu": 4.74,
+        "micro_precision_pct": 97.95,
+        "micro_recall_pct": 97.95,
+        "micro_f1_pct": 97.95,
+        "fidelity_greedy_pct": 96.87,
+        "fidelity_hungarian_pct": 96.87,
+        "fidelity_sym_pct": 96.45,
+        "mean_conf_delta": 0.0089
+      },
+      {
+        "config": "SFP-6bPC-Pack (UDP/PFTP)",
+        "bits": 6,
+        "per_channel": true,
+        "tau": 0.05,
+        "adaptive_pct": null,
+        "codec": "none",
+        "bitpack": true,
+        "zstd_level": null,
+        "n_wire_measured": 500,
+        "mean_wire_kib": 386.2,
+        "std_wire_kib": 46.4,
+        "hdr_meta_bytes": 1392,
+        "mean_serialize_ms_cpu": 2.48,
+        "micro_precision_pct": 99.22,
+        "micro_recall_pct": 98.61,
+        "micro_f1_pct": 98.91,
+        "fidelity_greedy_pct": 98.16,
+        "fidelity_hungarian_pct": 98.16,
+        "fidelity_sym_pct": 98.02,
+        "mean_conf_delta": 0.0037
+      },
+      {
+        "config": "SFP-6bPC-zstd (recommended)",
+        "bits": 6,
+        "per_channel": true,
+        "tau": 0.05,
+        "adaptive_pct": null,
+        "codec": "zstd",
+        "bitpack": false,
+        "zstd_level": 3,
+        "n_wire_measured": 500,
+        "mean_wire_kib": 297.8,
+        "std_wire_kib": 38.1,
+        "hdr_meta_bytes": 1392,
+        "mean_serialize_ms_cpu": 4.68,
+        "micro_precision_pct": 99.22,
+        "micro_recall_pct": 98.61,
+        "micro_f1_pct": 98.91,
+        "fidelity_greedy_pct": 98.16,
+        "fidelity_hungarian_pct": 98.16,
+        "fidelity_sym_pct": 98.02,
+        "mean_conf_delta": 0.0037
+      },
+      {
+        "config": "SFP-6bPC-zstd (adaptive P7)",
+        "bits": 6,
+        "per_channel": true,
+        "tau": 0.0,
+        "adaptive_pct": 7.0,
+        "codec": "zstd",
+        "bitpack": false,
+        "zstd_level": 3,
+        "n_wire_measured": 500,
+        "mean_wire_kib": 297.9,
+        "std_wire_kib": 38.1,
+        "hdr_meta_bytes": 1392,
+        "mean_serialize_ms_cpu": 4.73,
+        "micro_precision_pct": 99.13,
+        "micro_recall_pct": 98.49,
+        "micro_f1_pct": 98.81,
+        "fidelity_greedy_pct": 97.93,
+        "fidelity_hungarian_pct": 97.93,
+        "fidelity_sym_pct": 97.72,
+        "mean_conf_delta": 0.0042
+      },
+      {
+        "config": "SFP-6bPC-LZMA (offline min)",
+        "bits": 6,
+        "per_channel": true,
+        "tau": 0.05,
+        "adaptive_pct": null,
+        "codec": "lzma",
+        "bitpack": false,
+        "zstd_level": null,
+        "n_wire_measured": 100,
+        "mean_wire_kib": 278.1,
+        "std_wire_kib": 34.5,
+        "hdr_meta_bytes": 1392,
+        "mean_serialize_ms_cpu": 139.01,
+        "micro_precision_pct": 99.22,
+        "micro_recall_pct": 98.61,
+        "micro_f1_pct": 98.91,
+        "fidelity_greedy_pct": 98.16,
+        "fidelity_hungarian_pct": 98.16,
+        "fidelity_sym_pct": 98.02,
+        "mean_conf_delta": 0.0037
+      },
+      {
+        "config": "SFP-4bPC-Pack",
+        "bits": 4,
+        "per_channel": true,
+        "tau": 0.05,
+        "adaptive_pct": null,
+        "codec": "none",
+        "bitpack": true,
+        "zstd_level": null,
+        "n_wire_measured": 500,
+        "mean_wire_kib": 257.9,
+        "std_wire_kib": 30.9,
+        "hdr_meta_bytes": 1392,
+        "mean_serialize_ms_cpu": 1.24,
+        "micro_precision_pct": 97.61,
+        "micro_recall_pct": 96.93,
+        "micro_f1_pct": 97.27,
+        "fidelity_greedy_pct": 96.09,
+        "fidelity_hungarian_pct": 96.11,
+        "fidelity_sym_pct": 95.35,
+        "mean_conf_delta": 0.0108
+      },
+      {
+        "config": "SFP-4bPC + zstd-3",
+        "bits": 4,
+        "per_channel": true,
+        "tau": 0.05,
+        "adaptive_pct": null,
+        "codec": "zstd",
+        "bitpack": false,
+        "zstd_level": 3,
+        "n_wire_measured": 500,
+        "mean_wire_kib": 190.3,
+        "std_wire_kib": 27.0,
+        "hdr_meta_bytes": 1392,
+        "mean_serialize_ms_cpu": 4.41,
+        "micro_precision_pct": 97.61,
+        "micro_recall_pct": 96.93,
+        "micro_f1_pct": 97.27,
+        "fidelity_greedy_pct": 96.09,
+        "fidelity_hungarian_pct": 96.11,
+        "fidelity_sym_pct": 95.35,
+        "mean_conf_delta": 0.0108
+      },
+      {
+        "config": "SFP-4bPT + zstd-3 (caution)",
+        "bits": 4,
+        "per_channel": false,
+        "tau": 0.05,
+        "adaptive_pct": null,
+        "codec": "zstd",
+        "bitpack": false,
+        "zstd_level": 3,
+        "n_wire_measured": 500,
+        "mean_wire_kib": 129.5,
+        "std_wire_kib": 24.3,
+        "hdr_meta_bytes": 57,
+        "mean_serialize_ms_cpu": 3.26,
+        "micro_precision_pct": 91.02,
+        "micro_recall_pct": 88.37,
+        "micro_f1_pct": 89.68,
+        "fidelity_greedy_pct": 85.21,
+        "fidelity_hungarian_pct": 85.15,
+        "fidelity_sym_pct": 83.44,
+        "mean_conf_delta": 0.0457
+      }
+    ]
+  }
+}
