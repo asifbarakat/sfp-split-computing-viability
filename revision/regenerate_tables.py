@@ -482,7 +482,7 @@ def gen_map() -> tuple[str, list[str]]:
         rows.append(f"FP32 Base & Uncompressed reference & {b['map50']:.4f} ($+0.0000$) & {b['map5095']:.4f} \\\\")
         rows.append("\\midrule")
         snr_labels = {
-            100: "Noise-free (SFP-6bPC)",
+            100: "6-bit SFP, no added noise",
             20: "Mild synthetic AWGN (20 dB)",
             15: "Moderate synthetic AWGN (15 dB)",
             10: "Strong synthetic AWGN (10 dB)",
@@ -490,7 +490,7 @@ def gen_map() -> tuple[str, list[str]]:
         }
         for s in d["snr_curve"]:
             snr_i = int(s["snr_db"])
-            snr_lbl = "$\\infty$ (100)" if snr_i >= 100 else str(snr_i)
+            snr_lbl = "$\\infty$" if snr_i >= 100 else str(snr_i)
             q_lbl = snr_labels.get(snr_i, f"Synthetic AWGN ({snr_i} dB)")
             rows.append(
                 f"{snr_lbl} & {q_lbl} & "
@@ -518,8 +518,8 @@ def gen_sensitivity_v3() -> tuple[str, list[str]]:
     d = json.loads(p.read_text(encoding="utf-8"))["schemes"]
     meta = [
         ("40_40_20", "\\textbf{40 / 40 / 20 (Deployed)}", "\\textbf{Count/match balance}", True),
-        ("33_33_33", "33 / 33 / 33", "Equal metric weighting", False),
-        ("50_50_0", "50 / 50 / 0", "Strict bounding-box equivalence", False),
+        ("33_33_33", "One-third each", "Equal metric weighting", False),
+        ("50_50_0", "50 / 50 / 0", "Count and matching only", False),
     ]
     rows = [provenance(p)]
     for k, wlbl, rat, bold in meta:
@@ -844,7 +844,7 @@ def gen_multicam_v3() -> tuple[str, list[str]]:
     for g_idx, (prof, mode, hdr) in enumerate(order):
         if g_idx > 0:
             rows.append("\\midrule")
-        rows.append(f"\\multicolumn{{8}}{{l}}{{\\emph{{{hdr}}}}} \\\\")
+        rows.append(f"\\multicolumn{{10}}{{l}}{{\\emph{{{hdr}}}}} \\\\")
         kmax_n, wide_gap = _dynamic_kmax(dmc, prof, mode)
         grp = [r for r in dmc if r["profile"] == prof and r["mode"] == mode]
         for r in grp:
@@ -860,15 +860,17 @@ def gen_multicam_v3() -> tuple[str, list[str]]:
             rho_s = f"\\textbf{{{rho:.3f}}}" if is_cap else f"{rho:.3f}"
             if trunc or not is_pass:
                 fps_s = "---$^\\dagger$" if trunc else f"{r['achieved_fps']:.1f}"
-                en_s = "---$^\\dagger$" if trunc else f"({r['dyn_j_per_frame']:.2f})"
+                en_s = "---$^\\dagger$" if trunc else f"({r['dyn_j_per_frame']:.3f})"
             else:
                 fps_s = f"\\textbf{{{r['achieved_fps']:.1f}}}" if is_cap else f"{r['achieved_fps']:.1f}"
-                en_s = f"\\textbf{{{r['dyn_j_per_frame']:.2f} $\\pm$ {r['sd_dyn_j_per_frame']:.2f}}}" if is_cap else f"{r['dyn_j_per_frame']:.2f} $\\pm$ {r['sd_dyn_j_per_frame']:.2f}"
+                en_s = f"\\textbf{{{r['dyn_j_per_frame']:.3f} $\\pm$ {r['sd_dyn_j_per_frame']:.3f}}}" if is_cap else f"{r['dyn_j_per_frame']:.3f} $\\pm$ {r['sd_dyn_j_per_frame']:.3f}"
+            qp95_s = f"{r['queue_delay_p95_ms']:,.1f}"
             p95_s = f"\\textbf{{{r['server_total_p95_ms']:,.1f}}}" if is_cap else f"{r['server_total_p95_ms']:,.1f}"
             drop_s = f"\\textbf{{{r['sla_500ms_drop_pct']:.1f}\\%}}" if is_cap else f"{r['sla_500ms_drop_pct']:.1f}\\%"
+            cpu_s = f"{r['cpu_util_pct']:.1f}\\%"
             rows.append(
-                f"{k_s} & {rho_s} & {fps_s} & {r['server_total_mean_ms']:,.1f} & {p95_s} & "
-                f"{drop_s} & {en_s} & {r['total_rss_mb']:,.0f} \\\\"
+                f"{k_s} & {rho_s} & {fps_s} & {qp95_s} & {r['server_total_mean_ms']:,.1f} & {p95_s} & "
+                f"{drop_s} & {cpu_s} & {en_s} & {r['total_rss_mb']:,.0f} \\\\"
             )
     return "\n".join(rows), []
 

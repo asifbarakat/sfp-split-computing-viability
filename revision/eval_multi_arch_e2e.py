@@ -331,6 +331,8 @@ def eval_yolo_detector(
     cat_ids_80: list[int],
     split_after: int | None = None,
     include_lowbit_sweep: bool = False,
+    custom_modes: list[dict] | None = None,
+    wire_samples: dict | None = None,
 ) -> dict[str, Any]:
     print(f"\n=== Evaluating {det_key} ({weights}, N={len(imgs)}, device={DEVICE}) ===")
     t0 = time.perf_counter()
@@ -346,7 +348,7 @@ def eval_yolo_detector(
     except Exception:
         pass
     info = ec.discover_ultralytics_split(net, split_after=split_after)
-    modes = _standard_modes(include_lowbit_sweep=include_lowbit_sweep)
+    modes = custom_modes or _standard_modes(include_lowbit_sweep=include_lowbit_sweep)
 
     base_coco_preds: list[dict] = []
     base_agr_preds: list[dict] = []
@@ -418,6 +420,8 @@ def eval_yolo_detector(
         if (idx + 1) % 500 == 0 or (idx + 1) == len(imgs):
             print(f"  [{det_key}] {idx + 1}/{len(imgs)} ({time.perf_counter() - t0:.1f}s)")
 
+    if wire_samples is not None:
+        wire_samples.update(mode_wire_kib)
     del ym, net
     if DEVICE == "cuda":
         torch.cuda.empty_cache()

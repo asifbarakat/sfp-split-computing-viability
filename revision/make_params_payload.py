@@ -35,7 +35,7 @@ def main() -> None:
     pts = [
         ("YOLOv8n", by_name["YOLOv8n"]["edge_params"] / 1e6,
          by_name["YOLOv8n"]["canonical_640"]["sfp_dense_int8_wire_kib"],
-         by_name["YOLOv8n"]["canonical_640"]["sfp_6bpc_zstd_wire_kib"], TEAL, "*", 10, -4, "left"),
+         by_name["YOLOv8n"]["canonical_640"]["sfp_6bpc_zstd_wire_kib"], TEAL, "*", -8, 12, "right"),
         ("YOLOv5nu\n(pre-Up)", by_name["YOLOv5nu (pre-Upsample [4,6,10])"]["edge_params"] / 1e6,
          by_name["YOLOv5nu (pre-Upsample [4,6,10])"]["canonical_640"]["sfp_dense_int8_wire_kib"],
          by_name["YOLOv5nu (pre-Upsample [4,6,10])"]["canonical_640"]["sfp_6bpc_zstd_wire_kib"], TEAL, "*", -10, -14, "right"),
@@ -66,20 +66,20 @@ def main() -> None:
             color=GREEN, fontsize=8.3, ha="right", va="bottom", fontweight="bold")
 
     for name, pm, dense_kb, zstd_kb, col, mk, dx, dy, ha in pts:
-        sz = 200 if mk == "*" else 90
-        ax.scatter([pm], [dense_kb], s=sz, color=col, marker=mk, edgecolor="#111", lw=0.8, zorder=5)
+        sz = 190 if mk == "*" else (44 if mk == "D" else 76)
+        ax.scatter([pm], [dense_kb], s=sz, color=col, marker=mk, edgecolor="#111", lw=0.75, zorder=5)
         ax.annotate(
             name, (pm, dense_kb), textcoords="offset points", xytext=(dx, dy),
             fontsize=7.9, color=col if col != ORANGE else "#b45309", ha=ha,
             fontweight="bold" if mk == "*" else "normal",
-            arrowprops=dict(arrowstyle="-", color="#9ca3af", lw=0.6) if abs(dx) > 9 or abs(dy) > 10 else None,
+            arrowprops=dict(arrowstyle="-", color="#9ca3af", lw=0.6) if (abs(dx) > 9 or abs(dy) > 10) and name != "YOLOv8n" else None,
         )
         # Show 6bPC-zstd operating point for YOLO11n crossing under 1 MiB!
         if name == "YOLO11n / 26n" and zstd_kb is not None:
-            ax.scatter([pm], [zstd_kb], s=75, facecolors="white", edgecolors=TEAL, marker="D", lw=1.5, zorder=6)
+            ax.scatter([pm], [zstd_kb], s=52, facecolors="white", edgecolors=TEAL, marker="D", lw=1.4, zorder=6)
             ax.annotate(
-                "", xy=(pm, zstd_kb * 1.04), xytext=(pm, dense_kb * 0.94),
-                arrowprops=dict(arrowstyle="->", color=TEAL, lw=1.2, ls=":"), zorder=4,
+                "", xy=(pm, zstd_kb * 1.055), xytext=(pm, dense_kb * 0.945),
+                arrowprops=dict(arrowstyle="->", color=TEAL, lw=1.15, ls=":"), zorder=4,
             )
             ax.annotate(
                 f"YOLO11n 6bPC-zstd\n({zstd_kb:.0f} KiB @ $640^2$)",
@@ -100,14 +100,15 @@ def main() -> None:
     ax.set_xlim(0.55, 36.0)
     ax.set_ylim(280, 19000)
     ax.set_xlabel("Edge-Backbone Parameters (M, log scale)")
-    ax.set_ylabel("Verified Dense INT8 Wire Payload @ $640^2$ (KiB, log scale)")
-    ax.set_title("Multi-Family Detector Screen: Edge Parameters vs. Verified Split Payload ($640^2$)", fontweight="bold")
-    ax.grid(True, which="major", ls=":", alpha=0.45)
+    ax.set_ylabel("Dense INT8 Wire Payload @ $640^2$ (KiB, log scale)")
+    ax.set_title("Multi-Family Detector Screen: Edge Parameters vs. Split Payload ($640^2$)", fontweight="bold")
+    ax.set_axisbelow(True)
+    ax.grid(True, which="major", ls=":", alpha=0.45, zorder=0)
 
     # Custom legend
     from matplotlib.lines import Line2D
     handles = [
-        Line2D([0], [0], marker="*", color="w", markerfacecolor=TEAL, markeredgecolor="#111", markersize=11, label="Dense-INT8 feasible (<1 MiB)"),
+        Line2D([0], [0], marker="*", color="w", markerfacecolor=TEAL, markeredgecolor="#111", markersize=11, label="Dense INT8 fits (\u22641 MiB)"),
         Line2D([0], [0], marker="D", color="w", markerfacecolor=ORANGE, markeredgecolor="#111", markersize=7, label="Over 1 MiB dense (YOLO11n fits via 6bPC-zstd)"),
         Line2D([0], [0], marker="o", color="w", markerfacecolor=ORANGE, markeredgecolor="#111", markersize=7, label="*Spec-only refs plotted at total params"),
         Line2D([0], [0], marker="s", color="w", markerfacecolor=RED, markeredgecolor="#111", markersize=7, label="Feature explosion (ResNet-50 FPN)"),

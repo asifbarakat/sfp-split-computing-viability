@@ -101,7 +101,8 @@ def main() -> None:
     ax1.set_xlabel("Transmitted Wire Payload (KiB, log scale — matched 640 LetterBox)")
     ax1.set_ylabel("Detection Preservation — Micro $F_1$ (%)")
     ax1.set_title("(a) Rate–Distortion–Compute Frontier (COCO val2017)", fontweight="bold")
-    ax1.grid(True, which="major", ls=":", alpha=0.5)
+    ax1.set_axisbelow(True)
+    ax1.grid(True, which="major", ls=":", alpha=0.5, zorder=0)
     ax1.legend(loc="lower right", fontsize=7.3, framealpha=0.95)
 
     # ── Panel (b): Matched Cross-Domain Transfer (COCO N=5,000 -> VisDrone N=1,610) ──
@@ -120,27 +121,30 @@ def main() -> None:
 
     x = np.arange(len(methods))
     w = 0.34
-    b1 = ax2.bar(x - w / 2, coco_f1, width=w, color="#1F7A8C", edgecolor="black", lw=0.6, label="COCO val2017 (N=5,000)")
-    b2 = ax2.bar(x + w / 2, vd_f1, width=w, color="#C0392B", edgecolor="black", lw=0.6, alpha=0.88, label="VisDrone test-dev (N=1,610)")
+    ax2.set_axisbelow(True)
+    ax2.grid(True, axis="y", ls=":", alpha=0.5, zorder=0)
+    b1 = ax2.bar(x - w / 2, coco_f1, width=w, color="#1F7A8C", edgecolor="black", lw=0.6, zorder=3, label="COCO val2017 (N=5,000)")
+    b2 = ax2.bar(x + w / 2, vd_f1, width=w, color="#C0392B", edgecolor="black", lw=0.6, alpha=0.92, zorder=3, label="VisDrone test-dev (N=1,610)")
 
     for bars in (b1, b2):
         for bar in bars:
             h = bar.get_height()
             ax2.text(bar.get_x() + bar.get_width() / 2, h + 1.0, f"{h:.1f}%",
-                     ha="center", va="bottom", fontsize=7.8, fontweight="bold")
+                     ha="center", va="bottom", fontsize=7.8, fontweight="bold", zorder=4)
 
-    ax2.annotate(f"\u2212{abs(ae_drop):.1f} pts\n(\u22122.86 pp AP50)", xy=(2 + w / 2, vd_f1[2] + 4.4), xytext=(2 + w / 2 - 0.10, 96.8),
-                 fontsize=7.6, color="#B71C1C", fontweight="bold", ha="center",
+    ax2.annotate(f"\u2212{abs(ae_drop):.1f} pts F1\n(\u22122.86 pp AP50\nvs VisDrone FP32)", xy=(2 + w / 2, vd_f1[2] + 4.4), xytext=(1.94, 96.4),
+                 fontsize=6.8, color="#B71C1C", fontweight="bold", ha="center", zorder=5,
                  bbox=dict(boxstyle="round,pad=0.22", facecolor="#FDEDEC", edgecolor="#C0392B", lw=0.8),
                  arrowprops=dict(arrowstyle="->", color="#B71C1C", lw=1.1))
 
     ax2.set_xticks(x)
     ax2.set_xticklabels(methods, fontsize=8.0)
-    ax2.set_ylim(50, 108)
+    ax2.set_ylim(50, 117)
+    ax2.set_yticks([50, 60, 70, 80, 90, 100])
     ax2.set_ylabel("Micro $F_1$ (%)")
     ax2.set_title("(b) Matched Cross-Domain Transfer", fontweight="bold")
-    ax2.grid(True, axis="y", ls=":", alpha=0.5)
-    ax2.legend(loc="lower left", fontsize=7.6, framealpha=0.95)
+    ax2.legend(loc="upper center", bbox_to_anchor=(0.5, 0.995), ncol=2, fontsize=7.2,
+               frameon=True, facecolor="white", framealpha=0.96, columnspacing=1.0, handletextpad=0.5)
 
     fig.tight_layout(w_pad=1.6)
     OUT_DIR.mkdir(parents=True, exist_ok=True)

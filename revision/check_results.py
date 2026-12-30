@@ -1,6 +1,7 @@
 """Validate saved intervals and matched packet statistics with NumPy alone."""
 from pathlib import Path
 import csv
+import json
 import numpy as np
 
 root = Path(__file__).resolve().parent / "analysis"
@@ -59,3 +60,17 @@ for row in read(m / "agreement.csv"):
     tp, fp, fn = counts
     np.testing.assert_allclose(2*tp / (2*tp+fp+fn),float(row["F1"]),rtol=1e-10)
 print("VisDrone micro-F1 verified")
+
+# Repeated fused-inference run on the same seed-42 subset.
+root = Path(__file__).resolve().parent
+archive = json.loads((root / "pi5_results/b2_tau0_vs_005_zstd.json").read_bytes())
+packets = read(root / "evidence/threshold_packets.csv")
+assert len(packets) == len({row["coco_image_id"] for row in packets}) == archive["n_images"]
+for mode, stats in archive["modes"].items():
+    sizes = vector(packets, mode) / 1024
+    assert round(sizes.mean(), 2) == stats["wire_mean_kib"]
+    assert round(sizes.std(ddof=1), 2) == stats["wire_sd_kib"]
+for bits in ("4bpc", "6bpc"):
+    smaller = vector(packets, bits+"_tau005") < vector(packets, bits+"_tau000")
+    assert smaller.sum() == archive["paired_wire_diff_kib"][bits+"_smaller_count"]
+print("Threshold comparison verified on 500 matched packet rows")
